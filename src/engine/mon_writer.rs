@@ -111,6 +111,16 @@ pub fn clear_pokemon_slot(target: &mut [u8], offset: usize, is_party: bool) {
     target[offset..end].fill(0);
 }
 
+/// Where the part of a party record that only party members have begins. A
+/// compact box record is shorter than that, so its size does not say.
+pub(super) fn battle_half(layout: &crate::game::Layout) -> usize {
+    if layout.record_encoding.is_gen3() {
+        super::gen3::BOX_SIZE
+    } else {
+        layout.box_mon_size
+    }
+}
+
 pub fn pack_and_write_pokemon(target: &mut [u8], offset: usize, mon: &Pokemon, is_party: bool) {
     let size = if is_party { mon_size() } else { box_mon_size() };
     if offset + size > target.len() {
@@ -120,7 +130,8 @@ pub fn pack_and_write_pokemon(target: &mut [u8], offset: usize, mon: &Pokemon, i
     let pack = crate::game::current();
     // A party record whose battle half is still zero has just been made, by
     // creation or by joining the party from a box.
-    let new_party_record = is_party && b[box_mon_size().min(size)..].iter().all(|x| *x == 0);
+    let tail = battle_half(pack.layout()).min(size);
+    let new_party_record = is_party && b[tail..].iter().all(|x| *x == 0);
     if !is_party && boxes_are_cfru_compact() {
         super::cfru::pack(b, mon);
         return;

@@ -1,0 +1,4018 @@
+{
+ "0": {
+  "name": "None",
+  "pp": 0
+ },
+ "1": {
+  "name": "Pound",
+  "pp": 35
+ },
+ "2": {
+  "name": "Karate Chop",
+  "pp": 25
+ },
+ "3": {
+  "name": "Double Slap",
+  "pp": 10
+ },
+ "4": {
+  "name": "Comet Punch",
+  "pp": 15
+ },
+ "5": {
+  "name": "Mega Punch",
+  "pp": 20
+ },
+ "6": {
+  "name": "Pay Day",
+  "pp": 20
+ },
+ "7": {
+  "name": "Fire Punch",
+  "pp": 15
+ },
+ "8": {
+  "name": "Ice Punch",
+  "pp": 15
+ },
+ "9": {
+  "name": "Thunder Punch",
+  "pp": 15
+ },
+ "10": {
+  "name": "Scratch",
+  "pp": 35
+ },
+ "11": {
+  "name": "Vise Grip",
+  "pp": 30
+ },
+ "12": {
+  "name": "Guillotine",
+  "pp": 5
+ },
+ "13": {
+  "name": "Razor Wind",
+  "pp": 10
+ },
+ "14": {
+  "name": "Swords Dance",
+  "pp": 20
+ },
+ "15": {
+  "name": "Cut",
+  "pp": 25
+ },
+ "16": {
+  "name": "Gust",
+  "pp": 35
+ },
+ "17": {
+  "name": "Wing Attack",
+  "pp": 35
+ },
+ "18": {
+  "name": "Whirlwind",
+  "pp": 5
+ },
+ "19": {
+  "name": "Fly",
+  "pp": 15
+ },
+ "20": {
+  "name": "Bind",
+  "pp": 20
+ },
+ "21": {
+  "name": "Slam",
+  "pp": 20
+ },
+ "22": {
+  "name": "Vine Whip",
+  "pp": 25
+ },
+ "23": {
+  "name": "Stomp",
+  "pp": 20
+ },
+ "24": {
+  "name": "Double Kick",
+  "pp": 30
+ },
+ "25": {
+  "name": "Mega Kick",
+  "pp": 5
+ },
+ "26": {
+  "name": "Jump Kick",
+  "pp": 10
+ },
+ "27": {
+  "name": "Rolling Kick",
+  "pp": 15
+ },
+ "28": {
+  "name": "Sand Attack",
+  "pp": 15
+ },
+ "29": {
+  "name": "Headbutt",
+  "pp": 15
+ },
+ "30": {
+  "name": "Horn Attack",
+  "pp": 25
+ },
+ "31": {
+  "name": "Fury Attack",
+  "pp": 20
+ },
+ "32": {
+  "name": "Horn Drill",
+  "pp": 5
+ },
+ "33": {
+  "name": "Tackle",
+  "pp": 35
+ },
+ "34": {
+  "name": "Body Slam",
+  "pp": 15
+ },
+ "35": {
+  "name": "Wrap",
+  "pp": 20
+ },
+ "36": {
+  "name": "Take Down",
+  "pp": 20
+ },
+ "37": {
+  "name": "Thrash",
+  "pp": 10
+ },
+ "38": {
+  "name": "Double-Edge",
+  "pp": 15
+ },
+ "39": {
+  "name": "Tail Whip",
+  "pp": 30
+ },
+ "40": {
+  "name": "Poison Sting",
+  "pp": 35
+ },
+ "41": {
+  "name": "Twineedle",
+  "pp": 20
+ },
+ "42": {
+  "name": "Pin Missile",
+  "pp": 20
+ },
+ "43": {
+  "name": "Leer",
+  "pp": 30
+ },
+ "44": {
+  "name": "Bite",
+  "pp": 25
+ },
+ "45": {
+  "name": "Growl",
+  "pp": 15
+ },
+ "46": {
+  "name": "Roar",
+  "pp": 5
+ },
+ "47": {
+  "name": "Sing",
+  "pp": 15
+ },
+ "48": {
+  "name": "Supersonic",
+  "pp": 20
+ },
+ "49": {
+  "name": "Sonic Boom",
+  "pp": 20
+ },
+ "50": {
+  "name": "Disable",
+  "pp": 20
+ },
+ "51": {
+  "name": "Acid",
+  "pp": 30
+ },
+ "52": {
+  "name": "Ember",
+  "pp": 25
+ },
+ "53": {
+  "name": "Flamethrower",
+  "pp": 15
+ },
+ "54": {
+  "name": "Mist",
+  "pp": 30
+ },
+ "55": {
+  "name": "Water Gun",
+  "pp": 25
+ },
+ "56": {
+  "name": "Hydro Pump",
+  "pp": 5
+ },
+ "57": {
+  "name": "Surf",
+  "pp": 15
+ },
+ "58": {
+  "name": "Ice Beam",
+  "pp": 10
+ },
+ "59": {
+  "name": "Blizzard",
+  "pp": 5
+ },
+ "60": {
+  "name": "Psybeam",
+  "pp": 20
+ },
+ "61": {
+  "name": "Bubble Beam",
+  "pp": 20
+ },
+ "62": {
+  "name": "Aurora Beam",
+  "pp": 20
+ },
+ "63": {
+  "name": "Hyper Beam",
+  "pp": 5
+ },
+ "64": {
+  "name": "Peck",
+  "pp": 35
+ },
+ "65": {
+  "name": "Drill Peck",
+  "pp": 20
+ },
+ "66": {
+  "name": "Submission",
+  "pp": 20
+ },
+ "67": {
+  "name": "Low Kick",
+  "pp": 20
+ },
+ "68": {
+  "name": "Counter",
+  "pp": 20
+ },
+ "69": {
+  "name": "Seismic Toss",
+  "pp": 20
+ },
+ "70": {
+  "name": "Strength",
+  "pp": 15
+ },
+ "71": {
+  "name": "Absorb",
+  "pp": 25
+ },
+ "72": {
+  "name": "Mega Drain",
+  "pp": 15
+ },
+ "73": {
+  "name": "Leech Seed",
+  "pp": 10
+ },
+ "74": {
+  "name": "Growth",
+  "pp": 20
+ },
+ "75": {
+  "name": "Razor Leaf",
+  "pp": 25
+ },
+ "76": {
+  "name": "Solar Beam",
+  "pp": 10
+ },
+ "77": {
+  "name": "Poison Powder",
+  "pp": 35
+ },
+ "78": {
+  "name": "Stun Spore",
+  "pp": 30
+ },
+ "79": {
+  "name": "Sleep Powder",
+  "pp": 15
+ },
+ "80": {
+  "name": "Petal Dance",
+  "pp": 10
+ },
+ "81": {
+  "name": "String Shot",
+  "pp": 40
+ },
+ "82": {
+  "name": "Dragon Rage",
+  "pp": 10
+ },
+ "83": {
+  "name": "Fire Spin",
+  "pp": 15
+ },
+ "84": {
+  "name": "Thunder Shock",
+  "pp": 30
+ },
+ "85": {
+  "name": "Thunderbolt",
+  "pp": 15
+ },
+ "86": {
+  "name": "Thunder Wave",
+  "pp": 20
+ },
+ "87": {
+  "name": "Thunder",
+  "pp": 10
+ },
+ "88": {
+  "name": "Rock Throw",
+  "pp": 15
+ },
+ "89": {
+  "name": "Earthquake",
+  "pp": 10
+ },
+ "90": {
+  "name": "Soul Robbery",
+  "pp": 5
+ },
+ "91": {
+  "name": "Dig",
+  "pp": 10
+ },
+ "92": {
+  "name": "Toxic",
+  "pp": 10
+ },
+ "93": {
+  "name": "Confusion",
+  "pp": 25
+ },
+ "94": {
+  "name": "Psychic",
+  "pp": 10
+ },
+ "95": {
+  "name": "Hypnosis",
+  "pp": 20
+ },
+ "96": {
+  "name": "Meditate",
+  "pp": 40
+ },
+ "97": {
+  "name": "Agility",
+  "pp": 30
+ },
+ "98": {
+  "name": "Quick Attack",
+  "pp": 30
+ },
+ "99": {
+  "name": "Rage",
+  "pp": 20
+ },
+ "100": {
+  "name": "Teleport",
+  "pp": 20
+ },
+ "101": {
+  "name": "Night Shade",
+  "pp": 15
+ },
+ "102": {
+  "name": "Mimic",
+  "pp": 10
+ },
+ "103": {
+  "name": "Screech",
+  "pp": 40
+ },
+ "104": {
+  "name": "Double Team",
+  "pp": 15
+ },
+ "105": {
+  "name": "Recover",
+  "pp": 5
+ },
+ "106": {
+  "name": "Harden",
+  "pp": 30
+ },
+ "107": {
+  "name": "Minimize",
+  "pp": 10
+ },
+ "108": {
+  "name": "Smokescreen",
+  "pp": 10
+ },
+ "109": {
+  "name": "Confuse Ray",
+  "pp": 10
+ },
+ "110": {
+  "name": "Withdraw",
+  "pp": 40
+ },
+ "111": {
+  "name": "Defense Curl",
+  "pp": 40
+ },
+ "112": {
+  "name": "Barrier",
+  "pp": 20
+ },
+ "113": {
+  "name": "Light Screen",
+  "pp": 30
+ },
+ "114": {
+  "name": "Haze",
+  "pp": 5
+ },
+ "115": {
+  "name": "Reflect",
+  "pp": 20
+ },
+ "116": {
+  "name": "Focus Energy",
+  "pp": 30
+ },
+ "117": {
+  "name": "Bide",
+  "pp": 10
+ },
+ "118": {
+  "name": "Metronome",
+  "pp": 30
+ },
+ "119": {
+  "name": "Mirror Move",
+  "pp": 20
+ },
+ "120": {
+  "name": "Self-Destruct",
+  "pp": 5
+ },
+ "121": {
+  "name": "Egg Bomb",
+  "pp": 10
+ },
+ "122": {
+  "name": "Lick",
+  "pp": 30
+ },
+ "123": {
+  "name": "Smog",
+  "pp": 20
+ },
+ "124": {
+  "name": "Sludge",
+  "pp": 20
+ },
+ "125": {
+  "name": "Bone Club",
+  "pp": 20
+ },
+ "126": {
+  "name": "Fire Blast",
+  "pp": 5
+ },
+ "127": {
+  "name": "Waterfall",
+  "pp": 15
+ },
+ "128": {
+  "name": "Clamp",
+  "pp": 15
+ },
+ "129": {
+  "name": "Swift",
+  "pp": 20
+ },
+ "130": {
+  "name": "Skull Bash",
+  "pp": 10
+ },
+ "131": {
+  "name": "Spike Cannon",
+  "pp": 15
+ },
+ "132": {
+  "name": "Constrict",
+  "pp": 35
+ },
+ "133": {
+  "name": "Amnesia",
+  "pp": 20
+ },
+ "134": {
+  "name": "Kinesis",
+  "pp": 15
+ },
+ "135": {
+  "name": "Soft-Boiled",
+  "pp": 5
+ },
+ "136": {
+  "name": "High Jump Kick",
+  "pp": 10
+ },
+ "137": {
+  "name": "Glare",
+  "pp": 30
+ },
+ "138": {
+  "name": "Dream Eater",
+  "pp": 15
+ },
+ "139": {
+  "name": "Poison Gas",
+  "pp": 40
+ },
+ "140": {
+  "name": "Barrage",
+  "pp": 20
+ },
+ "141": {
+  "name": "Leech Life",
+  "pp": 15
+ },
+ "142": {
+  "name": "Lovely Kiss",
+  "pp": 10
+ },
+ "143": {
+  "name": "Sky Attack",
+  "pp": 5
+ },
+ "144": {
+  "name": "Transform",
+  "pp": 10
+ },
+ "145": {
+  "name": "Bubble",
+  "pp": 30
+ },
+ "146": {
+  "name": "Dizzy Punch",
+  "pp": 10
+ },
+ "147": {
+  "name": "Spore",
+  "pp": 15
+ },
+ "148": {
+  "name": "Flash",
+  "pp": 10
+ },
+ "149": {
+  "name": "Psywave",
+  "pp": 15
+ },
+ "150": {
+  "name": "Splash",
+  "pp": 40
+ },
+ "151": {
+  "name": "Acid Armor",
+  "pp": 20
+ },
+ "152": {
+  "name": "Crabhammer",
+  "pp": 10
+ },
+ "153": {
+  "name": "Explosion",
+  "pp": 5
+ },
+ "154": {
+  "name": "Fury Swipes",
+  "pp": 15
+ },
+ "155": {
+  "name": "Bonemerang",
+  "pp": 10
+ },
+ "156": {
+  "name": "Rest",
+  "pp": 5
+ },
+ "157": {
+  "name": "Rock Slide",
+  "pp": 10
+ },
+ "158": {
+  "name": "Hyper Fang",
+  "pp": 15
+ },
+ "159": {
+  "name": "Sharpen",
+  "pp": 30
+ },
+ "160": {
+  "name": "Dark Hole",
+  "pp": 5
+ },
+ "161": {
+  "name": "Tri Attack",
+  "pp": 10
+ },
+ "162": {
+  "name": "Super Fang",
+  "pp": 10
+ },
+ "163": {
+  "name": "Slash",
+  "pp": 20
+ },
+ "164": {
+  "name": "Substitute",
+  "pp": 10
+ },
+ "165": {
+  "name": "Struggle",
+  "pp": 1
+ },
+ "166": {
+  "name": "Sketch",
+  "pp": 1
+ },
+ "167": {
+  "name": "Triple Kick",
+  "pp": 10
+ },
+ "168": {
+  "name": "Thief",
+  "pp": 25
+ },
+ "169": {
+  "name": "Spider Web",
+  "pp": 10
+ },
+ "170": {
+  "name": "Mind Reader",
+  "pp": 5
+ },
+ "171": {
+  "name": "Nightmare",
+  "pp": 15
+ },
+ "172": {
+  "name": "Flame Wheel",
+  "pp": 25
+ },
+ "173": {
+  "name": "Snore",
+  "pp": 15
+ },
+ "174": {
+  "name": "Curse",
+  "pp": 10
+ },
+ "175": {
+  "name": "Flail",
+  "pp": 15
+ },
+ "176": {
+  "name": "Conversion 2",
+  "pp": 30
+ },
+ "177": {
+  "name": "Aeroblast",
+  "pp": 5
+ },
+ "178": {
+  "name": "Cotton Spore",
+  "pp": 40
+ },
+ "179": {
+  "name": "Reversal",
+  "pp": 15
+ },
+ "180": {
+  "name": "Spite",
+  "pp": 10
+ },
+ "181": {
+  "name": "Powder Snow",
+  "pp": 25
+ },
+ "182": {
+  "name": "Protect",
+  "pp": 10
+ },
+ "183": {
+  "name": "Mach Punch",
+  "pp": 30
+ },
+ "184": {
+  "name": "Scary Face",
+  "pp": 10
+ },
+ "185": {
+  "name": "Feint Attack",
+  "pp": 20
+ },
+ "186": {
+  "name": "Sweet Kiss",
+  "pp": 10
+ },
+ "187": {
+  "name": "Belly Drum",
+  "pp": 10
+ },
+ "188": {
+  "name": "Sludge Bomb",
+  "pp": 10
+ },
+ "189": {
+  "name": "Mud-Slap",
+  "pp": 10
+ },
+ "190": {
+  "name": "Octazooka",
+  "pp": 10
+ },
+ "191": {
+  "name": "Spikes",
+  "pp": 20
+ },
+ "192": {
+  "name": "Zap Cannon",
+  "pp": 5
+ },
+ "193": {
+  "name": "Foresight",
+  "pp": 40
+ },
+ "194": {
+  "name": "Destiny Bond",
+  "pp": 5
+ },
+ "195": {
+  "name": "Perish Song",
+  "pp": 5
+ },
+ "196": {
+  "name": "Icy Wind",
+  "pp": 15
+ },
+ "197": {
+  "name": "Detect",
+  "pp": 5
+ },
+ "198": {
+  "name": "Bone Rush",
+  "pp": 10
+ },
+ "199": {
+  "name": "Lock-On",
+  "pp": 5
+ },
+ "200": {
+  "name": "Outrage",
+  "pp": 10
+ },
+ "201": {
+  "name": "Sandstorm",
+  "pp": 10
+ },
+ "202": {
+  "name": "Giga Drain",
+  "pp": 10
+ },
+ "203": {
+  "name": "Endure",
+  "pp": 10
+ },
+ "204": {
+  "name": "Charm",
+  "pp": 5
+ },
+ "205": {
+  "name": "Rollout",
+  "pp": 20
+ },
+ "206": {
+  "name": "False Swipe",
+  "pp": 40
+ },
+ "207": {
+  "name": "Swagger",
+  "pp": 15
+ },
+ "208": {
+  "name": "Milk Drink",
+  "pp": 5
+ },
+ "209": {
+  "name": "Spark",
+  "pp": 20
+ },
+ "210": {
+  "name": "Fury Cutter",
+  "pp": 20
+ },
+ "211": {
+  "name": "Steel Wing",
+  "pp": 25
+ },
+ "212": {
+  "name": "Mean Look",
+  "pp": 5
+ },
+ "213": {
+  "name": "Attract",
+  "pp": 15
+ },
+ "214": {
+  "name": "Sleep Talk",
+  "pp": 10
+ },
+ "215": {
+  "name": "Heal Bell",
+  "pp": 5
+ },
+ "216": {
+  "name": "Return",
+  "pp": 20
+ },
+ "217": {
+  "name": "Present",
+  "pp": 15
+ },
+ "218": {
+  "name": "Frustration",
+  "pp": 20
+ },
+ "219": {
+  "name": "Safeguard",
+  "pp": 25
+ },
+ "220": {
+  "name": "Pain Split",
+  "pp": 20
+ },
+ "221": {
+  "name": "Sacred Fire",
+  "pp": 5
+ },
+ "222": {
+  "name": "Magnitude",
+  "pp": 30
+ },
+ "223": {
+  "name": "Dynamic Punch",
+  "pp": 5
+ },
+ "224": {
+  "name": "Megahorn",
+  "pp": 10
+ },
+ "225": {
+  "name": "Dragon Breath",
+  "pp": 20
+ },
+ "226": {
+  "name": "Baton Pass",
+  "pp": 40
+ },
+ "227": {
+  "name": "Encore",
+  "pp": 5
+ },
+ "228": {
+  "name": "Pursuit",
+  "pp": 20
+ },
+ "229": {
+  "name": "Rapid Spin",
+  "pp": 40
+ },
+ "230": {
+  "name": "Sweet Scent",
+  "pp": 20
+ },
+ "231": {
+  "name": "Iron Tail",
+  "pp": 15
+ },
+ "232": {
+  "name": "Metal Claw",
+  "pp": 35
+ },
+ "233": {
+  "name": "Vital Throw",
+  "pp": 10
+ },
+ "234": {
+  "name": "Morning Sun",
+  "pp": 5
+ },
+ "235": {
+  "name": "Synthesis",
+  "pp": 5
+ },
+ "236": {
+  "name": "Moonlight",
+  "pp": 5
+ },
+ "237": {
+  "name": "Hidden Power",
+  "pp": 15
+ },
+ "238": {
+  "name": "Cross Chop",
+  "pp": 5
+ },
+ "239": {
+  "name": "Twister",
+  "pp": 20
+ },
+ "240": {
+  "name": "Rain Dance",
+  "pp": 5
+ },
+ "241": {
+  "name": "Sunny Day",
+  "pp": 5
+ },
+ "242": {
+  "name": "Crunch",
+  "pp": 15
+ },
+ "243": {
+  "name": "Mirror Coat",
+  "pp": 20
+ },
+ "244": {
+  "name": "Psych Up",
+  "pp": 10
+ },
+ "245": {
+  "name": "Extreme Speed",
+  "pp": 5
+ },
+ "246": {
+  "name": "Ancient Power",
+  "pp": 5
+ },
+ "247": {
+  "name": "Shadow Ball",
+  "pp": 15
+ },
+ "248": {
+  "name": "Future Sight",
+  "pp": 10
+ },
+ "249": {
+  "name": "Rock Smash",
+  "pp": 15
+ },
+ "250": {
+  "name": "Whirlpool",
+  "pp": 15
+ },
+ "251": {
+  "name": "Beat Up",
+  "pp": 10
+ },
+ "252": {
+  "name": "Fake Out",
+  "pp": 5
+ },
+ "253": {
+  "name": "Uproar",
+  "pp": 10
+ },
+ "254": {
+  "name": "Stockpile",
+  "pp": 20
+ },
+ "255": {
+  "name": "Spit Up",
+  "pp": 10
+ },
+ "256": {
+  "name": "Swallow",
+  "pp": 10
+ },
+ "257": {
+  "name": "Heat Wave",
+  "pp": 10
+ },
+ "258": {
+  "name": "Snowscape",
+  "pp": 10
+ },
+ "259": {
+  "name": "Torment",
+  "pp": 15
+ },
+ "260": {
+  "name": "Flatter",
+  "pp": 15
+ },
+ "261": {
+  "name": "Will-O-Wisp",
+  "pp": 15
+ },
+ "262": {
+  "name": "Memento",
+  "pp": 10
+ },
+ "263": {
+  "name": "Facade",
+  "pp": 20
+ },
+ "264": {
+  "name": "Focus Punch",
+  "pp": 20
+ },
+ "265": {
+  "name": "Smelling Salts",
+  "pp": 10
+ },
+ "266": {
+  "name": "Follow Me",
+  "pp": 20
+ },
+ "267": {
+  "name": "Nature Power",
+  "pp": 20
+ },
+ "268": {
+  "name": "Charge",
+  "pp": 20
+ },
+ "269": {
+  "name": "Taunt",
+  "pp": 20
+ },
+ "270": {
+  "name": "Helping Hand",
+  "pp": 20
+ },
+ "271": {
+  "name": "Trick",
+  "pp": 10
+ },
+ "272": {
+  "name": "Role Play",
+  "pp": 10
+ },
+ "273": {
+  "name": "Wish",
+  "pp": 10
+ },
+ "274": {
+  "name": "Assist",
+  "pp": 20
+ },
+ "275": {
+  "name": "Ingrain",
+  "pp": 20
+ },
+ "276": {
+  "name": "Superpower",
+  "pp": 5
+ },
+ "277": {
+  "name": "Magic Coat",
+  "pp": 15
+ },
+ "278": {
+  "name": "Recycle",
+  "pp": 10
+ },
+ "279": {
+  "name": "Revenge",
+  "pp": 10
+ },
+ "280": {
+  "name": "Brick Break",
+  "pp": 15
+ },
+ "281": {
+  "name": "Yawn",
+  "pp": 10
+ },
+ "282": {
+  "name": "Knock Off",
+  "pp": 20
+ },
+ "283": {
+  "name": "Endeavor",
+  "pp": 5
+ },
+ "284": {
+  "name": "Eruption",
+  "pp": 5
+ },
+ "285": {
+  "name": "Skill Swap",
+  "pp": 10
+ },
+ "286": {
+  "name": "Imprison",
+  "pp": 10
+ },
+ "287": {
+  "name": "Refresh",
+  "pp": 20
+ },
+ "288": {
+  "name": "Grudge",
+  "pp": 5
+ },
+ "289": {
+  "name": "Snatch",
+  "pp": 10
+ },
+ "290": {
+  "name": "Secret Power",
+  "pp": 20
+ },
+ "291": {
+  "name": "Dive",
+  "pp": 10
+ },
+ "292": {
+  "name": "Arm Thrust",
+  "pp": 20
+ },
+ "293": {
+  "name": "Camouflage",
+  "pp": 20
+ },
+ "294": {
+  "name": "Tail Glow",
+  "pp": 20
+ },
+ "295": {
+  "name": "Luster Purge",
+  "pp": 10
+ },
+ "296": {
+  "name": "Mist Ball",
+  "pp": 10
+ },
+ "297": {
+  "name": "Feather Dance",
+  "pp": 5
+ },
+ "298": {
+  "name": "Teeter Dance",
+  "pp": 20
+ },
+ "299": {
+  "name": "Blaze Kick",
+  "pp": 10
+ },
+ "300": {
+  "name": "Mud Sport",
+  "pp": 15
+ },
+ "301": {
+  "name": "Ice Ball",
+  "pp": 20
+ },
+ "302": {
+  "name": "Needle Arm",
+  "pp": 15
+ },
+ "303": {
+  "name": "Slack Off",
+  "pp": 5
+ },
+ "304": {
+  "name": "Hyper Voice",
+  "pp": 10
+ },
+ "305": {
+  "name": "Poison Fang",
+  "pp": 15
+ },
+ "306": {
+  "name": "Crush Claw",
+  "pp": 10
+ },
+ "307": {
+  "name": "Blast Burn",
+  "pp": 4
+ },
+ "308": {
+  "name": "Hydro Cannon",
+  "pp": 4
+ },
+ "309": {
+  "name": "Meteor Mash",
+  "pp": 10
+ },
+ "310": {
+  "name": "Astonish",
+  "pp": 15
+ },
+ "311": {
+  "name": "Weather Ball",
+  "pp": 10
+ },
+ "312": {
+  "name": "Aromatherapy",
+  "pp": 5
+ },
+ "313": {
+  "name": "Fake Tears",
+  "pp": 20
+ },
+ "314": {
+  "name": "Air Cutter",
+  "pp": 25
+ },
+ "315": {
+  "name": "Overheat",
+  "pp": 5
+ },
+ "316": {
+  "name": "Odor Sleuth",
+  "pp": 40
+ },
+ "317": {
+  "name": "Rock Tomb",
+  "pp": 15
+ },
+ "318": {
+  "name": "Silver Wind",
+  "pp": 5
+ },
+ "319": {
+  "name": "Metal Sound",
+  "pp": 40
+ },
+ "320": {
+  "name": "Grass Whistle",
+  "pp": 15
+ },
+ "321": {
+  "name": "Tickle",
+  "pp": 20
+ },
+ "322": {
+  "name": "Cosmic Power",
+  "pp": 20
+ },
+ "323": {
+  "name": "Water Spout",
+  "pp": 5
+ },
+ "324": {
+  "name": "Signal Beam",
+  "pp": 15
+ },
+ "325": {
+  "name": "Shadow Punch",
+  "pp": 20
+ },
+ "326": {
+  "name": "Extrasensory",
+  "pp": 20
+ },
+ "327": {
+  "name": "Sky Uppercut",
+  "pp": 15
+ },
+ "328": {
+  "name": "Sand Tomb",
+  "pp": 15
+ },
+ "329": {
+  "name": "Sheer Cold",
+  "pp": 5
+ },
+ "330": {
+  "name": "Muddy Water",
+  "pp": 10
+ },
+ "331": {
+  "name": "Bullet Seed",
+  "pp": 30
+ },
+ "332": {
+  "name": "Aerial Ace",
+  "pp": 20
+ },
+ "333": {
+  "name": "Icicle Spear",
+  "pp": 30
+ },
+ "334": {
+  "name": "Iron Defense",
+  "pp": 15
+ },
+ "335": {
+  "name": "Block",
+  "pp": 5
+ },
+ "336": {
+  "name": "Howl",
+  "pp": 40
+ },
+ "337": {
+  "name": "Dragon Claw",
+  "pp": 15
+ },
+ "338": {
+  "name": "Frenzy Plant",
+  "pp": 4
+ },
+ "339": {
+  "name": "Bulk Up",
+  "pp": 20
+ },
+ "340": {
+  "name": "Bounce",
+  "pp": 5
+ },
+ "341": {
+  "name": "Mud Shot",
+  "pp": 15
+ },
+ "342": {
+  "name": "Poison Tail",
+  "pp": 25
+ },
+ "343": {
+  "name": "Covet",
+  "pp": 25
+ },
+ "344": {
+  "name": "Volt Tackle",
+  "pp": 15
+ },
+ "345": {
+  "name": "Magical Leaf",
+  "pp": 20
+ },
+ "346": {
+  "name": "Water Sport",
+  "pp": 15
+ },
+ "347": {
+  "name": "Calm Mind",
+  "pp": 20
+ },
+ "348": {
+  "name": "Leaf Blade",
+  "pp": 15
+ },
+ "349": {
+  "name": "Dragon Dance",
+  "pp": 20
+ },
+ "350": {
+  "name": "Rock Blast",
+  "pp": 10
+ },
+ "351": {
+  "name": "Shock Wave",
+  "pp": 20
+ },
+ "352": {
+  "name": "Water Pulse",
+  "pp": 20
+ },
+ "353": {
+  "name": "Doom Desire",
+  "pp": 5
+ },
+ "354": {
+  "name": "Psycho Boost",
+  "pp": 5
+ },
+ "355": {
+  "name": "Leech Fang",
+  "pp": 10
+ },
+ "356": {
+  "name": "Air Slash",
+  "pp": 15
+ },
+ "357": {
+  "name": "Aqua Jet",
+  "pp": 20
+ },
+ "358": {
+  "name": "Aqua Tail",
+  "pp": 10
+ },
+ "359": {
+  "name": "Aura Sphere",
+  "pp": 20
+ },
+ "360": {
+  "name": "Avalanche",
+  "pp": 10
+ },
+ "361": {
+  "name": "Brave Bird",
+  "pp": 15
+ },
+ "362": {
+  "name": "Bug Buzz",
+  "pp": 10
+ },
+ "363": {
+  "name": "Bullet Punch",
+  "pp": 30
+ },
+ "364": {
+  "name": "Charge Beam",
+  "pp": 10
+ },
+ "365": {
+  "name": "Close Combat",
+  "pp": 5
+ },
+ "366": {
+  "name": "Cross Poison",
+  "pp": 20
+ },
+ "367": {
+  "name": "Dark Pulse",
+  "pp": 15
+ },
+ "368": {
+  "name": "Discharge",
+  "pp": 15
+ },
+ "369": {
+  "name": "Draco Meteor",
+  "pp": 5
+ },
+ "370": {
+  "name": "Dragon Pulse",
+  "pp": 10
+ },
+ "371": {
+  "name": "Drain Punch",
+  "pp": 10
+ },
+ "372": {
+  "name": "Earth Power",
+  "pp": 10
+ },
+ "373": {
+  "name": "Energy Ball",
+  "pp": 10
+ },
+ "374": {
+  "name": "Focus Blast",
+  "pp": 5
+ },
+ "375": {
+  "name": "Force Palm",
+  "pp": 10
+ },
+ "376": {
+  "name": "Giga Impact",
+  "pp": 5
+ },
+ "377": {
+  "name": "Grass Knot",
+  "pp": 20
+ },
+ "378": {
+  "name": "Gunk Shot",
+  "pp": 5
+ },
+ "379": {
+  "name": "Hammer Arm",
+  "pp": 10
+ },
+ "380": {
+  "name": "Head Smash",
+  "pp": 5
+ },
+ "381": {
+  "name": "Ice Shard",
+  "pp": 30
+ },
+ "382": {
+  "name": "Iron Head",
+  "pp": 15
+ },
+ "383": {
+  "name": "Lava Plume",
+  "pp": 15
+ },
+ "384": {
+  "name": "Magnet Bomb",
+  "pp": 20
+ },
+ "385": {
+  "name": "Mud Bomb",
+  "pp": 10
+ },
+ "386": {
+  "name": "Nasty Plot",
+  "pp": 20
+ },
+ "387": {
+  "name": "Night Slash",
+  "pp": 15
+ },
+ "388": {
+  "name": "Ominous Wind",
+  "pp": 5
+ },
+ "389": {
+  "name": "Power Gem",
+  "pp": 20
+ },
+ "390": {
+  "name": "Power Whip",
+  "pp": 10
+ },
+ "391": {
+  "name": "Psycho Cut",
+  "pp": 20
+ },
+ "392": {
+  "name": "Rock Climb",
+  "pp": 20
+ },
+ "393": {
+  "name": "Rock Polish",
+  "pp": 20
+ },
+ "394": {
+  "name": "Rock Wrecker",
+  "pp": 5
+ },
+ "395": {
+  "name": "Roost",
+  "pp": 5
+ },
+ "396": {
+  "name": "Seed Bomb",
+  "pp": 15
+ },
+ "397": {
+  "name": "Shadow Claw",
+  "pp": 15
+ },
+ "398": {
+  "name": "Shadow Sneak",
+  "pp": 30
+ },
+ "399": {
+  "name": "Vacuum Wave",
+  "pp": 30
+ },
+ "400": {
+  "name": "X-Scissor",
+  "pp": 15
+ },
+ "401": {
+  "name": "Zen Headbutt",
+  "pp": 15
+ },
+ "402": {
+  "name": "Switcheroo",
+  "pp": 10
+ },
+ "403": {
+  "name": "Drill Run",
+  "pp": 10
+ },
+ "404": {
+  "name": "Bulldoze",
+  "pp": 20
+ },
+ "405": {
+  "name": "Electroweb",
+  "pp": 15
+ },
+ "406": {
+  "name": "Flame Charge",
+  "pp": 20
+ },
+ "407": {
+  "name": "Frost Breath",
+  "pp": 10
+ },
+ "408": {
+  "name": "Heart Stamp",
+  "pp": 25
+ },
+ "409": {
+  "name": "Hone Claws",
+  "pp": 15
+ },
+ "410": {
+  "name": "Horn Leech",
+  "pp": 10
+ },
+ "411": {
+  "name": "Coil",
+  "pp": 20
+ },
+ "412": {
+  "name": "Hurricane",
+  "pp": 10
+ },
+ "413": {
+  "name": "Icicle Crash",
+  "pp": 10
+ },
+ "414": {
+  "name": "Work Up",
+  "pp": 30
+ },
+ "415": {
+  "name": "Quiver Dance",
+  "pp": 20
+ },
+ "416": {
+  "name": "Leaf Tornado",
+  "pp": 10
+ },
+ "417": {
+  "name": "Low Sweep",
+  "pp": 20
+ },
+ "418": {
+  "name": "Snarl",
+  "pp": 15
+ },
+ "419": {
+  "name": "Struggle Bug",
+  "pp": 20
+ },
+ "420": {
+  "name": "Steamroller",
+  "pp": 20
+ },
+ "421": {
+  "name": "Storm Throw",
+  "pp": 10
+ },
+ "422": {
+  "name": "Venoshock",
+  "pp": 10
+ },
+ "423": {
+  "name": "Wild Charge",
+  "pp": 15
+ },
+ "424": {
+  "name": "Poison Jab",
+  "pp": 20
+ },
+ "425": {
+  "name": "Acid Spray",
+  "pp": 20
+ },
+ "426": {
+  "name": "Fiery Dance",
+  "pp": 10
+ },
+ "427": {
+  "name": "Clear Smog",
+  "pp": 15
+ },
+ "428": {
+  "name": "Leaf Storm",
+  "pp": 5
+ },
+ "429": {
+  "name": "Stone Edge",
+  "pp": 5
+ },
+ "430": {
+  "name": "Payback",
+  "pp": 10
+ },
+ "431": {
+  "name": "Fire Fang",
+  "pp": 15
+ },
+ "432": {
+  "name": "Ice Fang",
+  "pp": 15
+ },
+ "433": {
+  "name": "Thunder Fang",
+  "pp": 15
+ },
+ "434": {
+  "name": "Flare Blitz",
+  "pp": 15
+ },
+ "435": {
+  "name": "Inferno",
+  "pp": 5
+ },
+ "436": {
+  "name": "Hex",
+  "pp": 10
+ },
+ "437": {
+  "name": "Dual Chop",
+  "pp": 15
+ },
+ "438": {
+  "name": "Double Hit",
+  "pp": 10
+ },
+ "439": {
+  "name": "Cotton Guard",
+  "pp": 10
+ },
+ "440": {
+  "name": "Acrobatics",
+  "pp": 15
+ },
+ "441": {
+  "name": "Flame Burst",
+  "pp": 15
+ },
+ "442": {
+  "name": "U-turn",
+  "pp": 20
+ },
+ "443": {
+  "name": "Volt Switch",
+  "pp": 20
+ },
+ "444": {
+  "name": "Dragon Tail",
+  "pp": 10
+ },
+ "445": {
+  "name": "Circle Throw",
+  "pp": 5
+ },
+ "446": {
+  "name": "Mirror Shot",
+  "pp": 10
+ },
+ "447": {
+  "name": "Wood Hammer",
+  "pp": 15
+ },
+ "448": {
+  "name": "Heal Pulse",
+  "pp": 10
+ },
+ "449": {
+  "name": "Flash Cannon",
+  "pp": 10
+ },
+ "450": {
+  "name": "Bug Bite",
+  "pp": 20
+ },
+ "451": {
+  "name": "Pluck",
+  "pp": 20
+ },
+ "452": {
+  "name": "Shell Smash",
+  "pp": 15
+ },
+ "453": {
+  "name": "Rage Powder",
+  "pp": 20
+ },
+ "454": {
+  "name": "Wake-Up Slap",
+  "pp": 10
+ },
+ "455": {
+  "name": "Razor Shell",
+  "pp": 10
+ },
+ "456": {
+  "name": "Copycat",
+  "pp": 20
+ },
+ "457": {
+  "name": "Miracle Eye",
+  "pp": 40
+ },
+ "458": {
+  "name": "Sucker Punch",
+  "pp": 5
+ },
+ "459": {
+  "name": "Scald",
+  "pp": 15
+ },
+ "460": {
+  "name": "Brine",
+  "pp": 10
+ },
+ "461": {
+  "name": "Fairy Wind",
+  "pp": 30
+ },
+ "462": {
+  "name": "Baby-Doll Eyes",
+  "pp": 10
+ },
+ "463": {
+  "name": "Play Rough",
+  "pp": 10
+ },
+ "464": {
+  "name": "Moonblast",
+  "pp": 15
+ },
+ "465": {
+  "name": "Drain Kiss",
+  "pp": 10
+ },
+ "466": {
+  "name": "Dazzling Gleam",
+  "pp": 10
+ },
+ "467": {
+  "name": "Disarm Cry",
+  "pp": 15
+ },
+ "468": {
+  "name": "Stealth Rock",
+  "pp": 20
+ },
+ "469": {
+  "name": "Toxic Spikes",
+  "pp": 20
+ },
+ "470": {
+  "name": "Healing Wish",
+  "pp": 10
+ },
+ "471": {
+  "name": "Lunar Dance",
+  "pp": 10
+ },
+ "472": {
+  "name": "Tailwind",
+  "pp": 15
+ },
+ "473": {
+  "name": "Boomburst",
+  "pp": 10
+ },
+ "474": {
+  "name": "Incinerate",
+  "pp": 15
+ },
+ "475": {
+  "name": "Worry Seed",
+  "pp": 10
+ },
+ "476": {
+  "name": "Gastro Acid",
+  "pp": 10
+ },
+ "477": {
+  "name": "Geomancy",
+  "pp": 10
+ },
+ "478": {
+  "name": "Flower Guard",
+  "pp": 10
+ },
+ "479": {
+  "name": "Rototiller",
+  "pp": 10
+ },
+ "480": {
+  "name": "Shift Gear",
+  "pp": 10
+ },
+ "481": {
+  "name": "Sticky Web",
+  "pp": 20
+ },
+ "482": {
+  "name": "Stored Power",
+  "pp": 10
+ },
+ "483": {
+  "name": "Acupressure",
+  "pp": 30
+ },
+ "484": {
+  "name": "Punishment",
+  "pp": 5
+ },
+ "485": {
+  "name": "Assurance",
+  "pp": 10
+ },
+ "486": {
+  "name": "Dragon Rush",
+  "pp": 10
+ },
+ "487": {
+  "name": "Dark Void",
+  "pp": 10
+ },
+ "488": {
+  "name": "Feint",
+  "pp": 10
+ },
+ "489": {
+  "name": "Phantom Force",
+  "pp": 10
+ },
+ "490": {
+  "name": "Petal Blizzard",
+  "pp": 15
+ },
+ "491": {
+  "name": "Play Nice",
+  "pp": 10
+ },
+ "492": {
+  "name": "Roar of Time",
+  "pp": 10
+ },
+ "493": {
+  "name": "Spacial Rend",
+  "pp": 5
+ },
+ "494": {
+  "name": "Magma Storm",
+  "pp": 5
+ },
+ "495": {
+  "name": "Final Gambit",
+  "pp": 5
+ },
+ "496": {
+  "name": "Shadow Force",
+  "pp": 5
+ },
+ "497": {
+  "name": "Nuzzle",
+  "pp": 20
+ },
+ "498": {
+  "name": "Retaliate",
+  "pp": 5
+ },
+ "499": {
+  "name": "Metal Bash",
+  "pp": 35
+ },
+ "500": {
+  "name": "Judgment",
+  "pp": 5
+ },
+ "501": {
+  "name": "Freeze-Dry",
+  "pp": 20
+ },
+ "502": {
+  "name": "Psyshock",
+  "pp": 10
+ },
+ "503": {
+  "name": "Round",
+  "pp": 15
+ },
+ "504": {
+  "name": "Tail Slap",
+  "pp": 10
+ },
+ "505": {
+  "name": "Gear Grind",
+  "pp": 15
+ },
+ "506": {
+  "name": "Natural Gift",
+  "pp": 15
+ },
+ "507": {
+  "name": "Chip Away",
+  "pp": 20
+ },
+ "508": {
+  "name": "Smack Down",
+  "pp": 15
+ },
+ "509": {
+  "name": "Hyperspace Hole",
+  "pp": 5
+ },
+ "510": {
+  "name": "Gyro Ball",
+  "pp": 5
+ },
+ "511": {
+  "name": "Hyperspace Fury",
+  "pp": 5
+ },
+ "512": {
+  "name": "Attack Order",
+  "pp": 15
+ },
+ "513": {
+  "name": "Defend Order",
+  "pp": 10
+ },
+ "514": {
+  "name": "Heal Order",
+  "pp": 5
+ },
+ "515": {
+  "name": "Captivate",
+  "pp": 20
+ },
+ "516": {
+  "name": "Defog",
+  "pp": 15
+ },
+ "517": {
+  "name": "Origin Pulse",
+  "pp": 10
+ },
+ "518": {
+  "name": "Precipice Blades",
+  "pp": 10
+ },
+ "519": {
+  "name": "Guard Swap",
+  "pp": 10
+ },
+ "520": {
+  "name": "Steam Eruption",
+  "pp": 5
+ },
+ "521": {
+  "name": "Metal Burst",
+  "pp": 10
+ },
+ "522": {
+  "name": "Me First",
+  "pp": 20
+ },
+ "523": {
+  "name": "Power Swap",
+  "pp": 10
+ },
+ "524": {
+  "name": "Power Trick",
+  "pp": 10
+ },
+ "525": {
+  "name": "Psycho Shift",
+  "pp": 10
+ },
+ "526": {
+  "name": "Wring Out",
+  "pp": 5
+ },
+ "527": {
+  "name": "King's Shield",
+  "pp": 5
+ },
+ "528": {
+  "name": "Psystrike",
+  "pp": 10
+ },
+ "529": {
+  "name": "Autotomize",
+  "pp": 15
+ },
+ "530": {
+  "name": "Diamond Storm",
+  "pp": 5
+ },
+ "531": {
+  "name": "Sludge Wave",
+  "pp": 10
+ },
+ "532": {
+  "name": "Heavy Slam",
+  "pp": 10
+ },
+ "533": {
+  "name": "Synchronoise",
+  "pp": 10
+ },
+ "534": {
+  "name": "Electro Ball",
+  "pp": 10
+ },
+ "535": {
+  "name": "Foul Play",
+  "pp": 15
+ },
+ "536": {
+  "name": "Entrainment",
+  "pp": 15
+ },
+ "537": {
+  "name": "Night Daze",
+  "pp": 10
+ },
+ "538": {
+  "name": "Echoed Voice",
+  "pp": 15
+ },
+ "539": {
+  "name": "Land's Wrath",
+  "pp": 10
+ },
+ "540": {
+  "name": "Oblivion Wing",
+  "pp": 10
+ },
+ "541": {
+  "name": "Heart Swap",
+  "pp": 10
+ },
+ "542": {
+  "name": "Aqua Fang",
+  "pp": 10
+ },
+ "543": {
+  "name": "Sacred Sword",
+  "pp": 15
+ },
+ "544": {
+  "name": "Heat Crash",
+  "pp": 10
+ },
+ "545": {
+  "name": "Head Charge",
+  "pp": 15
+ },
+ "546": {
+  "name": "Techno Blast",
+  "pp": 5
+ },
+ "547": {
+  "name": "Relic Song",
+  "pp": 10
+ },
+ "548": {
+  "name": "Secret Sword",
+  "pp": 10
+ },
+ "549": {
+  "name": "Glaciate",
+  "pp": 10
+ },
+ "550": {
+  "name": "Bolt Strike",
+  "pp": 5
+ },
+ "551": {
+  "name": "Blue Flare",
+  "pp": 5
+ },
+ "552": {
+  "name": "Freeze Shock",
+  "pp": 5
+ },
+ "553": {
+  "name": "Ice Burn",
+  "pp": 5
+ },
+ "554": {
+  "name": "V-create",
+  "pp": 5
+ },
+ "555": {
+  "name": "Fusion Flare",
+  "pp": 5
+ },
+ "556": {
+  "name": "Fusion Bolt",
+  "pp": 5
+ },
+ "557": {
+  "name": "Fell Stinger",
+  "pp": 25
+ },
+ "558": {
+  "name": "Noble Roar",
+  "pp": 30
+ },
+ "559": {
+  "name": "Dragon Ascent",
+  "pp": 5
+ },
+ "560": {
+  "name": "Parting Shot",
+  "pp": 20
+ },
+ "561": {
+  "name": "Topsy-Turvy",
+  "pp": 20
+ },
+ "562": {
+  "name": "Core Enforcer",
+  "pp": 10
+ },
+ "563": {
+  "name": "Chatter",
+  "pp": 20
+ },
+ "564": {
+  "name": "Confide",
+  "pp": 20
+ },
+ "565": {
+  "name": "Water Shuriken",
+  "pp": 20
+ },
+ "566": {
+  "name": "Mystical Fire",
+  "pp": 10
+ },
+ "567": {
+  "name": "Spiky Shield",
+  "pp": 5
+ },
+ "568": {
+  "name": "Eerie Impulse",
+  "pp": 15
+ },
+ "569": {
+  "name": "Hold Back",
+  "pp": 40
+ },
+ "570": {
+  "name": "Infestation",
+  "pp": 20
+ },
+ "571": {
+  "name": "Power-Up Punch",
+  "pp": 20
+ },
+ "572": {
+  "name": "Thousand Arrows",
+  "pp": 10
+ },
+ "573": {
+  "name": "Thousand Waves",
+  "pp": 10
+ },
+ "574": {
+  "name": "Parabolic Charge",
+  "pp": 20
+ },
+ "575": {
+  "name": "Searing Shot",
+  "pp": 5
+ },
+ "576": {
+  "name": "Seed Flare",
+  "pp": 5
+ },
+ "577": {
+  "name": "Accelerock",
+  "pp": 20
+ },
+ "578": {
+  "name": "Anchor Shot",
+  "pp": 20
+ },
+ "579": {
+  "name": "Aurora Veil",
+  "pp": 20
+ },
+ "580": {
+  "name": "Baneful Bunker",
+  "pp": 5
+ },
+ "581": {
+  "name": "Beak Blast",
+  "pp": 15
+ },
+ "582": {
+  "name": "Brutal Swing",
+  "pp": 20
+ },
+ "583": {
+  "name": "Burn Up",
+  "pp": 5
+ },
+ "584": {
+  "name": "Clanging Scales",
+  "pp": 5
+ },
+ "585": {
+  "name": "Darkest Lariat",
+  "pp": 10
+ },
+ "586": {
+  "name": "Dragon Hammer",
+  "pp": 15
+ },
+ "587": {
+  "name": "Fire Lash",
+  "pp": 15
+ },
+ "588": {
+  "name": "First Impression",
+  "pp": 10
+ },
+ "589": {
+  "name": "Fleur Cannon",
+  "pp": 5
+ },
+ "590": {
+  "name": "Floral Healing",
+  "pp": 10
+ },
+ "591": {
+  "name": "Gear Up",
+  "pp": 20
+ },
+ "592": {
+  "name": "High Horsepower",
+  "pp": 10
+ },
+ "593": {
+  "name": "Ice Hammer",
+  "pp": 10
+ },
+ "594": {
+  "name": "Laser Focus",
+  "pp": 30
+ },
+ "595": {
+  "name": "Leafage",
+  "pp": 40
+ },
+ "596": {
+  "name": "Liquidation",
+  "pp": 10
+ },
+ "597": {
+  "name": "Lunge",
+  "pp": 10
+ },
+ "598": {
+  "name": "Moongeist Beam",
+  "pp": 5
+ },
+ "599": {
+  "name": "Multi-Attack",
+  "pp": 10
+ },
+ "600": {
+  "name": "Nature's Madness",
+  "pp": 10
+ },
+ "601": {
+  "name": "Pollen Puff",
+  "pp": 15
+ },
+ "602": {
+  "name": "Power Trip",
+  "pp": 10
+ },
+ "603": {
+  "name": "Prism Laser",
+  "pp": 4
+ },
+ "604": {
+  "name": "Psychic Fangs",
+  "pp": 10
+ },
+ "605": {
+  "name": "Purify",
+  "pp": 20
+ },
+ "606": {
+  "name": "Revelation Dance",
+  "pp": 15
+ },
+ "607": {
+  "name": "Shadow Bone",
+  "pp": 10
+ },
+ "608": {
+  "name": "Shell Trap",
+  "pp": 5
+ },
+ "609": {
+  "name": "Shore Up",
+  "pp": 5
+ },
+ "610": {
+  "name": "Smart Strike",
+  "pp": 10
+ },
+ "611": {
+  "name": "Solar Blade",
+  "pp": 10
+ },
+ "612": {
+  "name": "Sparkling Aria",
+  "pp": 10
+ },
+ "613": {
+  "name": "Spectral Thief",
+  "pp": 10
+ },
+ "614": {
+  "name": "Speed Swap",
+  "pp": 10
+ },
+ "615": {
+  "name": "Spirit Shackle",
+  "pp": 10
+ },
+ "616": {
+  "name": "Spotlight",
+  "pp": 15
+ },
+ "617": {
+  "name": "Stomping Tantrum",
+  "pp": 10
+ },
+ "618": {
+  "name": "Strength Sap",
+  "pp": 5
+ },
+ "619": {
+  "name": "Sunsteel Strike",
+  "pp": 5
+ },
+ "620": {
+  "name": "Tearful Look",
+  "pp": 20
+ },
+ "621": {
+  "name": "Throat Chop",
+  "pp": 15
+ },
+ "622": {
+  "name": "Toxic Thread",
+  "pp": 20
+ },
+ "623": {
+  "name": "Trop Kick",
+  "pp": 10
+ },
+ "624": {
+  "name": "Zing Zap",
+  "pp": 10
+ },
+ "625": {
+  "name": "Electric Terrain",
+  "pp": 10
+ },
+ "626": {
+  "name": "Grassy Terrain",
+  "pp": 10
+ },
+ "627": {
+  "name": "Misty Terrain",
+  "pp": 10
+ },
+ "628": {
+  "name": "Psychic Terrain",
+  "pp": 10
+ },
+ "629": {
+  "name": "Grass Pledge",
+  "pp": 10
+ },
+ "630": {
+  "name": "Fire Pledge",
+  "pp": 10
+ },
+ "631": {
+  "name": "Water Pledge",
+  "pp": 10
+ },
+ "632": {
+  "name": "Trick Room",
+  "pp": 5
+ },
+ "633": {
+  "name": "Magic Room",
+  "pp": 10
+ },
+ "634": {
+  "name": "Wonder Room",
+  "pp": 10
+ },
+ "635": {
+  "name": "Crafty Guard",
+  "pp": 10
+ },
+ "636": {
+  "name": "Mat Block",
+  "pp": 10
+ },
+ "637": {
+  "name": "Quick Guard",
+  "pp": 15
+ },
+ "638": {
+  "name": "Wide Guard",
+  "pp": 10
+ },
+ "639": {
+  "name": "Aqua Ring",
+  "pp": 20
+ },
+ "640": {
+  "name": "Aromatic Mist",
+  "pp": 20
+ },
+ "641": {
+  "name": "Belch",
+  "pp": 10
+ },
+ "642": {
+  "name": "Bestow",
+  "pp": 15
+ },
+ "643": {
+  "name": "Fling",
+  "pp": 10
+ },
+ "644": {
+  "name": "Flying Press",
+  "pp": 10
+ },
+ "645": {
+  "name": "Gravity",
+  "pp": 5
+ },
+ "646": {
+  "name": "Guard Split",
+  "pp": 10
+ },
+ "647": {
+  "name": "Heal Block",
+  "pp": 15
+ },
+ "648": {
+  "name": "Ion Deluge",
+  "pp": 25
+ },
+ "649": {
+  "name": "Lucky Chant",
+  "pp": 30
+ },
+ "650": {
+  "name": "Magnet Rise",
+  "pp": 10
+ },
+ "651": {
+  "name": "Magnetic Flux",
+  "pp": 20
+ },
+ "652": {
+  "name": "Powder",
+  "pp": 20
+ },
+ "653": {
+  "name": "Power Split",
+  "pp": 10
+ },
+ "654": {
+  "name": "Reflect Type",
+  "pp": 15
+ },
+ "655": {
+  "name": "Simple Beam",
+  "pp": 15
+ },
+ "656": {
+  "name": "Soak",
+  "pp": 20
+ },
+ "657": {
+  "name": "Telekinesis",
+  "pp": 15
+ },
+ "658": {
+  "name": "Trick-or-Treat",
+  "pp": 20
+ },
+ "659": {
+  "name": "Venom Drench",
+  "pp": 20
+ },
+ "660": {
+  "name": "Forest's Curse",
+  "pp": 20
+ },
+ "661": {
+  "name": "Mind Blown",
+  "pp": 5
+ },
+ "662": {
+  "name": "Photon Geyser",
+  "pp": 5
+ },
+ "663": {
+  "name": "Plasma Fists",
+  "pp": 15
+ },
+ "664": {
+  "name": "Electrify",
+  "pp": 20
+ },
+ "665": {
+  "name": "Embargo",
+  "pp": 15
+ },
+ "666": {
+  "name": "Fairy Lock",
+  "pp": 10
+ },
+ "667": {
+  "name": "Light of Ruin",
+  "pp": 5
+ },
+ "668": {
+  "name": "Trump Card",
+  "pp": 5
+ },
+ "669": {
+  "name": "After You",
+  "pp": 15
+ },
+ "670": {
+  "name": "Instruct",
+  "pp": 15
+ },
+ "671": {
+  "name": "Quash",
+  "pp": 15
+ },
+ "672": {
+  "name": "Happy Hour",
+  "pp": 30
+ },
+ "673": {
+  "name": "Double Iron Bash",
+  "pp": 5
+ },
+ "674": {
+  "name": "Last Resort",
+  "pp": 5
+ },
+ "675": {
+  "name": "Sky Drop",
+  "pp": 10
+ },
+ "676": {
+  "name": "Celebrate",
+  "pp": 40
+ },
+ "677": {
+  "name": "Hold Hands",
+  "pp": 40
+ },
+ "678": {
+  "name": "Dynamax Cannon",
+  "pp": 5
+ },
+ "679": {
+  "name": "Snipe Shot",
+  "pp": 15
+ },
+ "680": {
+  "name": "Jaw Lock",
+  "pp": 10
+ },
+ "681": {
+  "name": "Stuff Cheeks",
+  "pp": 10
+ },
+ "682": {
+  "name": "No Retreat",
+  "pp": 5
+ },
+ "683": {
+  "name": "Tar Shot",
+  "pp": 15
+ },
+ "684": {
+  "name": "Magic Powder",
+  "pp": 20
+ },
+ "685": {
+  "name": "Dragon Darts",
+  "pp": 10
+ },
+ "686": {
+  "name": "Teatime",
+  "pp": 10
+ },
+ "687": {
+  "name": "Octolock",
+  "pp": 15
+ },
+ "688": {
+  "name": "Bolt Beak",
+  "pp": 10
+ },
+ "689": {
+  "name": "Fishious Rend",
+  "pp": 5
+ },
+ "690": {
+  "name": "Court Change",
+  "pp": 10
+ },
+ "691": {
+  "name": "Clangorous Soul",
+  "pp": 5
+ },
+ "692": {
+  "name": "Body Press",
+  "pp": 10
+ },
+ "693": {
+  "name": "Decorate",
+  "pp": 15
+ },
+ "694": {
+  "name": "Drum Beating",
+  "pp": 10
+ },
+ "695": {
+  "name": "Snap Trap",
+  "pp": 5
+ },
+ "696": {
+  "name": "Pyro Ball",
+  "pp": 5
+ },
+ "697": {
+  "name": "Behemoth Blade",
+  "pp": 5
+ },
+ "698": {
+  "name": "Behemoth Bash",
+  "pp": 5
+ },
+ "699": {
+  "name": "Aura Wheel",
+  "pp": 10
+ },
+ "700": {
+  "name": "Breaking Swipe",
+  "pp": 10
+ },
+ "701": {
+  "name": "Branch Poke",
+  "pp": 40
+ },
+ "702": {
+  "name": "Overdrive",
+  "pp": 10
+ },
+ "703": {
+  "name": "Apple Acid",
+  "pp": 10
+ },
+ "704": {
+  "name": "Grav Apple",
+  "pp": 10
+ },
+ "705": {
+  "name": "Spirit Break",
+  "pp": 15
+ },
+ "706": {
+  "name": "Strange Steam",
+  "pp": 10
+ },
+ "707": {
+  "name": "Life Dew",
+  "pp": 10
+ },
+ "708": {
+  "name": "Obstruct",
+  "pp": 5
+ },
+ "709": {
+  "name": "False Surrender",
+  "pp": 10
+ },
+ "710": {
+  "name": "Meteor Assault",
+  "pp": 4
+ },
+ "711": {
+  "name": "Eternabeam",
+  "pp": 5
+ },
+ "712": {
+  "name": "Steel Beam",
+  "pp": 5
+ },
+ "713": {
+  "name": "Expanding Force",
+  "pp": 20
+ },
+ "714": {
+  "name": "Steel Roller",
+  "pp": 5
+ },
+ "715": {
+  "name": "Scale Shot",
+  "pp": 25
+ },
+ "716": {
+  "name": "Meteor Beam",
+  "pp": 10
+ },
+ "717": {
+  "name": "Shell Side Arm",
+  "pp": 10
+ },
+ "718": {
+  "name": "Misty Explosion",
+  "pp": 5
+ },
+ "719": {
+  "name": "Grassy Glide",
+  "pp": 20
+ },
+ "720": {
+  "name": "Rising Voltage",
+  "pp": 20
+ },
+ "721": {
+  "name": "Terrain Pulse",
+  "pp": 10
+ },
+ "722": {
+  "name": "Skitter Smack",
+  "pp": 10
+ },
+ "723": {
+  "name": "Burning Jealousy",
+  "pp": 5
+ },
+ "724": {
+  "name": "Lash Out",
+  "pp": 5
+ },
+ "725": {
+  "name": "Poltergeist",
+  "pp": 5
+ },
+ "726": {
+  "name": "Corrosive Gas",
+  "pp": 40
+ },
+ "727": {
+  "name": "Coaching",
+  "pp": 10
+ },
+ "728": {
+  "name": "Flip Turn",
+  "pp": 20
+ },
+ "729": {
+  "name": "Triple Axel",
+  "pp": 10
+ },
+ "730": {
+  "name": "Dual Wingbeat",
+  "pp": 10
+ },
+ "731": {
+  "name": "Scorching Sands",
+  "pp": 10
+ },
+ "732": {
+  "name": "Jungle Healing",
+  "pp": 5
+ },
+ "733": {
+  "name": "Wicked Blow",
+  "pp": 5
+ },
+ "734": {
+  "name": "Surging Strikes",
+  "pp": 5
+ },
+ "735": {
+  "name": "Freezing Glare",
+  "pp": 10
+ },
+ "736": {
+  "name": "Thunderous Kick",
+  "pp": 10
+ },
+ "737": {
+  "name": "Fiery Wrath",
+  "pp": 10
+ },
+ "738": {
+  "name": "Thunder Cage",
+  "pp": 15
+ },
+ "739": {
+  "name": "Dragon Energy",
+  "pp": 5
+ },
+ "740": {
+  "name": "Astral Barrage",
+  "pp": 5
+ },
+ "741": {
+  "name": "Glacial Lance",
+  "pp": 5
+ },
+ "742": {
+  "name": "Forbidden Spell",
+  "pp": 1
+ },
+ "743": {
+  "name": "Zippy Zap",
+  "pp": 5
+ },
+ "744": {
+  "name": "Sappy Seed",
+  "pp": 5
+ },
+ "745": {
+  "name": "Freezy Frost",
+  "pp": 5
+ },
+ "746": {
+  "name": "Sparkly Swirl",
+  "pp": 5
+ },
+ "747": {
+  "name": "Bouncy Bubble",
+  "pp": 5
+ },
+ "748": {
+  "name": "Sonic Slash",
+  "pp": 10
+ },
+ "749": {
+  "name": "Draco Barrage",
+  "pp": 5
+ },
+ "750": {
+  "name": "Stone Axe",
+  "pp": 15
+ },
+ "751": {
+  "name": "Headlong Rush",
+  "pp": 5
+ },
+ "752": {
+  "name": "Victory Dance",
+  "pp": 20
+ },
+ "753": {
+  "name": "Inferno Parade",
+  "pp": 15
+ },
+ "754": {
+  "name": "Ceaseless Edge",
+  "pp": 15
+ },
+ "755": {
+  "name": "Triple Arrows",
+  "pp": 15
+ },
+ "756": {
+  "name": "Barb Barrage",
+  "pp": 15
+ },
+ "757": {
+  "name": "Chloroblast",
+  "pp": 15
+ },
+ "758": {
+  "name": "Bitter Malice",
+  "pp": 15
+ },
+ "759": {
+  "name": "Esper Wing",
+  "pp": 10
+ },
+ "760": {
+  "name": "Dire Claw",
+  "pp": 15
+ },
+ "761": {
+  "name": "Mountain Gale",
+  "pp": 5
+ },
+ "762": {
+  "name": "Psyshield Bash",
+  "pp": 10
+ },
+ "763": {
+  "name": "Mystical Power",
+  "pp": 10
+ },
+ "764": {
+  "name": "Wave Crash",
+  "pp": 15
+ },
+ "765": {
+  "name": "Flower Trick",
+  "pp": 10
+ },
+ "766": {
+  "name": "Torch Song",
+  "pp": 10
+ },
+ "767": {
+  "name": "Aqua Step",
+  "pp": 10
+ },
+ "768": {
+  "name": "Hyper Drill",
+  "pp": 10
+ },
+ "769": {
+  "name": "Armor Cannon",
+  "pp": 5
+ },
+ "770": {
+  "name": "Bitter Blade",
+  "pp": 10
+ },
+ "771": {
+  "name": "Aqua Cutter",
+  "pp": 10
+ },
+ "772": {
+  "name": "Rage Fist",
+  "pp": 10
+ },
+ "773": {
+  "name": "Glaive Rush",
+  "pp": 10
+ },
+ "774": {
+  "name": "Last Respects",
+  "pp": 10
+ },
+ "775": {
+  "name": "Shed Tail",
+  "pp": 10
+ },
+ "776": {
+  "name": "Jet Punch",
+  "pp": 15
+ },
+ "777": {
+  "name": "Spin Out",
+  "pp": 5
+ },
+ "778": {
+  "name": "Collision Course",
+  "pp": 5
+ },
+ "779": {
+  "name": "Electro Drift",
+  "pp": 5
+ },
+ "780": {
+  "name": "Revival Blessing",
+  "pp": 1
+ },
+ "781": {
+  "name": "Gigaton Hammer",
+  "pp": 5
+ },
+ "782": {
+  "name": "Raging Bull",
+  "pp": 10
+ },
+ "783": {
+  "name": "Twin Beam",
+  "pp": 10
+ },
+ "784": {
+  "name": "Kowtow Cleave",
+  "pp": 10
+ },
+ "785": {
+  "name": "Double Shock",
+  "pp": 5
+ },
+ "786": {
+  "name": "Trailblaze",
+  "pp": 20
+ },
+ "787": {
+  "name": "Pounce",
+  "pp": 10
+ },
+ "788": {
+  "name": "Make It Rain",
+  "pp": 5
+ },
+ "789": {
+  "name": "Population Bomb",
+  "pp": 10
+ },
+ "790": {
+  "name": "Lunar Blessing",
+  "pp": 5
+ },
+ "791": {
+  "name": "Take Heart",
+  "pp": 5
+ },
+ "792": {
+  "name": "Silk Trap",
+  "pp": 5
+ },
+ "793": {
+  "name": "Axe Kick",
+  "pp": 10
+ },
+ "794": {
+  "name": "Lumina Crash",
+  "pp": 10
+ },
+ "795": {
+  "name": "Ice Spinner",
+  "pp": 15
+ },
+ "796": {
+  "name": "Salt Cure",
+  "pp": 15
+ },
+ "797": {
+  "name": "Triple Dive",
+  "pp": 10
+ },
+ "798": {
+  "name": "Mortal Spin",
+  "pp": 15
+ },
+ "799": {
+  "name": "Fillet Away",
+  "pp": 10
+ },
+ "800": {
+  "name": "Chilly Reception",
+  "pp": 10
+ },
+ "801": {
+  "name": "Chilling Water",
+  "pp": 20
+ },
+ "802": {
+  "name": "Comeuppance",
+  "pp": 10
+ },
+ "803": {
+  "name": "Tidy Up",
+  "pp": 10
+ },
+ "804": {
+  "name": "Ruination",
+  "pp": 10
+ },
+ "805": {
+  "name": "Psyblade",
+  "pp": 15
+ },
+ "806": {
+  "name": "Hydro Steam",
+  "pp": 15
+ },
+ "807": {
+  "name": "Bleakwind Storm",
+  "pp": 10
+ },
+ "808": {
+  "name": "Wildbolt Storm",
+  "pp": 10
+ },
+ "809": {
+  "name": "Sandsear Storm",
+  "pp": 10
+ },
+ "810": {
+  "name": "Springtide Storm",
+  "pp": 10
+ },
+ "811": {
+  "name": "Blood Moon",
+  "pp": 5
+ },
+ "812": {
+  "name": "Matcha Gotcha",
+  "pp": 5
+ },
+ "813": {
+  "name": "Ivy Cudgel",
+  "pp": 10
+ },
+ "814": {
+  "name": "Electro Shot",
+  "pp": 10
+ },
+ "815": {
+  "name": "Thunderclap",
+  "pp": 5
+ },
+ "816": {
+  "name": "Tachyon Cutter",
+  "pp": 10
+ },
+ "817": {
+  "name": "Psychic Noise",
+  "pp": 10
+ },
+ "818": {
+  "name": "Upper Hand",
+  "pp": 10
+ },
+ "819": {
+  "name": "Fickle Beam",
+  "pp": 10
+ },
+ "820": {
+  "name": "Burning Bulwark",
+  "pp": 10
+ },
+ "821": {
+  "name": "Placeholder",
+  "pp": 0
+ },
+ "822": {
+  "name": "Mighty Cleave",
+  "pp": 10
+ },
+ "823": {
+  "name": "Hard Press",
+  "pp": 10
+ },
+ "824": {
+  "name": "Dragon Cheer",
+  "pp": 10
+ },
+ "825": {
+  "name": "Alluring Voice",
+  "pp": 10
+ },
+ "826": {
+  "name": "Temper Flare",
+  "pp": 10
+ },
+ "827": {
+  "name": "Soupercell Slam",
+  "pp": 15
+ },
+ "828": {
+  "name": "Malignant Chain",
+  "pp": 15
+ },
+ "829": {
+  "name": "Placeholder",
+  "pp": 0
+ },
+ "830": {
+  "name": "Placeholder",
+  "pp": 0
+ },
+ "831": {
+  "name": "Placeholder",
+  "pp": 0
+ },
+ "832": {
+  "name": "Placeholder",
+  "pp": 0
+ },
+ "833": {
+  "name": "Placeholder",
+  "pp": 0
+ },
+ "834": {
+  "name": "Placeholder",
+  "pp": 0
+ },
+ "835": {
+  "name": "Placeholder",
+  "pp": 0
+ },
+ "836": {
+  "name": "Placeholder",
+  "pp": 0
+ },
+ "837": {
+  "name": "Placeholder",
+  "pp": 0
+ },
+ "838": {
+  "name": "Placeholder",
+  "pp": 0
+ },
+ "839": {
+  "name": "Placeholder",
+  "pp": 0
+ },
+ "840": {
+  "name": "Placeholder",
+  "pp": 0
+ },
+ "841": {
+  "name": "Placeholder",
+  "pp": 0
+ },
+ "842": {
+  "name": "Placeholder",
+  "pp": 0
+ },
+ "843": {
+  "name": "Placeholder",
+  "pp": 0
+ },
+ "844": {
+  "name": "Placeholder",
+  "pp": 0
+ },
+ "845": {
+  "name": "Placeholder",
+  "pp": 0
+ },
+ "846": {
+  "name": "Placeholder",
+  "pp": 0
+ },
+ "847": {
+  "name": "Placeholder",
+  "pp": 0
+ },
+ "848": {
+  "name": "Z-Move 1",
+  "pp": 1
+ },
+ "849": {
+  "name": "Z-Move 2",
+  "pp": 1
+ },
+ "850": {
+  "name": "Z-Move 3",
+  "pp": 1
+ },
+ "851": {
+  "name": "Z-Move 4",
+  "pp": 1
+ },
+ "852": {
+  "name": "Z-Move 5",
+  "pp": 1
+ },
+ "853": {
+  "name": "Z-Move 6",
+  "pp": 1
+ },
+ "854": {
+  "name": "Z-Move 7",
+  "pp": 1
+ },
+ "855": {
+  "name": "Z-Move 8",
+  "pp": 1
+ },
+ "856": {
+  "name": "Z-Move 9",
+  "pp": 1
+ },
+ "857": {
+  "name": "Z-Move 10",
+  "pp": 1
+ },
+ "858": {
+  "name": "Z-Move 11",
+  "pp": 1
+ },
+ "859": {
+  "name": "Z-Move 12",
+  "pp": 1
+ },
+ "860": {
+  "name": "Z-Move 13",
+  "pp": 1
+ },
+ "861": {
+  "name": "Z-Move 14",
+  "pp": 1
+ },
+ "862": {
+  "name": "Z-Move 15",
+  "pp": 1
+ },
+ "863": {
+  "name": "Z-Move 16",
+  "pp": 1
+ },
+ "864": {
+  "name": "Z-Move 17",
+  "pp": 1
+ },
+ "865": {
+  "name": "Z-Move 18",
+  "pp": 1
+ },
+ "866": {
+  "name": "Z-Move 19",
+  "pp": 1
+ },
+ "867": {
+  "name": "Z-Move 20",
+  "pp": 1
+ },
+ "868": {
+  "name": "Z-Move 21",
+  "pp": 1
+ },
+ "869": {
+  "name": "Z-Move 22",
+  "pp": 1
+ },
+ "870": {
+  "name": "Z-Move 23",
+  "pp": 1
+ },
+ "871": {
+  "name": "Z-Move 24",
+  "pp": 1
+ },
+ "872": {
+  "name": "Z-Move 25",
+  "pp": 1
+ },
+ "873": {
+  "name": "Z-Move 26",
+  "pp": 1
+ },
+ "874": {
+  "name": "Z-Move 27",
+  "pp": 1
+ },
+ "875": {
+  "name": "Z-Move 28",
+  "pp": 1
+ },
+ "876": {
+  "name": "Z-Move 29",
+  "pp": 1
+ },
+ "877": {
+  "name": "Z-Move 30",
+  "pp": 1
+ },
+ "878": {
+  "name": "Z-Move 31",
+  "pp": 1
+ },
+ "879": {
+  "name": "Z-Move 32",
+  "pp": 1
+ },
+ "880": {
+  "name": "Z-Move 33",
+  "pp": 1
+ },
+ "881": {
+  "name": "Z-Move 34",
+  "pp": 1
+ },
+ "882": {
+  "name": "Z-Move 35",
+  "pp": 1
+ },
+ "883": {
+  "name": "Z-Move 36",
+  "pp": 1
+ },
+ "884": {
+  "name": "Z-Move 37",
+  "pp": 1
+ },
+ "885": {
+  "name": "Z-Move 38",
+  "pp": 1
+ },
+ "886": {
+  "name": "Z-Move 39",
+  "pp": 1
+ },
+ "887": {
+  "name": "Z-Move 40",
+  "pp": 1
+ },
+ "888": {
+  "name": "Z-Move 41",
+  "pp": 1
+ },
+ "889": {
+  "name": "Z-Move 42",
+  "pp": 1
+ },
+ "890": {
+  "name": "Z-Move 43",
+  "pp": 1
+ },
+ "891": {
+  "name": "Z-Move 44",
+  "pp": 1
+ },
+ "892": {
+  "name": "Z-Move 45",
+  "pp": 1
+ },
+ "893": {
+  "name": "Z-Move 46",
+  "pp": 1
+ },
+ "894": {
+  "name": "Z-Move 47",
+  "pp": 1
+ },
+ "895": {
+  "name": "Z-Move 48",
+  "pp": 1
+ },
+ "896": {
+  "name": "Z-Move 49",
+  "pp": 1
+ },
+ "897": {
+  "name": "Z-Move 50",
+  "pp": 1
+ },
+ "898": {
+  "name": "Z-Move 51",
+  "pp": 1
+ },
+ "899": {
+  "name": "Z-Move 52",
+  "pp": 1
+ },
+ "900": {
+  "name": "Z-Move 53",
+  "pp": 1
+ },
+ "901": {
+  "name": "Guard",
+  "pp": 10
+ },
+ "902": {
+  "name": "Strike",
+  "pp": 10
+ },
+ "903": {
+  "name": "Strike",
+  "pp": 10
+ },
+ "904": {
+  "name": "Knuckle",
+  "pp": 10
+ },
+ "905": {
+  "name": "Knuckle",
+  "pp": 10
+ },
+ "906": {
+  "name": "Airstream",
+  "pp": 10
+ },
+ "907": {
+  "name": "Airstream",
+  "pp": 10
+ },
+ "908": {
+  "name": "Ooze",
+  "pp": 10
+ },
+ "909": {
+  "name": "Ooze",
+  "pp": 10
+ },
+ "910": {
+  "name": "Quake",
+  "pp": 10
+ },
+ "911": {
+  "name": "Quake",
+  "pp": 10
+ },
+ "912": {
+  "name": "Rockfall",
+  "pp": 10
+ },
+ "913": {
+  "name": "Rockfall",
+  "pp": 10
+ },
+ "914": {
+  "name": "Flutterby",
+  "pp": 10
+ },
+ "915": {
+  "name": "Flutterby",
+  "pp": 10
+ },
+ "916": {
+  "name": "Phantasm",
+  "pp": 10
+ },
+ "917": {
+  "name": "Phantasm",
+  "pp": 10
+ },
+ "918": {
+  "name": "Steelspike",
+  "pp": 10
+ },
+ "919": {
+  "name": "Steelspike",
+  "pp": 10
+ },
+ "920": {
+  "name": "Flare",
+  "pp": 10
+ },
+ "921": {
+  "name": "Flare",
+  "pp": 10
+ },
+ "922": {
+  "name": "Geyser",
+  "pp": 10
+ },
+ "923": {
+  "name": "Geyser",
+  "pp": 10
+ },
+ "924": {
+  "name": "Overgrowth",
+  "pp": 10
+ },
+ "925": {
+  "name": "Overgrowth",
+  "pp": 10
+ },
+ "926": {
+  "name": "Lightning",
+  "pp": 10
+ },
+ "927": {
+  "name": "Lightning",
+  "pp": 10
+ },
+ "928": {
+  "name": "Mindstorm",
+  "pp": 10
+ },
+ "929": {
+  "name": "Mindstorm",
+  "pp": 10
+ },
+ "930": {
+  "name": "Hailstorm",
+  "pp": 10
+ },
+ "931": {
+  "name": "Hailstorm",
+  "pp": 10
+ },
+ "932": {
+  "name": "Wyrmwind",
+  "pp": 10
+ },
+ "933": {
+  "name": "Wyrmwind",
+  "pp": 10
+ },
+ "934": {
+  "name": "Darkness",
+  "pp": 10
+ },
+ "935": {
+  "name": "Darkness",
+  "pp": 10
+ },
+ "936": {
+  "name": "Starfall",
+  "pp": 10
+ },
+ "937": {
+  "name": "Starfall",
+  "pp": 10
+ },
+ "938": {
+  "name": "Vine Lash",
+  "pp": 10
+ },
+ "939": {
+  "name": "Vine Lash",
+  "pp": 10
+ },
+ "940": {
+  "name": "Wildfire",
+  "pp": 10
+ },
+ "941": {
+  "name": "Wildfire",
+  "pp": 10
+ },
+ "942": {
+  "name": "Cannonade",
+  "pp": 10
+ },
+ "943": {
+  "name": "Cannonade",
+  "pp": 10
+ },
+ "944": {
+  "name": "Befuddle",
+  "pp": 10
+ },
+ "945": {
+  "name": "Befuddle",
+  "pp": 10
+ },
+ "946": {
+  "name": "Voltcrash",
+  "pp": 10
+ },
+ "947": {
+  "name": "Voltcrash",
+  "pp": 10
+ },
+ "948": {
+  "name": "Goldrush",
+  "pp": 10
+ },
+ "949": {
+  "name": "Goldrush",
+  "pp": 10
+ },
+ "950": {
+  "name": "Chistrike",
+  "pp": 10
+ },
+ "951": {
+  "name": "Chistrike",
+  "pp": 10
+ },
+ "952": {
+  "name": "Terror",
+  "pp": 10
+ },
+ "953": {
+  "name": "Terror",
+  "pp": 10
+ },
+ "954": {
+  "name": "Foamburst",
+  "pp": 10
+ },
+ "955": {
+  "name": "Foamburst",
+  "pp": 10
+ },
+ "956": {
+  "name": "Resonance",
+  "pp": 10
+ },
+ "957": {
+  "name": "Resonance",
+  "pp": 10
+ },
+ "958": {
+  "name": "Cuddle",
+  "pp": 10
+ },
+ "959": {
+  "name": "Cuddle",
+  "pp": 10
+ },
+ "960": {
+  "name": "Replenish",
+  "pp": 10
+ },
+ "961": {
+  "name": "Replenish",
+  "pp": 10
+ },
+ "962": {
+  "name": "Malodor",
+  "pp": 10
+ },
+ "963": {
+  "name": "Malodor",
+  "pp": 10
+ },
+ "964": {
+  "name": "Meltdown",
+  "pp": 10
+ },
+ "965": {
+  "name": "Meltdown",
+  "pp": 10
+ },
+ "966": {
+  "name": "Drum Solo",
+  "pp": 10
+ },
+ "967": {
+  "name": "Drum Solo",
+  "pp": 10
+ },
+ "968": {
+  "name": "Fireball",
+  "pp": 10
+ },
+ "969": {
+  "name": "Fireball",
+  "pp": 10
+ },
+ "970": {
+  "name": "Hydrosnipe",
+  "pp": 10
+ },
+ "971": {
+  "name": "Hydrosnipe",
+  "pp": 10
+ },
+ "972": {
+  "name": "Windrage",
+  "pp": 10
+ },
+ "973": {
+  "name": "Windrage",
+  "pp": 10
+ },
+ "974": {
+  "name": "Gravitas",
+  "pp": 10
+ },
+ "975": {
+  "name": "Gravitas",
+  "pp": 10
+ },
+ "976": {
+  "name": "Stonesurge",
+  "pp": 10
+ },
+ "977": {
+  "name": "Stonesurge",
+  "pp": 10
+ },
+ "978": {
+  "name": "Volcalith",
+  "pp": 10
+ },
+ "979": {
+  "name": "Volcalith",
+  "pp": 10
+ },
+ "980": {
+  "name": "Tartness",
+  "pp": 10
+ },
+ "981": {
+  "name": "Tartness",
+  "pp": 10
+ },
+ "982": {
+  "name": "Sweetness",
+  "pp": 10
+ },
+ "983": {
+  "name": "Sweetness",
+  "pp": 10
+ },
+ "984": {
+  "name": "Sandblast",
+  "pp": 10
+ },
+ "985": {
+  "name": "Sandblast",
+  "pp": 10
+ },
+ "986": {
+  "name": "Stunshock",
+  "pp": 10
+ },
+ "987": {
+  "name": "Stunshock",
+  "pp": 10
+ },
+ "988": {
+  "name": "Centiferno",
+  "pp": 10
+ },
+ "989": {
+  "name": "Centiferno",
+  "pp": 10
+ },
+ "990": {
+  "name": "Smite",
+  "pp": 10
+ },
+ "991": {
+  "name": "Smite",
+  "pp": 10
+ },
+ "992": {
+  "name": "Snooze",
+  "pp": 10
+ },
+ "993": {
+  "name": "Snooze",
+  "pp": 10
+ },
+ "994": {
+  "name": "Finale",
+  "pp": 10
+ },
+ "995": {
+  "name": "Finale",
+  "pp": 10
+ },
+ "996": {
+  "name": "Steelsurge",
+  "pp": 10
+ },
+ "997": {
+  "name": "Steelsurge",
+  "pp": 10
+ },
+ "998": {
+  "name": "Depletion",
+  "pp": 10
+ },
+ "999": {
+  "name": "Depletion",
+  "pp": 10
+ },
+ "1000": {
+  "name": "One Blow",
+  "pp": 10
+ },
+ "1001": {
+  "name": "One Blow",
+  "pp": 10
+ },
+ "1002": {
+  "name": "Rapid Flow",
+  "pp": 10
+ },
+ "1003": {
+  "name": "Rapid Flow",
+  "pp": 10
+ }
+}

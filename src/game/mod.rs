@@ -69,6 +69,15 @@ pub struct Species {
     /// confidently, because the wrong number is still a valid one.
     #[serde(default)]
     pub dex: Option<u32>,
+    /// Which form this is, when the game gives several species the same name:
+    /// "Alolan" for the Grimer that is not the usual one. Shown beside the name
+    /// and never written to a save, where the name has to stay the game's own.
+    #[serde(default)]
+    pub form: Option<String>,
+    /// This form's file name in PokéAPI's sprites, such as "10112" or
+    /// "412-sandy". `dex` would show the base form.
+    #[serde(default)]
+    pub art: Option<String>,
     /// Sprite file stem, joined with `sprites.base_url` from the manifest.
     #[serde(default)]
     pub sprite: Option<String>,
@@ -78,6 +87,16 @@ pub struct Species {
     /// Moves this species can learn. Empty means "inherit from the base form".
     #[serde(default)]
     pub learnset: Vec<String>,
+}
+
+impl Species {
+    /// The name with its form, for telling apart species the game does not.
+    pub fn label(&self) -> String {
+        match &self.form {
+            Some(form) => format!("{} ({form})", self.name),
+            None => self.name.clone(),
+        }
+    }
 }
 
 #[derive(Debug, Clone, Copy, Deserialize)]
@@ -318,7 +337,7 @@ impl GamePack {
             .filter(|(id, _)| **id > 0)
             .map(|(id, s)| NamedId {
                 id: *id,
-                name: s.name.clone(),
+                name: s.label(),
             })
             .collect();
         species_sorted.sort_by_key(|s| s.id);
@@ -661,6 +680,7 @@ mod tests {
             pack("soulgold", "Pokémon SoulGold"),
             pack("unbound", "Pokémon Unbound"),
             pack("heartandsoul", "Pokémon Heart and Soul"),
+            pack("radicalred", "Pokémon Radical Red"),
         ];
         let guess = |file: &str| guess_from_file_name(&packs, file);
 
@@ -672,6 +692,7 @@ mod tests {
         );
         assert_eq!(guess("Pokémon Unbound (v2.1.1.1).sav"), Some(2));
         assert_eq!(guess("unbound.sav"), Some(2));
+        assert_eq!(guess("Radical Red (4.10).sav"), Some(4));
         assert_eq!(guess("Soul Gold (v1.1.4).sav"), Some(1));
         assert_eq!(guess("SEAGLASS_v3.sav"), Some(0));
         assert_eq!(guess("my save.sav"), None, "names no game");

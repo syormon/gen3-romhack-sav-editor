@@ -21,6 +21,16 @@ pub fn get_species_name(id: u32) -> String {
         .unwrap_or_else(|| format!("Species #{id}"))
 }
 
+/// The species' name with its form, "Grimer (Alolan)", for display only: a
+/// nickname is judged against [`get_species_name`], the game's own spelling.
+pub fn get_species_label(id: u32) -> String {
+    game::current()
+        .species
+        .get(&id)
+        .map(|s| s.label())
+        .unwrap_or_else(|| get_species_name(id))
+}
+
 pub fn get_item_name(id: u32) -> String {
     if id == 0 {
         return "(None)".to_string();
@@ -608,7 +618,7 @@ pub fn get_item_sprite_url(item_id: u32, name: Option<&str>) -> String {
 ///
 /// Sources, each optional and configured per game in `game.json`:
 ///
-/// 1. PokéAPI artwork, for ids that are National Dex numbers;
+/// 1. PokéAPI artwork, for a form's `art` and ids that are National Dex numbers;
 /// 2. the game's own sprites, from each species' `sprite` field;
 /// 3. Pokémon Showdown's slug-addressed sprites;
 /// 4. the base species' artwork, for forms nothing else covers.
@@ -618,7 +628,7 @@ pub fn sprite_candidates(species_id: u32, is_shiny: bool) -> Vec<String> {
     let mons = format!("{POKEAPI_BASE}/pokemon");
     let mut urls: Vec<String> = Vec::new();
 
-    let push_pokeapi = |urls: &mut Vec<String>, id: u32| {
+    let push_pokeapi = |urls: &mut Vec<String>, id: &str| {
         if is_shiny {
             urls.push(format!("{mons}/other/home/shiny/{id}.png"));
             urls.push(format!("{mons}/shiny/{id}.png"));
@@ -627,6 +637,17 @@ pub fn sprite_candidates(species_id: u32, is_shiny: bool) -> Vec<String> {
             urls.push(format!("{mons}/{id}.png"));
         }
     };
+
+    if cfg.national_dex_max_id > 0
+        && let Some(art) = pack.species.get(&species_id).and_then(|s| s.art.as_ref())
+    {
+        push_pokeapi(&mut urls, art);
+        // Some forms have no shiny picture; the form matters more.
+        if is_shiny {
+            urls.push(format!("{mons}/other/home/{art}.png"));
+            urls.push(format!("{mons}/{art}.png"));
+        }
+    }
 
     // PokéAPI addresses sprites by National Dex number. A game whose species
     // ids are its own numbering has to say so, or every shifted species gets a
@@ -640,7 +661,7 @@ pub fn sprite_candidates(species_id: u32, is_shiny: bool) -> Vec<String> {
         && cfg.national_dex_max_id > 0
         && dex <= cfg.national_dex_max_id
     {
-        push_pokeapi(&mut urls, dex);
+        push_pokeapi(&mut urls, &dex.to_string());
     }
 
     let own_sprite = pack
@@ -675,7 +696,7 @@ pub fn sprite_candidates(species_id: u32, is_shiny: bool) -> Vec<String> {
     }
 
     if let Some(base_id) = base_form_id(species_id) {
-        push_pokeapi(&mut urls, base_id);
+        push_pokeapi(&mut urls, &base_id.to_string());
     }
 
     urls

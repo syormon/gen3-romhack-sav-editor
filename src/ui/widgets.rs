@@ -165,6 +165,16 @@ pub struct SearchPicker {
     pub focus: bool,
 }
 
+/// Whether every word of the query appears in the name, in any order, so both
+/// "alolan grimer" and "grimer alola" find "Grimer (Alolan)".
+pub fn matches_words(name: &str, query: &str) -> bool {
+    let name = name.to_lowercase();
+    query
+        .to_lowercase()
+        .split_whitespace()
+        .all(|word| name.contains(word))
+}
+
 impl SearchPicker {
     pub fn new(salt: impl Into<String>, width: f32) -> Self {
         Self {
@@ -209,7 +219,7 @@ impl SearchPicker {
         }
 
         let matches: Vec<(u32, String, bool)> = entries
-            .filter(|(_, name, _)| q.is_empty() || name.to_lowercase().contains(&q))
+            .filter(|(_, name, _)| matches_words(name, &q))
             .take(400)
             .collect();
 

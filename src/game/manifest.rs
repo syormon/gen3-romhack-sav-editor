@@ -878,6 +878,9 @@ pub struct Behavior {
     /// hidden ability, and abilities 1 and 2 come from the personality's low
     /// bit. Otherwise the record's field is the slot itself.
     pub hidden_ability_flag: bool,
+    /// The game sets a Pokémon's obedience bit as it leaves a compact box,
+    /// where there is no room to keep it (Radical Red does, Unbound does not).
+    pub unboxing_sets_obedience: bool,
     /// Level given to a newly created Pokémon.
     pub new_level: u8,
     /// Per-species overrides for the level above.
@@ -950,6 +953,7 @@ impl Default for Behavior {
             never_shiny: Vec::new(),
             item_pockets_exact: false,
             hidden_ability_flag: false,
+            unboxing_sets_obedience: false,
             new_level: 5,
             new_level_species: Vec::new(),
             new_level_ranges: Vec::new(),

@@ -82,7 +82,7 @@ impl Inspector {
         Self {
             backup_ivs: mon.ivs,
             backup_evs: mon.evs,
-            species_query: crate::engine::lookup::get_species_name(mon.species),
+            species_query: crate::engine::lookup::get_species_label(mon.species),
             species_picker_open: false,
             move_picker: None,
             move_query: String::new(),
@@ -975,7 +975,7 @@ impl EditorApp {
         let species = crate::engine::lookup::all_species_list();
         let q = query.trim().to_lowercase();
         let exact = species.iter().find(|s| s.name.to_lowercase() == q);
-        let partial = species.iter().find(|s| s.name.to_lowercase().contains(&q));
+        let partial = species.iter().find(|s| widgets::matches_words(&s.name, &q));
         let matched = exact.or(partial).filter(|_| !q.is_empty());
 
         let response = egui::Modal::new(egui::Id::new("add-modal")).show(ctx, |ui| {

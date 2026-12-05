@@ -520,6 +520,87 @@ fn a_flagged_ability_follows_the_games_own_lookup() {
     assert_eq!(slot(true, 0, true, false), 0);
 }
 
+/// A Pokémon joining the party is told from one already there by its blank
+/// battle half. That starts at 0x50 in a Gen 3 record even where boxed records
+/// are only 58 bytes; measuring from 58 takes in carried-over data, and the
+/// Pokémon is left pointing at a piece of mail.
+#[test]
+fn the_battle_half_does_not_depend_on_the_box_record() {
+    for (folder, start) in [("unbound", 0x50), ("radicalred", 0x50), ("seaglass", 0x50)] {
+        let dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .join("assets")
+            .join(folder);
+        let pack = crate::game::GamePack::load(&dir).expect("pack loads");
+        let found = crate::engine::mon_writer::battle_half(pack.layout());
+        assert_eq!(found, start, "{folder}");
+    }
+}
+
+/// Species that share the game's name are told apart, while the name itself,
+/// which nicknames are judged against, stays the game's own.
+#[test]
+fn species_that_share_a_name_are_told_apart() {
+    for folder in [
+        "radicalred",
+        "unbound",
+        "heartandsoul",
+        "soulgold",
+        "seaglass",
+    ] {
+        let dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .join("assets")
+            .join(folder);
+        let pack = crate::game::GamePack::load(&dir).expect("pack loads");
+        let mut seen = std::collections::HashMap::new();
+        for (id, s) in pack.species.iter().filter(|(_, s)| s.name != "?") {
+            if let Some(other) = seen.insert(s.label(), id) {
+                panic!("{folder}: {id} and {other} are both {}", s.label());
+            }
+        }
+    }
+    let dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("assets/radicalred");
+    let pack = crate::game::GamePack::load(&dir).expect("pack loads");
+    let grimer = &pack.species[&1034];
+    assert_eq!(grimer.name, "Grimer");
+    assert_eq!(grimer.label(), "Grimer (Alolan)");
+    assert_eq!(grimer.art.as_deref(), Some("10112"));
+    // The Seviian Nymble is the lower id here; the ordinary one comes later.
+    assert_eq!(pack.species[&1200].label(), "Nymble (Seviian)");
+    assert_eq!(pack.species[&1316].label(), "Nymble");
+}
+
+/// Facts about Radical Red read from its ROM. It shares CFRU's layout with
+/// Unbound, so this pins what the two do differently.
+#[test]
+fn the_radical_red_pack_matches_its_rom() {
+    let load = |folder: &str| {
+        let dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .join("assets")
+            .join(folder);
+        crate::game::GamePack::load(&dir).expect("pack loads")
+    };
+    let (pack, unbound) = (load("radicalred"), load("unbound"));
+
+    assert_eq!(pack.layout().sector_signature, 0x0801_2025);
+    assert_eq!(pack.behavior().shiny_threshold, 8);
+    assert!(pack.behavior().unboxing_sets_obedience);
+    assert!(!unbound.behavior().unboxing_sets_obedience);
+
+    // The same box table, entry for entry.
+    let extra = pack.layout().extra_boxes.as_ref().expect("boxes 20 to 25");
+    assert_eq!(pack.layout().total_boxes + extra.boxes.len(), 25);
+
+    let sprigatito = pack.species.get(&921).expect("species 921");
+    assert_eq!(sprigatito.name, "Sprigatito");
+    assert_eq!(sprigatito.dex, Some(906));
+    // Cinderace's is Protean's number under the name the game shows for it.
+    let libero = pack.abilities.iter().find(|(_, n)| *n == "Libero");
+    assert!(
+        *libero.expect("Libero").0 > 255,
+        "a display name, not a real id"
+    );
+}
+
 /// Facts about Seaglass read from its ROM's setter and species table.
 #[test]
 fn the_seaglass_pack_matches_its_rom() {

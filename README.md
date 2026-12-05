@@ -12,6 +12,7 @@ The following editors were helpful in understanding how to read each romhack:
 | Unbound | https://github.com/Zannael/PUSE | `gen3_plain` + `cfru_compact` boxes | 100% |
 | Seaglass | https://github.com/Ehsan516/seaglass-save-editor | `gen3_shuffled` | 100% |
 | Heart and Soul | - (read from the ROM) | `gen3_shuffled` + `"gen3_fields": "expansion"` | 100% |
+| Radical Red | - (read from the ROM) | `gen3_plain` + `cfru_compact` boxes | only Box 1 checked against a real save |
 | FireRed Rocket Edition | - | - | 0% |
 
 
@@ -51,6 +52,8 @@ id. Only `name` is required:
   }
 }
 ```
+
+`form` and `art` are for species that share a name. `name` must stay exactly as the game spells it (it decides whether a Pokémon counts as nicknamed), so a regional form goes in `form`; `art` is that form's file name in [PokéAPI's sprites](https://github.com/PokeAPI/sprites).
 
 ### The manifest
 

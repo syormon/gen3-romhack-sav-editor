@@ -72993,6 +72993,7 @@
  },
  "956": {
   "name": "RATTATA-A",
+  "art": "10091",
   "stats": {
    "hp": 30,
    "attack": 56,
@@ -73071,6 +73072,7 @@
  },
  "957": {
   "name": "RATICATE-A",
+  "art": "10092",
   "stats": {
    "hp": 75,
    "attack": 71,
@@ -73158,6 +73160,7 @@
  },
  "958": {
   "name": "RAICHU-A",
+  "art": "10100",
   "stats": {
    "hp": 60,
    "attack": 85,
@@ -73241,6 +73244,7 @@
  },
  "959": {
   "name": "SANDSHREW-A",
+  "art": "10101",
   "stats": {
    "hp": 50,
    "attack": 75,
@@ -73334,6 +73338,7 @@
  },
  "960": {
   "name": "SANDSLASH-A",
+  "art": "10102",
   "stats": {
    "hp": 75,
    "attack": 100,
@@ -73427,6 +73432,7 @@
  },
  "961": {
   "name": "VULPIX-A",
+  "art": "10103",
   "stats": {
    "hp": 38,
    "attack": 41,
@@ -73503,6 +73509,7 @@
  },
  "962": {
   "name": "NINETALES-A",
+  "art": "10104",
   "stats": {
    "hp": 73,
    "attack": 67,
@@ -73576,6 +73583,7 @@
  },
  "963": {
   "name": "DIGLETT-A",
+  "art": "10105",
   "stats": {
    "hp": 10,
    "attack": 55,
@@ -73650,6 +73658,7 @@
  },
  "964": {
   "name": "DUGTRIO-A",
+  "art": "10106",
   "stats": {
    "hp": 35,
    "attack": 100,
@@ -73732,6 +73741,7 @@
  },
  "965": {
   "name": "MEOWTH-A",
+  "art": "10107",
   "stats": {
    "hp": 40,
    "attack": 35,
@@ -73820,6 +73830,7 @@
  },
  "966": {
   "name": "PERSIAN-A",
+  "art": "10108",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -73914,6 +73925,7 @@
  },
  "967": {
   "name": "GEODUDE-A",
+  "art": "10109",
   "stats": {
    "hp": 40,
    "attack": 80,
@@ -74000,6 +74012,7 @@
  },
  "968": {
   "name": "GRAVELER-A",
+  "art": "10110",
   "stats": {
    "hp": 55,
    "attack": 95,
@@ -74089,6 +74102,7 @@
  },
  "969": {
   "name": "GOLEM-A",
+  "art": "10111",
   "stats": {
    "hp": 80,
    "attack": 120,
@@ -74185,6 +74199,7 @@
  },
  "970": {
   "name": "GRIMER-A",
+  "art": "10112",
   "stats": {
    "hp": 80,
    "attack": 80,
@@ -74286,6 +74301,7 @@
  },
  "971": {
   "name": "MUK-A",
+  "art": "10113",
   "stats": {
    "hp": 105,
    "attack": 105,
@@ -74391,6 +74407,7 @@
  },
  "972": {
   "name": "EXEGGUTOR-A",
+  "art": "10114",
   "stats": {
    "hp": 95,
    "attack": 105,
@@ -74475,6 +74492,7 @@
  },
  "973": {
   "name": "MAROWAK-A",
+  "art": "10115",
   "stats": {
    "hp": 60,
    "attack": 80,
@@ -74578,6 +74596,7 @@
  },
  "974": {
   "name": "MEOWTH-G",
+  "art": "10161",
   "stats": {
    "hp": 50,
    "attack": 65,
@@ -74655,6 +74674,7 @@
  },
  "975": {
   "name": "PONYTA-G",
+  "art": "10162",
   "stats": {
    "hp": 50,
    "attack": 85,
@@ -74714,6 +74734,7 @@
  },
  "976": {
   "name": "RAPIDASH-G",
+  "art": "10163",
   "stats": {
    "hp": 65,
    "attack": 100,
@@ -74782,6 +74803,7 @@
  },
  "977": {
   "name": "SLOWPOKE-G",
+  "art": "10164",
   "stats": {
    "hp": 90,
    "attack": 65,
@@ -74865,6 +74887,7 @@
  },
  "978": {
   "name": "SLOWBRO-G",
+  "art": "10165",
   "stats": {
    "hp": 95,
    "attack": 100,
@@ -74972,6 +74995,7 @@
  },
  "979": {
   "name": "FARFETCH'D-G",
+  "art": "10166",
   "stats": {
    "hp": 52,
    "attack": 95,
@@ -75032,6 +75056,7 @@
  },
  "980": {
   "name": "WEEZING-G",
+  "art": "10167",
   "stats": {
    "hp": 65,
    "attack": 90,
@@ -75115,6 +75140,7 @@
  },
  "981": {
   "name": "MR. MIME-G",
+  "art": "10168",
   "stats": {
    "hp": 50,
    "attack": 65,
@@ -75208,6 +75234,7 @@
  },
  "982": {
   "name": "ARTICUNO-G",
+  "art": "10169",
   "stats": {
    "hp": 90,
    "attack": 85,
@@ -75276,6 +75303,7 @@
  },
  "983": {
   "name": "ZAPDOS-G",
+  "art": "10170",
   "stats": {
    "hp": 90,
    "attack": 125,
@@ -75345,6 +75373,7 @@
  },
  "984": {
   "name": "MOLTRES-G",
+  "art": "10171",
   "stats": {
    "hp": 90,
    "attack": 85,
@@ -75413,6 +75442,7 @@
  },
  "985": {
   "name": "SLOWKING-G",
+  "art": "10172",
   "stats": {
    "hp": 95,
    "attack": 65,
@@ -75521,6 +75551,7 @@
  },
  "986": {
   "name": "CORSOLA-G",
+  "art": "10173",
   "stats": {
    "hp": 60,
    "attack": 55,
@@ -75601,6 +75632,7 @@
  },
  "987": {
   "name": "ZIGZAGOON-G",
+  "art": "10174",
   "stats": {
    "hp": 38,
    "attack": 30,
@@ -75673,6 +75705,7 @@
  },
  "988": {
   "name": "LINOONE-G",
+  "art": "10175",
   "stats": {
    "hp": 78,
    "attack": 70,
@@ -75753,6 +75786,7 @@
  },
  "989": {
   "name": "DARUMAKA-G",
+  "art": "10176",
   "stats": {
    "hp": 70,
    "attack": 90,
@@ -75826,6 +75860,7 @@
  },
  "990": {
   "name": "DARMANITAN-G",
+  "art": "10177",
   "stats": {
    "hp": 105,
    "attack": 140,
@@ -75910,6 +75945,7 @@
  },
  "991": {
   "name": "YAMASK-G",
+  "art": "10179",
   "stats": {
    "hp": 38,
    "attack": 55,
@@ -75977,6 +76013,7 @@
  },
  "992": {
   "name": "STUNFISK-G",
+  "art": "10180",
   "stats": {
    "hp": 109,
    "attack": 81,
@@ -76047,6 +76084,7 @@
  },
  "993": {
   "name": "GROWLITHE-H",
+  "art": "10229",
   "stats": {
    "hp": 60,
    "attack": 75,
@@ -76111,6 +76149,7 @@
  },
  "994": {
   "name": "ARCANINE-H",
+  "art": "10230",
   "stats": {
    "hp": 95,
    "attack": 115,
@@ -76182,6 +76221,7 @@
  },
  "995": {
   "name": "VOLTORB-H",
+  "art": "10231",
   "stats": {
    "hp": 40,
    "attack": 30,
@@ -76242,6 +76282,7 @@
  },
  "996": {
   "name": "ELECTRODE-H",
+  "art": "10232",
   "stats": {
    "hp": 60,
    "attack": 50,
@@ -76305,6 +76346,7 @@
  },
  "997": {
   "name": "TYPHLOSION-H",
+  "art": "10233",
   "stats": {
    "hp": 73,
    "attack": 84,
@@ -76380,6 +76422,7 @@
  },
  "998": {
   "name": "QWILFISH-H",
+  "art": "10234",
   "stats": {
    "hp": 65,
    "attack": 95,
@@ -76441,6 +76484,7 @@
  },
  "999": {
   "name": "SNEASEL-H",
+  "art": "10235",
   "stats": {
    "hp": 55,
    "attack": 95,
@@ -76513,6 +76557,7 @@
  },
  "1000": {
   "name": "SAMUROTT-H",
+  "art": "10236",
   "stats": {
    "hp": 90,
    "attack": 108,
@@ -76588,6 +76633,7 @@
  },
  "1001": {
   "name": "LILLIGANT-H",
+  "art": "10237",
   "stats": {
    "hp": 70,
    "attack": 105,
@@ -76655,6 +76701,7 @@
  },
  "1002": {
   "name": "ZORUA-H",
+  "art": "10238",
   "stats": {
    "hp": 35,
    "attack": 60,
@@ -76716,6 +76763,7 @@
  },
  "1003": {
   "name": "ZOROARK-H",
+  "art": "10239",
   "stats": {
    "hp": 55,
    "attack": 100,
@@ -76787,6 +76835,7 @@
  },
  "1004": {
   "name": "BRAVIARY-H",
+  "art": "10240",
   "stats": {
    "hp": 110,
    "attack": 83,
@@ -76855,6 +76904,7 @@
  },
  "1005": {
   "name": "SLIGGOO-H",
+  "art": "10241",
   "stats": {
    "hp": 58,
    "attack": 75,
@@ -76915,6 +76965,7 @@
  },
  "1006": {
   "name": "GOODRA-H",
+  "art": "10242",
   "stats": {
    "hp": 80,
    "attack": 100,
@@ -76987,6 +77038,7 @@
  },
  "1007": {
   "name": "AVALUGG-H",
+  "art": "10243",
   "stats": {
    "hp": 95,
    "attack": 127,
@@ -77054,6 +77106,7 @@
  },
  "1008": {
   "name": "DECIDUEYE-H",
+  "art": "10244",
   "stats": {
    "hp": 88,
    "attack": 112,
@@ -77126,6 +77179,8 @@
  },
  "1009": {
   "name": "PIKACHU",
+  "form": "Cosplay",
+  "art": "10085",
   "stats": {
    "hp": 35,
    "attack": 55,
@@ -77146,6 +77201,8 @@
  },
  "1010": {
   "name": "PIKACHU",
+  "form": "Rock Star",
+  "art": "10080",
   "stats": {
    "hp": 35,
    "attack": 55,
@@ -77166,6 +77223,8 @@
  },
  "1011": {
   "name": "PIKACHU",
+  "form": "Belle",
+  "art": "10081",
   "stats": {
    "hp": 35,
    "attack": 55,
@@ -77186,6 +77245,8 @@
  },
  "1012": {
   "name": "PIKACHU",
+  "form": "Pop Star",
+  "art": "10082",
   "stats": {
    "hp": 35,
    "attack": 55,
@@ -77206,6 +77267,8 @@
  },
  "1013": {
   "name": "PIKACHU",
+  "form": "PhD",
+  "art": "10083",
   "stats": {
    "hp": 35,
    "attack": 55,
@@ -77226,6 +77289,8 @@
  },
  "1014": {
   "name": "PIKACHU",
+  "form": "Libre",
+  "art": "10084",
   "stats": {
    "hp": 35,
    "attack": 55,
@@ -77246,6 +77311,8 @@
  },
  "1015": {
   "name": "PIKACHU",
+  "form": "Original Cap",
+  "art": "10094",
   "stats": {
    "hp": 35,
    "attack": 55,
@@ -77266,6 +77333,8 @@
  },
  "1016": {
   "name": "PIKACHU",
+  "form": "Hoenn Cap",
+  "art": "10095",
   "stats": {
    "hp": 35,
    "attack": 55,
@@ -77286,6 +77355,8 @@
  },
  "1017": {
   "name": "PIKACHU",
+  "form": "Sinnoh Cap",
+  "art": "10096",
   "stats": {
    "hp": 35,
    "attack": 55,
@@ -77306,6 +77377,8 @@
  },
  "1018": {
   "name": "PIKACHU",
+  "form": "Unova Cap",
+  "art": "10097",
   "stats": {
    "hp": 35,
    "attack": 55,
@@ -77326,6 +77399,8 @@
  },
  "1019": {
   "name": "PIKACHU",
+  "form": "Kalos Cap",
+  "art": "10098",
   "stats": {
    "hp": 35,
    "attack": 55,
@@ -77346,6 +77421,8 @@
  },
  "1020": {
   "name": "PIKACHU",
+  "form": "Alola Cap",
+  "art": "10099",
   "stats": {
    "hp": 35,
    "attack": 55,
@@ -77366,6 +77443,8 @@
  },
  "1021": {
   "name": "PIKACHU",
+  "form": "Partner Cap",
+  "art": "10148",
   "stats": {
    "hp": 35,
    "attack": 55,
@@ -77386,6 +77465,8 @@
  },
  "1022": {
   "name": "PIKACHU",
+  "form": "World Cap",
+  "art": "10160",
   "stats": {
    "hp": 35,
    "attack": 55,
@@ -77406,6 +77487,8 @@
  },
  "1023": {
   "name": "PICHU",
+  "form": "Spiky-eared",
+  "art": "172-spiky-eared",
   "stats": {
    "hp": 20,
    "attack": 40,
@@ -77426,6 +77509,8 @@
  },
  "1024": {
   "name": "UNOWN",
+  "form": "B",
+  "art": "201-b",
   "stats": {
    "hp": 48,
    "attack": 72,
@@ -77446,6 +77531,8 @@
  },
  "1025": {
   "name": "UNOWN",
+  "form": "C",
+  "art": "201-c",
   "stats": {
    "hp": 48,
    "attack": 72,
@@ -77466,6 +77553,8 @@
  },
  "1026": {
   "name": "UNOWN",
+  "form": "D",
+  "art": "201-d",
   "stats": {
    "hp": 48,
    "attack": 72,
@@ -77486,6 +77575,8 @@
  },
  "1027": {
   "name": "UNOWN",
+  "form": "E",
+  "art": "201-e",
   "stats": {
    "hp": 48,
    "attack": 72,
@@ -77506,6 +77597,8 @@
  },
  "1028": {
   "name": "UNOWN",
+  "form": "F",
+  "art": "201-f",
   "stats": {
    "hp": 48,
    "attack": 72,
@@ -77526,6 +77619,8 @@
  },
  "1029": {
   "name": "UNOWN",
+  "form": "G",
+  "art": "201-g",
   "stats": {
    "hp": 48,
    "attack": 72,
@@ -77546,6 +77641,8 @@
  },
  "1030": {
   "name": "UNOWN",
+  "form": "H",
+  "art": "201-h",
   "stats": {
    "hp": 48,
    "attack": 72,
@@ -77566,6 +77663,8 @@
  },
  "1031": {
   "name": "UNOWN",
+  "form": "I",
+  "art": "201-i",
   "stats": {
    "hp": 48,
    "attack": 72,
@@ -77586,6 +77685,8 @@
  },
  "1032": {
   "name": "UNOWN",
+  "form": "J",
+  "art": "201-j",
   "stats": {
    "hp": 48,
    "attack": 72,
@@ -77606,6 +77707,8 @@
  },
  "1033": {
   "name": "UNOWN",
+  "form": "K",
+  "art": "201-k",
   "stats": {
    "hp": 48,
    "attack": 72,
@@ -77626,6 +77729,8 @@
  },
  "1034": {
   "name": "UNOWN",
+  "form": "L",
+  "art": "201-l",
   "stats": {
    "hp": 48,
    "attack": 72,
@@ -77646,6 +77751,8 @@
  },
  "1035": {
   "name": "UNOWN",
+  "form": "M",
+  "art": "201-m",
   "stats": {
    "hp": 48,
    "attack": 72,
@@ -77666,6 +77773,8 @@
  },
  "1036": {
   "name": "UNOWN",
+  "form": "N",
+  "art": "201-n",
   "stats": {
    "hp": 48,
    "attack": 72,
@@ -77686,6 +77795,8 @@
  },
  "1037": {
   "name": "UNOWN",
+  "form": "O",
+  "art": "201-o",
   "stats": {
    "hp": 48,
    "attack": 72,
@@ -77706,6 +77817,8 @@
  },
  "1038": {
   "name": "UNOWN",
+  "form": "P",
+  "art": "201-p",
   "stats": {
    "hp": 48,
    "attack": 72,
@@ -77726,6 +77839,8 @@
  },
  "1039": {
   "name": "UNOWN",
+  "form": "Q",
+  "art": "201-q",
   "stats": {
    "hp": 48,
    "attack": 72,
@@ -77746,6 +77861,8 @@
  },
  "1040": {
   "name": "UNOWN",
+  "form": "R",
+  "art": "201-r",
   "stats": {
    "hp": 48,
    "attack": 72,
@@ -77766,6 +77883,8 @@
  },
  "1041": {
   "name": "UNOWN",
+  "form": "S",
+  "art": "201-s",
   "stats": {
    "hp": 48,
    "attack": 72,
@@ -77786,6 +77905,8 @@
  },
  "1042": {
   "name": "UNOWN",
+  "form": "T",
+  "art": "201-t",
   "stats": {
    "hp": 48,
    "attack": 72,
@@ -77806,6 +77927,8 @@
  },
  "1043": {
   "name": "UNOWN",
+  "form": "U",
+  "art": "201-u",
   "stats": {
    "hp": 48,
    "attack": 72,
@@ -77826,6 +77949,8 @@
  },
  "1044": {
   "name": "UNOWN",
+  "form": "V",
+  "art": "201-v",
   "stats": {
    "hp": 48,
    "attack": 72,
@@ -77846,6 +77971,8 @@
  },
  "1045": {
   "name": "UNOWN",
+  "form": "W",
+  "art": "201-w",
   "stats": {
    "hp": 48,
    "attack": 72,
@@ -77866,6 +77993,8 @@
  },
  "1046": {
   "name": "UNOWN",
+  "form": "X",
+  "art": "201-x",
   "stats": {
    "hp": 48,
    "attack": 72,
@@ -77886,6 +78015,8 @@
  },
  "1047": {
   "name": "UNOWN",
+  "form": "Y",
+  "art": "201-y",
   "stats": {
    "hp": 48,
    "attack": 72,
@@ -77906,6 +78037,8 @@
  },
  "1048": {
   "name": "UNOWN",
+  "form": "Z",
+  "art": "201-z",
   "stats": {
    "hp": 48,
    "attack": 72,
@@ -77926,6 +78059,8 @@
  },
  "1049": {
   "name": "UNOWN",
+  "form": "!",
+  "art": "201-exclamation",
   "stats": {
    "hp": 48,
    "attack": 72,
@@ -77946,6 +78081,8 @@
  },
  "1050": {
   "name": "UNOWN",
+  "form": "?",
+  "art": "201-question",
   "stats": {
    "hp": 48,
    "attack": 72,
@@ -77966,6 +78103,8 @@
  },
  "1051": {
   "name": "CASTFORM",
+  "form": "Sunny",
+  "art": "10013",
   "stats": {
    "hp": 70,
    "attack": 70,
@@ -77986,6 +78125,8 @@
  },
  "1052": {
   "name": "CASTFORM",
+  "form": "Rainy",
+  "art": "10014",
   "stats": {
    "hp": 70,
    "attack": 70,
@@ -78006,6 +78147,8 @@
  },
  "1053": {
   "name": "CASTFORM",
+  "form": "Snowy",
+  "art": "10015",
   "stats": {
    "hp": 70,
    "attack": 70,
@@ -78026,6 +78169,8 @@
  },
  "1054": {
   "name": "DEOXYS",
+  "form": "Attack",
+  "art": "10001",
   "stats": {
    "hp": 50,
    "attack": 180,
@@ -78138,6 +78283,8 @@
  },
  "1055": {
   "name": "DEOXYS",
+  "form": "Defense",
+  "art": "10002",
   "stats": {
    "hp": 50,
    "attack": 70,
@@ -78252,6 +78399,8 @@
  },
  "1056": {
   "name": "DEOXYS",
+  "form": "Speed",
+  "art": "10003",
   "stats": {
    "hp": 50,
    "attack": 95,
@@ -78365,6 +78514,8 @@
  },
  "1057": {
   "name": "BURMY",
+  "form": "Sandy",
+  "art": "412-sandy",
   "stats": {
    "hp": 40,
    "attack": 29,
@@ -78385,6 +78536,8 @@
  },
  "1058": {
   "name": "BURMY",
+  "form": "Trash",
+  "art": "412-trash",
   "stats": {
    "hp": 40,
    "attack": 29,
@@ -78405,6 +78558,8 @@
  },
  "1059": {
   "name": "WORMADAM",
+  "form": "Sandy",
+  "art": "10004",
   "stats": {
    "hp": 60,
    "attack": 79,
@@ -78483,6 +78638,8 @@
  },
  "1060": {
   "name": "WORMADAM",
+  "form": "Trash",
+  "art": "10005",
   "stats": {
    "hp": 60,
    "attack": 69,
@@ -78558,6 +78715,8 @@
  },
  "1061": {
   "name": "CHERRIM",
+  "form": "Sunshine",
+  "art": "421-sunshine",
   "stats": {
    "hp": 70,
    "attack": 60,
@@ -78578,6 +78737,8 @@
  },
  "1062": {
   "name": "SHELLOS",
+  "form": "East",
+  "art": "422-east",
   "stats": {
    "hp": 76,
    "attack": 48,
@@ -78598,6 +78759,8 @@
  },
  "1063": {
   "name": "GASTRODON",
+  "form": "East",
+  "art": "423-east",
   "stats": {
    "hp": 111,
    "attack": 83,
@@ -78618,6 +78781,8 @@
  },
  "1064": {
   "name": "ROTOM",
+  "form": "Heat",
+  "art": "10008",
   "stats": {
    "hp": 50,
    "attack": 65,
@@ -78638,6 +78803,8 @@
  },
  "1065": {
   "name": "ROTOM",
+  "form": "Wash",
+  "art": "10009",
   "stats": {
    "hp": 50,
    "attack": 65,
@@ -78658,6 +78825,8 @@
  },
  "1066": {
   "name": "ROTOM",
+  "form": "Frost",
+  "art": "10010",
   "stats": {
    "hp": 50,
    "attack": 65,
@@ -78678,6 +78847,8 @@
  },
  "1067": {
   "name": "ROTOM",
+  "form": "Fan",
+  "art": "10011",
   "stats": {
    "hp": 50,
    "attack": 65,
@@ -78698,6 +78869,8 @@
  },
  "1068": {
   "name": "ROTOM",
+  "form": "Mow",
+  "art": "10012",
   "stats": {
    "hp": 50,
    "attack": 65,
@@ -78718,6 +78891,8 @@
  },
  "1069": {
   "name": "DIALGA",
+  "form": "Origin",
+  "art": "10245",
   "stats": {
    "hp": 100,
    "attack": 100,
@@ -78738,6 +78913,8 @@
  },
  "1070": {
   "name": "PALKIA",
+  "form": "Origin",
+  "art": "10246",
   "stats": {
    "hp": 90,
    "attack": 100,
@@ -78758,6 +78935,8 @@
  },
  "1071": {
   "name": "GIRATINA",
+  "form": "Origin",
+  "art": "10007",
   "stats": {
    "hp": 150,
    "attack": 120,
@@ -78778,6 +78957,8 @@
  },
  "1072": {
   "name": "SHAYMIN",
+  "form": "Sky",
+  "art": "10006",
   "stats": {
    "hp": 100,
    "attack": 103,
@@ -78847,6 +79028,8 @@
  },
  "1073": {
   "name": "ARCEUS",
+  "form": "Fighting",
+  "art": "493-fighting",
   "stats": {
    "hp": 120,
    "attack": 120,
@@ -78867,6 +79050,8 @@
  },
  "1074": {
   "name": "ARCEUS",
+  "form": "Flying",
+  "art": "493-flying",
   "stats": {
    "hp": 120,
    "attack": 120,
@@ -78887,6 +79072,8 @@
  },
  "1075": {
   "name": "ARCEUS",
+  "form": "Poison",
+  "art": "493-poison",
   "stats": {
    "hp": 120,
    "attack": 120,
@@ -78907,6 +79094,8 @@
  },
  "1076": {
   "name": "ARCEUS",
+  "form": "Ground",
+  "art": "493-ground",
   "stats": {
    "hp": 120,
    "attack": 120,
@@ -78927,6 +79116,8 @@
  },
  "1077": {
   "name": "ARCEUS",
+  "form": "Rock",
+  "art": "493-rock",
   "stats": {
    "hp": 120,
    "attack": 120,
@@ -78947,6 +79138,8 @@
  },
  "1078": {
   "name": "ARCEUS",
+  "form": "Bug",
+  "art": "493-bug",
   "stats": {
    "hp": 120,
    "attack": 120,
@@ -78967,6 +79160,8 @@
  },
  "1079": {
   "name": "ARCEUS",
+  "form": "Ghost",
+  "art": "493-ghost",
   "stats": {
    "hp": 120,
    "attack": 120,
@@ -78987,6 +79182,8 @@
  },
  "1080": {
   "name": "ARCEUS",
+  "form": "Steel",
+  "art": "493-steel",
   "stats": {
    "hp": 120,
    "attack": 120,
@@ -79007,6 +79204,8 @@
  },
  "1081": {
   "name": "ARCEUS",
+  "form": "Fire",
+  "art": "493-fire",
   "stats": {
    "hp": 120,
    "attack": 120,
@@ -79027,6 +79226,8 @@
  },
  "1082": {
   "name": "ARCEUS",
+  "form": "Water",
+  "art": "493-water",
   "stats": {
    "hp": 120,
    "attack": 120,
@@ -79047,6 +79248,8 @@
  },
  "1083": {
   "name": "ARCEUS",
+  "form": "Grass",
+  "art": "493-grass",
   "stats": {
    "hp": 120,
    "attack": 120,
@@ -79067,6 +79270,8 @@
  },
  "1084": {
   "name": "ARCEUS",
+  "form": "Electric",
+  "art": "493-electric",
   "stats": {
    "hp": 120,
    "attack": 120,
@@ -79087,6 +79292,8 @@
  },
  "1085": {
   "name": "ARCEUS",
+  "form": "Psychic",
+  "art": "493-psychic",
   "stats": {
    "hp": 120,
    "attack": 120,
@@ -79107,6 +79314,8 @@
  },
  "1086": {
   "name": "ARCEUS",
+  "form": "Ice",
+  "art": "493-ice",
   "stats": {
    "hp": 120,
    "attack": 120,
@@ -79127,6 +79336,8 @@
  },
  "1087": {
   "name": "ARCEUS",
+  "form": "Dragon",
+  "art": "493-dragon",
   "stats": {
    "hp": 120,
    "attack": 120,
@@ -79147,6 +79358,8 @@
  },
  "1088": {
   "name": "ARCEUS",
+  "form": "Dark",
+  "art": "493-dark",
   "stats": {
    "hp": 120,
    "attack": 120,
@@ -79167,6 +79380,8 @@
  },
  "1089": {
   "name": "ARCEUS",
+  "form": "Fairy",
+  "art": "493-fairy",
   "stats": {
    "hp": 120,
    "attack": 120,
@@ -79187,6 +79402,8 @@
  },
  "1090": {
   "name": "BASCULIN",
+  "form": "Blue-Striped",
+  "art": "10016",
   "stats": {
    "hp": 70,
    "attack": 92,
@@ -79207,6 +79424,8 @@
  },
  "1091": {
   "name": "BASCULIN",
+  "form": "White-Striped",
+  "art": "10247",
   "stats": {
    "hp": 70,
    "attack": 92,
@@ -79259,6 +79478,8 @@
  },
  "1092": {
   "name": "DARMANITAN",
+  "form": "Zen",
+  "art": "10017",
   "stats": {
    "hp": 105,
    "attack": 30,
@@ -79279,6 +79500,8 @@
  },
  "1093": {
   "name": "DARMANITAN-G",
+  "form": "Zen",
+  "art": "10178",
   "stats": {
    "hp": 105,
    "attack": 160,
@@ -79299,6 +79522,8 @@
  },
  "1094": {
   "name": "DEERLING",
+  "form": "Summer",
+  "art": "585-summer",
   "stats": {
    "hp": 60,
    "attack": 60,
@@ -79319,6 +79544,8 @@
  },
  "1095": {
   "name": "DEERLING",
+  "form": "Autumn",
+  "art": "585-autumn",
   "stats": {
    "hp": 60,
    "attack": 60,
@@ -79339,6 +79566,8 @@
  },
  "1096": {
   "name": "DEERLING",
+  "form": "Winter",
+  "art": "585-winter",
   "stats": {
    "hp": 60,
    "attack": 60,
@@ -79359,6 +79588,8 @@
  },
  "1097": {
   "name": "SAWSBUCK",
+  "form": "Summer",
+  "art": "586-summer",
   "stats": {
    "hp": 80,
    "attack": 100,
@@ -79379,6 +79610,8 @@
  },
  "1098": {
   "name": "SAWSBUCK",
+  "form": "Autumn",
+  "art": "586-autumn",
   "stats": {
    "hp": 80,
    "attack": 100,
@@ -79399,6 +79632,8 @@
  },
  "1099": {
   "name": "SAWSBUCK",
+  "form": "Winter",
+  "art": "586-winter",
   "stats": {
    "hp": 80,
    "attack": 100,
@@ -79419,6 +79654,8 @@
  },
  "1100": {
   "name": "TORNADUS",
+  "form": "Therian",
+  "art": "10019",
   "stats": {
    "hp": 79,
    "attack": 100,
@@ -79439,6 +79676,8 @@
  },
  "1101": {
   "name": "THUNDURUS",
+  "form": "Therian",
+  "art": "10020",
   "stats": {
    "hp": 79,
    "attack": 105,
@@ -79459,6 +79698,8 @@
  },
  "1102": {
   "name": "LANDORUS",
+  "form": "Therian",
+  "art": "10021",
   "stats": {
    "hp": 89,
    "attack": 145,
@@ -79479,6 +79720,8 @@
  },
  "1103": {
   "name": "ENAMORUS",
+  "form": "Therian",
+  "art": "10249",
   "stats": {
    "hp": 74,
    "attack": 115,
@@ -79499,6 +79742,8 @@
  },
  "1106": {
   "name": "KELDEO",
+  "form": "Resolute",
+  "art": "10024",
   "stats": {
    "hp": 91,
    "attack": 72,
@@ -79519,6 +79764,8 @@
  },
  "1107": {
   "name": "MELOETTA",
+  "form": "Pirouette",
+  "art": "10018",
   "stats": {
    "hp": 100,
    "attack": 128,
@@ -79539,6 +79786,8 @@
  },
  "1108": {
   "name": "GENESECT",
+  "form": "Douse",
+  "art": "649-douse",
   "stats": {
    "hp": 71,
    "attack": 120,
@@ -79559,6 +79808,8 @@
  },
  "1109": {
   "name": "GENESECT",
+  "form": "Shock",
+  "art": "649-shock",
   "stats": {
    "hp": 71,
    "attack": 120,
@@ -79579,6 +79830,8 @@
  },
  "1110": {
   "name": "GENESECT",
+  "form": "Burn",
+  "art": "649-burn",
   "stats": {
    "hp": 71,
    "attack": 120,
@@ -79599,6 +79852,8 @@
  },
  "1111": {
   "name": "GENESECT",
+  "form": "Chill",
+  "art": "649-chill",
   "stats": {
    "hp": 71,
    "attack": 120,
@@ -79619,6 +79874,8 @@
  },
  "1112": {
   "name": "GRENINJA",
+  "form": "Battle Bond",
+  "art": "10116",
   "stats": {
    "hp": 72,
    "attack": 95,
@@ -79639,6 +79896,8 @@
  },
  "1113": {
   "name": "GRENINJA",
+  "form": "Ash",
+  "art": "10117",
   "stats": {
    "hp": 72,
    "attack": 145,
@@ -79659,6 +79918,8 @@
  },
  "1114": {
   "name": "VIVILLON",
+  "form": "Polar",
+  "art": "666-polar",
   "stats": {
    "hp": 80,
    "attack": 52,
@@ -79679,6 +79940,8 @@
  },
  "1115": {
   "name": "VIVILLON",
+  "form": "Tundra",
+  "art": "666-tundra",
   "stats": {
    "hp": 80,
    "attack": 52,
@@ -79699,6 +79962,8 @@
  },
  "1116": {
   "name": "VIVILLON",
+  "form": "Continental",
+  "art": "666-continental",
   "stats": {
    "hp": 80,
    "attack": 52,
@@ -79719,6 +79984,8 @@
  },
  "1117": {
   "name": "VIVILLON",
+  "form": "Garden",
+  "art": "666-garden",
   "stats": {
    "hp": 80,
    "attack": 52,
@@ -79739,6 +80006,8 @@
  },
  "1118": {
   "name": "VIVILLON",
+  "form": "Elegant",
+  "art": "666-elegant",
   "stats": {
    "hp": 80,
    "attack": 52,
@@ -79759,6 +80028,7 @@
  },
  "1119": {
   "name": "VIVILLON",
+  "form": "Meadow",
   "stats": {
    "hp": 80,
    "attack": 52,
@@ -79779,6 +80049,8 @@
  },
  "1120": {
   "name": "VIVILLON",
+  "form": "Modern",
+  "art": "666-modern",
   "stats": {
    "hp": 80,
    "attack": 52,
@@ -79799,6 +80071,8 @@
  },
  "1121": {
   "name": "VIVILLON",
+  "form": "Marine",
+  "art": "666-marine",
   "stats": {
    "hp": 80,
    "attack": 52,
@@ -79819,6 +80093,8 @@
  },
  "1122": {
   "name": "VIVILLON",
+  "form": "Archipelago",
+  "art": "666-archipelago",
   "stats": {
    "hp": 80,
    "attack": 52,
@@ -79839,6 +80115,8 @@
  },
  "1123": {
   "name": "VIVILLON",
+  "form": "High Plains",
+  "art": "666-high-plains",
   "stats": {
    "hp": 80,
    "attack": 52,
@@ -79859,6 +80137,8 @@
  },
  "1124": {
   "name": "VIVILLON",
+  "form": "Sandstorm",
+  "art": "666-sandstorm",
   "stats": {
    "hp": 80,
    "attack": 52,
@@ -79879,6 +80159,8 @@
  },
  "1125": {
   "name": "VIVILLON",
+  "form": "River",
+  "art": "666-river",
   "stats": {
    "hp": 80,
    "attack": 52,
@@ -79899,6 +80181,8 @@
  },
  "1126": {
   "name": "VIVILLON",
+  "form": "Monsoon",
+  "art": "666-monsoon",
   "stats": {
    "hp": 80,
    "attack": 52,
@@ -79919,6 +80203,8 @@
  },
  "1127": {
   "name": "VIVILLON",
+  "form": "Savanna",
+  "art": "666-savanna",
   "stats": {
    "hp": 80,
    "attack": 52,
@@ -79939,6 +80225,8 @@
  },
  "1128": {
   "name": "VIVILLON",
+  "form": "Sun",
+  "art": "666-sun",
   "stats": {
    "hp": 80,
    "attack": 52,
@@ -79959,6 +80247,8 @@
  },
  "1129": {
   "name": "VIVILLON",
+  "form": "Ocean",
+  "art": "666-ocean",
   "stats": {
    "hp": 80,
    "attack": 52,
@@ -79979,6 +80269,8 @@
  },
  "1130": {
   "name": "VIVILLON",
+  "form": "Jungle",
+  "art": "666-jungle",
   "stats": {
    "hp": 80,
    "attack": 52,
@@ -79999,6 +80291,8 @@
  },
  "1131": {
   "name": "VIVILLON",
+  "form": "Fancy",
+  "art": "666-fancy",
   "stats": {
    "hp": 80,
    "attack": 52,
@@ -80019,6 +80313,8 @@
  },
  "1132": {
   "name": "VIVILLON",
+  "form": "Poké Ball",
+  "art": "666-poke-ball",
   "stats": {
    "hp": 80,
    "attack": 52,
@@ -80039,6 +80335,8 @@
  },
  "1133": {
   "name": "FLABéBé",
+  "form": "Yellow",
+  "art": "669-yellow",
   "stats": {
    "hp": 44,
    "attack": 38,
@@ -80059,6 +80357,8 @@
  },
  "1134": {
   "name": "FLABéBé",
+  "form": "Orange",
+  "art": "669-orange",
   "stats": {
    "hp": 44,
    "attack": 38,
@@ -80079,6 +80379,8 @@
  },
  "1135": {
   "name": "FLABéBé",
+  "form": "Blue",
+  "art": "669-blue",
   "stats": {
    "hp": 44,
    "attack": 38,
@@ -80099,6 +80401,8 @@
  },
  "1136": {
   "name": "FLABéBé",
+  "form": "White",
+  "art": "669-white",
   "stats": {
    "hp": 44,
    "attack": 38,
@@ -80119,6 +80423,8 @@
  },
  "1137": {
   "name": "FLOETTE",
+  "form": "Yellow",
+  "art": "670-yellow",
   "stats": {
    "hp": 54,
    "attack": 45,
@@ -80139,6 +80445,8 @@
  },
  "1138": {
   "name": "FLOETTE",
+  "form": "Orange",
+  "art": "670-orange",
   "stats": {
    "hp": 54,
    "attack": 45,
@@ -80159,6 +80467,8 @@
  },
  "1139": {
   "name": "FLOETTE",
+  "form": "Blue",
+  "art": "670-blue",
   "stats": {
    "hp": 54,
    "attack": 45,
@@ -80179,6 +80489,8 @@
  },
  "1140": {
   "name": "FLOETTE",
+  "form": "White",
+  "art": "670-white",
   "stats": {
    "hp": 54,
    "attack": 45,
@@ -80199,6 +80511,8 @@
  },
  "1141": {
   "name": "FLOETTE",
+  "form": "Eternal",
+  "art": "10061",
   "stats": {
    "hp": 74,
    "attack": 65,
@@ -80271,6 +80585,8 @@
  },
  "1142": {
   "name": "FLORGES",
+  "form": "Yellow",
+  "art": "671-yellow",
   "stats": {
    "hp": 78,
    "attack": 65,
@@ -80291,6 +80607,8 @@
  },
  "1143": {
   "name": "FLORGES",
+  "form": "Orange",
+  "art": "671-orange",
   "stats": {
    "hp": 78,
    "attack": 65,
@@ -80311,6 +80629,8 @@
  },
  "1144": {
   "name": "FLORGES",
+  "form": "Blue",
+  "art": "671-blue",
   "stats": {
    "hp": 78,
    "attack": 65,
@@ -80331,6 +80651,8 @@
  },
  "1145": {
   "name": "FLORGES",
+  "form": "White",
+  "art": "671-white",
   "stats": {
    "hp": 78,
    "attack": 65,
@@ -80351,6 +80673,8 @@
  },
  "1146": {
   "name": "FURFROU",
+  "form": "Heart",
+  "art": "676-heart",
   "stats": {
    "hp": 75,
    "attack": 80,
@@ -80371,6 +80695,8 @@
  },
  "1147": {
   "name": "FURFROU",
+  "form": "Star",
+  "art": "676-star",
   "stats": {
    "hp": 75,
    "attack": 80,
@@ -80391,6 +80717,8 @@
  },
  "1148": {
   "name": "FURFROU",
+  "form": "Diamond",
+  "art": "676-diamond",
   "stats": {
    "hp": 75,
    "attack": 80,
@@ -80411,6 +80739,8 @@
  },
  "1149": {
   "name": "FURFROU",
+  "form": "Debutante",
+  "art": "676-debutante",
   "stats": {
    "hp": 75,
    "attack": 80,
@@ -80431,6 +80761,8 @@
  },
  "1150": {
   "name": "FURFROU",
+  "form": "Matron",
+  "art": "676-matron",
   "stats": {
    "hp": 75,
    "attack": 80,
@@ -80451,6 +80783,8 @@
  },
  "1151": {
   "name": "FURFROU",
+  "form": "Dandy",
+  "art": "676-dandy",
   "stats": {
    "hp": 75,
    "attack": 80,
@@ -80471,6 +80805,8 @@
  },
  "1152": {
   "name": "FURFROU",
+  "form": "La Reine",
+  "art": "676-la-reine",
   "stats": {
    "hp": 75,
    "attack": 80,
@@ -80491,6 +80827,8 @@
  },
  "1153": {
   "name": "FURFROU",
+  "form": "Kabuki",
+  "art": "676-kabuki",
   "stats": {
    "hp": 75,
    "attack": 80,
@@ -80511,6 +80849,8 @@
  },
  "1154": {
   "name": "FURFROU",
+  "form": "Pharaoh",
+  "art": "676-pharaoh",
   "stats": {
    "hp": 75,
    "attack": 80,
@@ -80531,6 +80871,8 @@
  },
  "1155": {
   "name": "MEOWSTIC",
+  "form": "Female",
+  "art": "10025",
   "stats": {
    "hp": 74,
    "attack": 48,
@@ -80620,6 +80962,8 @@
  },
  "1156": {
   "name": "AEGISLASH",
+  "form": "Blade",
+  "art": "10026",
   "stats": {
    "hp": 60,
    "attack": 140,
@@ -80640,6 +80984,8 @@
  },
  "1157": {
   "name": "PUMPKABOO",
+  "form": "Small",
+  "art": "10027",
   "stats": {
    "hp": 44,
    "attack": 66,
@@ -80660,6 +81006,8 @@
  },
  "1158": {
   "name": "PUMPKABOO",
+  "form": "Large",
+  "art": "10028",
   "stats": {
    "hp": 54,
    "attack": 66,
@@ -80680,6 +81028,8 @@
  },
  "1159": {
   "name": "PUMPKABOO",
+  "form": "Super",
+  "art": "10029",
   "stats": {
    "hp": 59,
    "attack": 66,
@@ -80700,6 +81050,8 @@
  },
  "1160": {
   "name": "GOURGEIST",
+  "form": "Small",
+  "art": "10030",
   "stats": {
    "hp": 55,
    "attack": 85,
@@ -80720,6 +81072,8 @@
  },
  "1161": {
   "name": "GOURGEIST",
+  "form": "Large",
+  "art": "10031",
   "stats": {
    "hp": 75,
    "attack": 95,
@@ -80740,6 +81094,8 @@
  },
  "1162": {
   "name": "GOURGEIST",
+  "form": "Super",
+  "art": "10032",
   "stats": {
    "hp": 85,
    "attack": 100,
@@ -80760,6 +81116,8 @@
  },
  "1163": {
   "name": "XERNEAS",
+  "form": "Active",
+  "art": "716-active",
   "stats": {
    "hp": 126,
    "attack": 131,
@@ -80780,6 +81138,8 @@
  },
  "1164": {
   "name": "ZYGARDE",
+  "form": "10%",
+  "art": "10181",
   "stats": {
    "hp": 54,
    "attack": 100,
@@ -80800,6 +81160,8 @@
  },
  "1165": {
   "name": "ZYGARDE",
+  "form": "10% Power Construct",
+  "art": "10118",
   "stats": {
    "hp": 54,
    "attack": 100,
@@ -80820,6 +81182,8 @@
  },
  "1166": {
   "name": "ZYGARDE",
+  "form": "50% Power Construct",
+  "art": "10119",
   "stats": {
    "hp": 108,
    "attack": 100,
@@ -80840,6 +81204,8 @@
  },
  "1167": {
   "name": "ZYGARDE",
+  "form": "Complete",
+  "art": "10120",
   "stats": {
    "hp": 216,
    "attack": 100,
@@ -80860,6 +81226,8 @@
  },
  "1168": {
   "name": "HOOPA",
+  "form": "Unbound",
+  "art": "10086",
   "stats": {
    "hp": 80,
    "attack": 160,
@@ -80953,6 +81321,8 @@
  },
  "1169": {
   "name": "ORICORIO",
+  "form": "Pom-Pom",
+  "art": "10123",
   "stats": {
    "hp": 75,
    "attack": 70,
@@ -80973,6 +81343,8 @@
  },
  "1170": {
   "name": "ORICORIO",
+  "form": "Pa'u",
+  "art": "10124",
   "stats": {
    "hp": 75,
    "attack": 70,
@@ -80993,6 +81365,8 @@
  },
  "1171": {
   "name": "ORICORIO",
+  "form": "Sensu",
+  "art": "10125",
   "stats": {
    "hp": 75,
    "attack": 70,
@@ -81013,6 +81387,8 @@
  },
  "1172": {
   "name": "ROCKRUFF",
+  "form": "Own Tempo",
+  "art": "10151",
   "stats": {
    "hp": 45,
    "attack": 65,
@@ -81033,6 +81409,8 @@
  },
  "1173": {
   "name": "LYCANROC",
+  "form": "Midnight",
+  "art": "10126",
   "stats": {
    "hp": 85,
    "attack": 115,
@@ -81116,6 +81494,8 @@
  },
  "1174": {
   "name": "LYCANROC",
+  "form": "Dusk",
+  "art": "10152",
   "stats": {
    "hp": 75,
    "attack": 117,
@@ -81191,6 +81571,8 @@
  },
  "1175": {
   "name": "WISHIWASHI",
+  "form": "School",
+  "art": "10127",
   "stats": {
    "hp": 45,
    "attack": 140,
@@ -81211,6 +81593,8 @@
  },
  "1176": {
   "name": "SILVALLY",
+  "form": "Fighting",
+  "art": "773-fighting",
   "stats": {
    "hp": 95,
    "attack": 95,
@@ -81231,6 +81615,8 @@
  },
  "1177": {
   "name": "SILVALLY",
+  "form": "Flying",
+  "art": "773-flying",
   "stats": {
    "hp": 95,
    "attack": 95,
@@ -81251,6 +81637,8 @@
  },
  "1178": {
   "name": "SILVALLY",
+  "form": "Poison",
+  "art": "773-poison",
   "stats": {
    "hp": 95,
    "attack": 95,
@@ -81271,6 +81659,8 @@
  },
  "1179": {
   "name": "SILVALLY",
+  "form": "Ground",
+  "art": "773-ground",
   "stats": {
    "hp": 95,
    "attack": 95,
@@ -81291,6 +81681,8 @@
  },
  "1180": {
   "name": "SILVALLY",
+  "form": "Rock",
+  "art": "773-rock",
   "stats": {
    "hp": 95,
    "attack": 95,
@@ -81311,6 +81703,8 @@
  },
  "1181": {
   "name": "SILVALLY",
+  "form": "Bug",
+  "art": "773-bug",
   "stats": {
    "hp": 95,
    "attack": 95,
@@ -81331,6 +81725,8 @@
  },
  "1182": {
   "name": "SILVALLY",
+  "form": "Ghost",
+  "art": "773-ghost",
   "stats": {
    "hp": 95,
    "attack": 95,
@@ -81351,6 +81747,8 @@
  },
  "1183": {
   "name": "SILVALLY",
+  "form": "Steel",
+  "art": "773-steel",
   "stats": {
    "hp": 95,
    "attack": 95,
@@ -81371,6 +81769,8 @@
  },
  "1184": {
   "name": "SILVALLY",
+  "form": "Fire",
+  "art": "773-fire",
   "stats": {
    "hp": 95,
    "attack": 95,
@@ -81391,6 +81791,8 @@
  },
  "1185": {
   "name": "SILVALLY",
+  "form": "Water",
+  "art": "773-water",
   "stats": {
    "hp": 95,
    "attack": 95,
@@ -81411,6 +81813,8 @@
  },
  "1186": {
   "name": "SILVALLY",
+  "form": "Grass",
+  "art": "773-grass",
   "stats": {
    "hp": 95,
    "attack": 95,
@@ -81431,6 +81835,8 @@
  },
  "1187": {
   "name": "SILVALLY",
+  "form": "Electric",
+  "art": "773-electric",
   "stats": {
    "hp": 95,
    "attack": 95,
@@ -81451,6 +81857,8 @@
  },
  "1188": {
   "name": "SILVALLY",
+  "form": "Psychic",
+  "art": "773-psychic",
   "stats": {
    "hp": 95,
    "attack": 95,
@@ -81471,6 +81879,8 @@
  },
  "1189": {
   "name": "SILVALLY",
+  "form": "Ice",
+  "art": "773-ice",
   "stats": {
    "hp": 95,
    "attack": 95,
@@ -81491,6 +81901,8 @@
  },
  "1190": {
   "name": "SILVALLY",
+  "form": "Dragon",
+  "art": "773-dragon",
   "stats": {
    "hp": 95,
    "attack": 95,
@@ -81511,6 +81923,8 @@
  },
  "1191": {
   "name": "SILVALLY",
+  "form": "Dark",
+  "art": "773-dark",
   "stats": {
    "hp": 95,
    "attack": 95,
@@ -81531,6 +81945,8 @@
  },
  "1192": {
   "name": "SILVALLY",
+  "form": "Fairy",
+  "art": "773-fairy",
   "stats": {
    "hp": 95,
    "attack": 95,
@@ -81551,6 +81967,8 @@
  },
  "1193": {
   "name": "MINIOR",
+  "form": "Orange Meteor",
+  "art": "10130",
   "stats": {
    "hp": 60,
    "attack": 60,
@@ -81571,6 +81989,8 @@
  },
  "1194": {
   "name": "MINIOR",
+  "form": "Yellow Meteor",
+  "art": "10131",
   "stats": {
    "hp": 60,
    "attack": 60,
@@ -81591,6 +82011,8 @@
  },
  "1195": {
   "name": "MINIOR",
+  "form": "Green Meteor",
+  "art": "10132",
   "stats": {
    "hp": 60,
    "attack": 60,
@@ -81611,6 +82033,8 @@
  },
  "1196": {
   "name": "MINIOR",
+  "form": "Blue Meteor",
+  "art": "10133",
   "stats": {
    "hp": 60,
    "attack": 60,
@@ -81631,6 +82055,8 @@
  },
  "1197": {
   "name": "MINIOR",
+  "form": "Indigo Meteor",
+  "art": "10134",
   "stats": {
    "hp": 60,
    "attack": 60,
@@ -81651,6 +82077,8 @@
  },
  "1198": {
   "name": "MINIOR",
+  "form": "Violet Meteor",
+  "art": "10135",
   "stats": {
    "hp": 60,
    "attack": 60,
@@ -81671,6 +82099,8 @@
  },
  "1199": {
   "name": "MINIOR",
+  "form": "Red Core",
+  "art": "10136",
   "stats": {
    "hp": 60,
    "attack": 100,
@@ -81691,6 +82121,8 @@
  },
  "1200": {
   "name": "MINIOR",
+  "form": "Orange Core",
+  "art": "10137",
   "stats": {
    "hp": 60,
    "attack": 100,
@@ -81711,6 +82143,8 @@
  },
  "1201": {
   "name": "MINIOR",
+  "form": "Yellow Core",
+  "art": "10138",
   "stats": {
    "hp": 60,
    "attack": 100,
@@ -81731,6 +82165,8 @@
  },
  "1202": {
   "name": "MINIOR",
+  "form": "Green Core",
+  "art": "10139",
   "stats": {
    "hp": 60,
    "attack": 100,
@@ -81751,6 +82187,8 @@
  },
  "1203": {
   "name": "MINIOR",
+  "form": "Blue Core",
+  "art": "10140",
   "stats": {
    "hp": 60,
    "attack": 100,
@@ -81771,6 +82209,8 @@
  },
  "1204": {
   "name": "MINIOR",
+  "form": "Indigo Core",
+  "art": "10141",
   "stats": {
    "hp": 60,
    "attack": 100,
@@ -81791,6 +82231,8 @@
  },
  "1205": {
   "name": "MINIOR",
+  "form": "Violet Core",
+  "art": "10142",
   "stats": {
    "hp": 60,
    "attack": 100,
@@ -81811,6 +82253,8 @@
  },
  "1206": {
   "name": "MIMIKYU",
+  "form": "Busted",
+  "art": "10143",
   "stats": {
    "hp": 55,
    "attack": 90,
@@ -81831,6 +82275,8 @@
  },
  "1210": {
   "name": "MAGEARNA",
+  "form": "Original",
+  "art": "10147",
   "stats": {
    "hp": 80,
    "attack": 95,
@@ -81851,6 +82297,8 @@
  },
  "1211": {
   "name": "CRAMORANT",
+  "form": "Gulping",
+  "art": "10182",
   "stats": {
    "hp": 70,
    "attack": 85,
@@ -81871,6 +82319,8 @@
  },
  "1212": {
   "name": "CRAMORANT",
+  "form": "Gorging",
+  "art": "10183",
   "stats": {
    "hp": 70,
    "attack": 85,
@@ -81891,6 +82341,8 @@
  },
  "1213": {
   "name": "TOXTRICITY",
+  "form": "Low Key",
+  "art": "10184",
   "stats": {
    "hp": 75,
    "attack": 98,
@@ -81978,6 +82430,8 @@
  },
  "1214": {
   "name": "SINISTEA",
+  "form": "Antique",
+  "art": "854-antique",
   "stats": {
    "hp": 40,
    "attack": 45,
@@ -81998,6 +82452,8 @@
  },
  "1215": {
   "name": "POLTEAGEIST",
+  "form": "Antique",
+  "art": "855-antique",
   "stats": {
    "hp": 60,
    "attack": 65,
@@ -82018,6 +82474,8 @@
  },
  "1216": {
   "name": "ALCREMIE",
+  "form": "Strawberry Ruby Cream",
+  "art": "869-ruby-cream-strawberry-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82038,6 +82496,8 @@
  },
  "1217": {
   "name": "ALCREMIE",
+  "form": "Strawberry Matcha Cream",
+  "art": "869-matcha-cream-strawberry-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82058,6 +82518,8 @@
  },
  "1218": {
   "name": "ALCREMIE",
+  "form": "Strawberry Mint Cream",
+  "art": "869-mint-cream-strawberry-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82078,6 +82540,8 @@
  },
  "1219": {
   "name": "ALCREMIE",
+  "form": "Strawberry Lemon Cream",
+  "art": "869-lemon-cream-strawberry-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82098,6 +82562,8 @@
  },
  "1220": {
   "name": "ALCREMIE",
+  "form": "Strawberry Salted Cream",
+  "art": "869-salted-cream-strawberry-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82118,6 +82584,8 @@
  },
  "1221": {
   "name": "ALCREMIE",
+  "form": "Strawberry Ruby Swirl",
+  "art": "869-ruby-swirl-strawberry-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82138,6 +82606,8 @@
  },
  "1222": {
   "name": "ALCREMIE",
+  "form": "Strawberry Caramel Swirl",
+  "art": "869-caramel-swirl-strawberry-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82158,6 +82628,8 @@
  },
  "1223": {
   "name": "ALCREMIE",
+  "form": "Strawberry Rainbow Swirl",
+  "art": "869-rainbow-swirl-strawberry-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82178,6 +82650,8 @@
  },
  "1224": {
   "name": "EISCUE",
+  "form": "Noice",
+  "art": "10185",
   "stats": {
    "hp": 75,
    "attack": 80,
@@ -82198,6 +82672,8 @@
  },
  "1225": {
   "name": "INDEEDEE",
+  "form": "Female",
+  "art": "10186",
   "stats": {
    "hp": 70,
    "attack": 55,
@@ -82262,6 +82738,8 @@
  },
  "1226": {
   "name": "MORPEKO",
+  "form": "Hangry",
+  "art": "10187",
   "stats": {
    "hp": 58,
    "attack": 95,
@@ -82282,6 +82760,8 @@
  },
  "1227": {
   "name": "ZACIAN",
+  "form": "Crowned",
+  "art": "10188",
   "stats": {
    "hp": 92,
    "attack": 150,
@@ -82302,6 +82782,8 @@
  },
  "1228": {
   "name": "ZAMAZENTA",
+  "form": "Crowned",
+  "art": "10189",
   "stats": {
    "hp": 92,
    "attack": 120,
@@ -82322,6 +82804,8 @@
  },
  "1229": {
   "name": "ETERNATUS",
+  "form": "Eternamax",
+  "art": "10190",
   "stats": {
    "hp": 255,
    "attack": 115,
@@ -82342,6 +82826,8 @@
  },
  "1230": {
   "name": "URSHIFU",
+  "form": "Rapid Strike",
+  "art": "10191",
   "stats": {
    "hp": 100,
    "attack": 130,
@@ -82424,6 +82910,8 @@
  },
  "1231": {
   "name": "ZARUDE",
+  "form": "Dada",
+  "art": "10192",
   "stats": {
    "hp": 105,
    "attack": 120,
@@ -82444,6 +82932,8 @@
  },
  "1234": {
   "name": "BASCULEGION",
+  "form": "Female",
+  "art": "10248",
   "stats": {
    "hp": 120,
    "attack": 92,
@@ -82464,6 +82954,8 @@
  },
  "1235": {
   "name": "ALCREMIE",
+  "form": "Berry Vanilla Cream",
+  "art": "869-vanilla-cream-berry-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82484,6 +82976,8 @@
  },
  "1236": {
   "name": "ALCREMIE",
+  "form": "Berry Ruby Cream",
+  "art": "869-ruby-cream-berry-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82504,6 +82998,8 @@
  },
  "1237": {
   "name": "ALCREMIE",
+  "form": "Berry Matcha Cream",
+  "art": "869-matcha-cream-berry-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82524,6 +83020,8 @@
  },
  "1238": {
   "name": "ALCREMIE",
+  "form": "Berry Mint Cream",
+  "art": "869-mint-cream-berry-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82544,6 +83042,8 @@
  },
  "1239": {
   "name": "ALCREMIE",
+  "form": "Berry Lemon Cream",
+  "art": "869-lemon-cream-berry-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82564,6 +83064,8 @@
  },
  "1240": {
   "name": "ALCREMIE",
+  "form": "Berry Salted Cream",
+  "art": "869-salted-cream-berry-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82584,6 +83086,8 @@
  },
  "1241": {
   "name": "ALCREMIE",
+  "form": "Berry Ruby Swirl",
+  "art": "869-ruby-swirl-berry-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82604,6 +83108,8 @@
  },
  "1242": {
   "name": "ALCREMIE",
+  "form": "Berry Caramel Swirl",
+  "art": "869-caramel-swirl-berry-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82624,6 +83130,8 @@
  },
  "1243": {
   "name": "ALCREMIE",
+  "form": "Berry Rainbow Swirl",
+  "art": "869-rainbow-swirl-berry-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82644,6 +83152,8 @@
  },
  "1244": {
   "name": "ALCREMIE",
+  "form": "Love Vanilla Cream",
+  "art": "869-vanilla-cream-love-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82664,6 +83174,8 @@
  },
  "1245": {
   "name": "ALCREMIE",
+  "form": "Love Ruby Cream",
+  "art": "869-ruby-cream-love-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82684,6 +83196,8 @@
  },
  "1246": {
   "name": "ALCREMIE",
+  "form": "Love Matcha Cream",
+  "art": "869-matcha-cream-love-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82704,6 +83218,8 @@
  },
  "1247": {
   "name": "ALCREMIE",
+  "form": "Love Mint Cream",
+  "art": "869-mint-cream-love-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82724,6 +83240,8 @@
  },
  "1248": {
   "name": "ALCREMIE",
+  "form": "Love Lemon Cream",
+  "art": "869-lemon-cream-love-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82744,6 +83262,8 @@
  },
  "1249": {
   "name": "ALCREMIE",
+  "form": "Love Salted Cream",
+  "art": "869-salted-cream-love-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82764,6 +83284,8 @@
  },
  "1250": {
   "name": "ALCREMIE",
+  "form": "Love Ruby Swirl",
+  "art": "869-ruby-swirl-love-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82784,6 +83306,8 @@
  },
  "1251": {
   "name": "ALCREMIE",
+  "form": "Love Caramel Swirl",
+  "art": "869-caramel-swirl-love-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82804,6 +83328,8 @@
  },
  "1252": {
   "name": "ALCREMIE",
+  "form": "Love Rainbow Swirl",
+  "art": "869-rainbow-swirl-love-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82824,6 +83350,8 @@
  },
  "1253": {
   "name": "ALCREMIE",
+  "form": "Star Vanilla Cream",
+  "art": "869-vanilla-cream-star-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82844,6 +83372,8 @@
  },
  "1254": {
   "name": "ALCREMIE",
+  "form": "Star Ruby Cream",
+  "art": "869-ruby-cream-star-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82864,6 +83394,8 @@
  },
  "1255": {
   "name": "ALCREMIE",
+  "form": "Star Matcha Cream",
+  "art": "869-matcha-cream-star-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82884,6 +83416,8 @@
  },
  "1256": {
   "name": "ALCREMIE",
+  "form": "Star Mint Cream",
+  "art": "869-mint-cream-star-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82904,6 +83438,8 @@
  },
  "1257": {
   "name": "ALCREMIE",
+  "form": "Star Lemon Cream",
+  "art": "869-lemon-cream-star-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82924,6 +83460,8 @@
  },
  "1258": {
   "name": "ALCREMIE",
+  "form": "Star Salted Cream",
+  "art": "869-salted-cream-star-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82944,6 +83482,8 @@
  },
  "1259": {
   "name": "ALCREMIE",
+  "form": "Star Ruby Swirl",
+  "art": "869-ruby-swirl-star-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82964,6 +83504,8 @@
  },
  "1260": {
   "name": "ALCREMIE",
+  "form": "Star Caramel Swirl",
+  "art": "869-caramel-swirl-star-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -82984,6 +83526,8 @@
  },
  "1261": {
   "name": "ALCREMIE",
+  "form": "Star Rainbow Swirl",
+  "art": "869-rainbow-swirl-star-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -83004,6 +83548,8 @@
  },
  "1262": {
   "name": "ALCREMIE",
+  "form": "Clover Vanilla Cream",
+  "art": "869-vanilla-cream-clover-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -83024,6 +83570,8 @@
  },
  "1263": {
   "name": "ALCREMIE",
+  "form": "Clover Ruby Cream",
+  "art": "869-ruby-cream-clover-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -83044,6 +83592,8 @@
  },
  "1264": {
   "name": "ALCREMIE",
+  "form": "Clover Matcha Cream",
+  "art": "869-matcha-cream-clover-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -83064,6 +83614,8 @@
  },
  "1265": {
   "name": "ALCREMIE",
+  "form": "Clover Mint Cream",
+  "art": "869-mint-cream-clover-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -83084,6 +83636,8 @@
  },
  "1266": {
   "name": "ALCREMIE",
+  "form": "Clover Lemon Cream",
+  "art": "869-lemon-cream-clover-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -83104,6 +83658,8 @@
  },
  "1267": {
   "name": "ALCREMIE",
+  "form": "Clover Salted Cream",
+  "art": "869-salted-cream-clover-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -83124,6 +83680,8 @@
  },
  "1268": {
   "name": "ALCREMIE",
+  "form": "Clover Ruby Swirl",
+  "art": "869-ruby-swirl-clover-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -83144,6 +83702,8 @@
  },
  "1269": {
   "name": "ALCREMIE",
+  "form": "Clover Caramel Swirl",
+  "art": "869-caramel-swirl-clover-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -83164,6 +83724,8 @@
  },
  "1270": {
   "name": "ALCREMIE",
+  "form": "Clover Rainbow Swirl",
+  "art": "869-rainbow-swirl-clover-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -83184,6 +83746,8 @@
  },
  "1271": {
   "name": "ALCREMIE",
+  "form": "Flower Vanilla Cream",
+  "art": "869-vanilla-cream-flower-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -83204,6 +83768,8 @@
  },
  "1272": {
   "name": "ALCREMIE",
+  "form": "Flower Ruby Cream",
+  "art": "869-ruby-cream-flower-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -83224,6 +83790,8 @@
  },
  "1273": {
   "name": "ALCREMIE",
+  "form": "Flower Matcha Cream",
+  "art": "869-matcha-cream-flower-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -83244,6 +83812,8 @@
  },
  "1274": {
   "name": "ALCREMIE",
+  "form": "Flower Mint Cream",
+  "art": "869-mint-cream-flower-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -83264,6 +83834,8 @@
  },
  "1275": {
   "name": "ALCREMIE",
+  "form": "Flower Lemon Cream",
+  "art": "869-lemon-cream-flower-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -83284,6 +83856,8 @@
  },
  "1276": {
   "name": "ALCREMIE",
+  "form": "Flower Salted Cream",
+  "art": "869-salted-cream-flower-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -83304,6 +83878,8 @@
  },
  "1277": {
   "name": "ALCREMIE",
+  "form": "Flower Ruby Swirl",
+  "art": "869-ruby-swirl-flower-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -83324,6 +83900,8 @@
  },
  "1278": {
   "name": "ALCREMIE",
+  "form": "Flower Caramel Swirl",
+  "art": "869-caramel-swirl-flower-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -83344,6 +83922,8 @@
  },
  "1279": {
   "name": "ALCREMIE",
+  "form": "Flower Rainbow Swirl",
+  "art": "869-rainbow-swirl-flower-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -83364,6 +83944,8 @@
  },
  "1280": {
   "name": "ALCREMIE",
+  "form": "Ribbon Vanilla Cream",
+  "art": "869-vanilla-cream-ribbon-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -83384,6 +83966,8 @@
  },
  "1281": {
   "name": "ALCREMIE",
+  "form": "Ribbon Ruby Cream",
+  "art": "869-ruby-cream-ribbon-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -83404,6 +83988,8 @@
  },
  "1282": {
   "name": "ALCREMIE",
+  "form": "Ribbon Matcha Cream",
+  "art": "869-matcha-cream-ribbon-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -83424,6 +84010,8 @@
  },
  "1283": {
   "name": "ALCREMIE",
+  "form": "Ribbon Mint Cream",
+  "art": "869-mint-cream-ribbon-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -83444,6 +84032,8 @@
  },
  "1284": {
   "name": "ALCREMIE",
+  "form": "Ribbon Lemon Cream",
+  "art": "869-lemon-cream-ribbon-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -83464,6 +84054,8 @@
  },
  "1285": {
   "name": "ALCREMIE",
+  "form": "Ribbon Salted Cream",
+  "art": "869-salted-cream-ribbon-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -83484,6 +84076,8 @@
  },
  "1286": {
   "name": "ALCREMIE",
+  "form": "Ribbon Ruby Swirl",
+  "art": "869-ruby-swirl-ribbon-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -83504,6 +84098,8 @@
  },
  "1287": {
   "name": "ALCREMIE",
+  "form": "Ribbon Caramel Swirl",
+  "art": "869-caramel-swirl-ribbon-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -83524,6 +84120,8 @@
  },
  "1288": {
   "name": "ALCREMIE",
+  "form": "Ribbon Rainbow Swirl",
+  "art": "869-rainbow-swirl-ribbon-sweet",
   "stats": {
    "hp": 65,
    "attack": 60,
@@ -84203,6 +84801,8 @@
  },
  "1300": {
   "name": "OINKOLOGNE",
+  "form": "Female",
+  "art": "10254",
   "stats": {
    "hp": 115,
    "attack": 90,
@@ -84837,6 +85437,7 @@
  },
  "1310": {
   "name": "MAUSHOLD",
+  "form": "Four",
   "stats": {
    "hp": 74,
    "attack": 75,
@@ -85198,6 +85799,8 @@
  },
  "1317": {
   "name": "SQUAWKABILLY",
+  "form": "Blue",
+  "art": "10260",
   "stats": {
    "hp": 82,
    "attack": 96,
@@ -85218,6 +85821,8 @@
  },
  "1318": {
   "name": "SQUAWKABILLY",
+  "form": "Yellow",
+  "art": "10261",
   "stats": {
    "hp": 82,
    "attack": 96,
@@ -85238,6 +85843,8 @@
  },
  "1319": {
   "name": "SQUAWKABILLY",
+  "form": "White",
+  "art": "10262",
   "stats": {
    "hp": 82,
    "attack": 96,
@@ -87294,6 +87901,8 @@
  },
  "1353": {
   "name": "PALAFIN",
+  "form": "Hero",
+  "art": "10256",
   "stats": {
    "hp": 100,
    "attack": 160,
@@ -88145,6 +88754,8 @@
  },
  "1368": {
   "name": "TATSUGIRI",
+  "form": "Droopy",
+  "art": "10258",
   "stats": {
    "hp": 68,
    "attack": 50,
@@ -88165,6 +88776,8 @@
  },
  "1369": {
   "name": "TATSUGIRI",
+  "form": "Stretchy",
+  "art": "10259",
   "stats": {
    "hp": 68,
    "attack": 50,
@@ -88509,6 +89122,8 @@
  },
  "1374": {
   "name": "DUDUNSPARCE",
+  "form": "Three Segment",
+  "art": "10255",
   "stats": {
    "hp": 125,
    "attack": 100,
@@ -89642,6 +90257,8 @@
  },
  "1392": {
   "name": "GIMMIGHOUL",
+  "form": "Roaming",
+  "art": "10263",
   "stats": {
    "hp": 45,
    "attack": 30,
@@ -90286,6 +90903,8 @@
  },
  "1402": {
   "name": "TAUROS-P",
+  "form": "Combat",
+  "art": "10250",
   "stats": {
    "hp": 75,
    "attack": 110,
@@ -90353,6 +90972,8 @@
  },
  "1403": {
   "name": "TAUROS-P",
+  "form": "Blaze",
+  "art": "10251",
   "stats": {
    "hp": 75,
    "attack": 110,
@@ -90424,6 +91045,8 @@
  },
  "1404": {
   "name": "TAUROS-P",
+  "form": "Aqua",
+  "art": "10252",
   "stats": {
    "hp": 75,
    "attack": 110,
@@ -90492,6 +91115,7 @@
  },
  "1405": {
   "name": "WOOPER-P",
+  "art": "10253",
   "stats": {
    "hp": 55,
    "attack": 45,
@@ -90804,6 +91428,8 @@
  },
  "1410": {
   "name": "POLTCHAGEIST",
+  "form": "Artisan",
+  "art": "1012-artisan",
   "stats": {
    "hp": 40,
    "attack": 45,
@@ -90880,6 +91506,8 @@
  },
  "1412": {
   "name": "SINISTCHA",
+  "form": "Masterpiece",
+  "art": "1013-masterpiece",
   "stats": {
    "hp": 71,
    "attack": 60,
@@ -91174,6 +91802,8 @@
  },
  "1417": {
   "name": "OGERPON",
+  "form": "Wellspring",
+  "art": "10273",
   "stats": {
    "hp": 80,
    "attack": 120,
@@ -91194,6 +91824,8 @@
  },
  "1418": {
   "name": "OGERPON",
+  "form": "Hearthflame",
+  "art": "10274",
   "stats": {
    "hp": 80,
    "attack": 120,
@@ -91214,6 +91846,8 @@
  },
  "1419": {
   "name": "OGERPON",
+  "form": "Cornerstone",
+  "art": "10275",
   "stats": {
    "hp": 80,
    "attack": 120,
@@ -91234,6 +91868,8 @@
  },
  "1424": {
   "name": "URSALUNA",
+  "form": "Bloodmoon",
+  "art": "10272",
   "stats": {
    "hp": 113,
    "attack": 70,
@@ -91782,6 +92418,8 @@
  },
  "1432": {
   "name": "TERAPAGOS",
+  "form": "Terastal",
+  "art": "10276",
   "stats": {
    "hp": 95,
    "attack": 95,
@@ -91802,6 +92440,8 @@
  },
  "1433": {
   "name": "TERAPAGOS",
+  "form": "Stellar",
+  "art": "10277",
   "stats": {
    "hp": 160,
    "attack": 105,
@@ -91874,6 +92514,7 @@
  },
  "1436": {
   "name": "MOTHIM",
+  "form": "Sandy",
   "stats": {
    "hp": 70,
    "attack": 94,
@@ -91894,6 +92535,7 @@
  },
  "1437": {
   "name": "MOTHIM",
+  "form": "Trash",
   "stats": {
    "hp": 70,
    "attack": 94,
@@ -91914,6 +92556,7 @@
  },
  "1438": {
   "name": "SCATTERBUG",
+  "form": "Polar",
   "stats": {
    "hp": 38,
    "attack": 35,
@@ -91934,6 +92577,7 @@
  },
  "1439": {
   "name": "SCATTERBUG",
+  "form": "Tundra",
   "stats": {
    "hp": 38,
    "attack": 35,
@@ -91954,6 +92598,7 @@
  },
  "1440": {
   "name": "SCATTERBUG",
+  "form": "Continental",
   "stats": {
    "hp": 38,
    "attack": 35,
@@ -91974,6 +92619,7 @@
  },
  "1441": {
   "name": "SCATTERBUG",
+  "form": "Garden",
   "stats": {
    "hp": 38,
    "attack": 35,
@@ -91994,6 +92640,7 @@
  },
  "1442": {
   "name": "SCATTERBUG",
+  "form": "Elegant",
   "stats": {
    "hp": 38,
    "attack": 35,
@@ -92014,6 +92661,7 @@
  },
  "1443": {
   "name": "SCATTERBUG",
+  "form": "Meadow",
   "stats": {
    "hp": 38,
    "attack": 35,
@@ -92034,6 +92682,7 @@
  },
  "1444": {
   "name": "SCATTERBUG",
+  "form": "Modern",
   "stats": {
    "hp": 38,
    "attack": 35,
@@ -92054,6 +92703,7 @@
  },
  "1445": {
   "name": "SCATTERBUG",
+  "form": "Marine",
   "stats": {
    "hp": 38,
    "attack": 35,
@@ -92074,6 +92724,7 @@
  },
  "1446": {
   "name": "SCATTERBUG",
+  "form": "Archipelago",
   "stats": {
    "hp": 38,
    "attack": 35,
@@ -92094,6 +92745,7 @@
  },
  "1447": {
   "name": "SCATTERBUG",
+  "form": "High Plains",
   "stats": {
    "hp": 38,
    "attack": 35,
@@ -92114,6 +92766,7 @@
  },
  "1448": {
   "name": "SCATTERBUG",
+  "form": "Sandstorm",
   "stats": {
    "hp": 38,
    "attack": 35,
@@ -92134,6 +92787,7 @@
  },
  "1449": {
   "name": "SCATTERBUG",
+  "form": "River",
   "stats": {
    "hp": 38,
    "attack": 35,
@@ -92154,6 +92808,7 @@
  },
  "1450": {
   "name": "SCATTERBUG",
+  "form": "Monsoon",
   "stats": {
    "hp": 38,
    "attack": 35,
@@ -92174,6 +92829,7 @@
  },
  "1451": {
   "name": "SCATTERBUG",
+  "form": "Savanna",
   "stats": {
    "hp": 38,
    "attack": 35,
@@ -92194,6 +92850,7 @@
  },
  "1452": {
   "name": "SCATTERBUG",
+  "form": "Sun",
   "stats": {
    "hp": 38,
    "attack": 35,
@@ -92214,6 +92871,7 @@
  },
  "1453": {
   "name": "SCATTERBUG",
+  "form": "Ocean",
   "stats": {
    "hp": 38,
    "attack": 35,
@@ -92234,6 +92892,7 @@
  },
  "1454": {
   "name": "SCATTERBUG",
+  "form": "Jungle",
   "stats": {
    "hp": 38,
    "attack": 35,
@@ -92254,6 +92913,7 @@
  },
  "1455": {
   "name": "SCATTERBUG",
+  "form": "Fancy",
   "stats": {
    "hp": 38,
    "attack": 35,
@@ -92274,6 +92934,7 @@
  },
  "1456": {
   "name": "SCATTERBUG",
+  "form": "Poké Ball",
   "stats": {
    "hp": 38,
    "attack": 35,
@@ -92294,6 +92955,7 @@
  },
  "1457": {
   "name": "SPEWPA",
+  "form": "Polar",
   "stats": {
    "hp": 45,
    "attack": 22,
@@ -92314,6 +92976,7 @@
  },
  "1458": {
   "name": "SPEWPA",
+  "form": "Tundra",
   "stats": {
    "hp": 45,
    "attack": 22,
@@ -92334,6 +92997,7 @@
  },
  "1459": {
   "name": "SPEWPA",
+  "form": "Continental",
   "stats": {
    "hp": 45,
    "attack": 22,
@@ -92354,6 +93018,7 @@
  },
  "1460": {
   "name": "SPEWPA",
+  "form": "Garden",
   "stats": {
    "hp": 45,
    "attack": 22,
@@ -92374,6 +93039,7 @@
  },
  "1461": {
   "name": "SPEWPA",
+  "form": "Elegant",
   "stats": {
    "hp": 45,
    "attack": 22,
@@ -92394,6 +93060,7 @@
  },
  "1462": {
   "name": "SPEWPA",
+  "form": "Meadow",
   "stats": {
    "hp": 45,
    "attack": 22,
@@ -92414,6 +93081,7 @@
  },
  "1463": {
   "name": "SPEWPA",
+  "form": "Modern",
   "stats": {
    "hp": 45,
    "attack": 22,
@@ -92434,6 +93102,7 @@
  },
  "1464": {
   "name": "SPEWPA",
+  "form": "Marine",
   "stats": {
    "hp": 45,
    "attack": 22,
@@ -92454,6 +93123,7 @@
  },
  "1465": {
   "name": "SPEWPA",
+  "form": "Archipelago",
   "stats": {
    "hp": 45,
    "attack": 22,
@@ -92474,6 +93144,7 @@
  },
  "1466": {
   "name": "SPEWPA",
+  "form": "High Plains",
   "stats": {
    "hp": 45,
    "attack": 22,
@@ -92494,6 +93165,7 @@
  },
  "1467": {
   "name": "SPEWPA",
+  "form": "Sandstorm",
   "stats": {
    "hp": 45,
    "attack": 22,
@@ -92514,6 +93186,7 @@
  },
  "1468": {
   "name": "SPEWPA",
+  "form": "River",
   "stats": {
    "hp": 45,
    "attack": 22,
@@ -92534,6 +93207,7 @@
  },
  "1469": {
   "name": "SPEWPA",
+  "form": "Monsoon",
   "stats": {
    "hp": 45,
    "attack": 22,
@@ -92554,6 +93228,7 @@
  },
  "1470": {
   "name": "SPEWPA",
+  "form": "Savanna",
   "stats": {
    "hp": 45,
    "attack": 22,
@@ -92574,6 +93249,7 @@
  },
  "1471": {
   "name": "SPEWPA",
+  "form": "Sun",
   "stats": {
    "hp": 45,
    "attack": 22,
@@ -92594,6 +93270,7 @@
  },
  "1472": {
   "name": "SPEWPA",
+  "form": "Ocean",
   "stats": {
    "hp": 45,
    "attack": 22,
@@ -92614,6 +93291,7 @@
  },
  "1473": {
   "name": "SPEWPA",
+  "form": "Jungle",
   "stats": {
    "hp": 45,
    "attack": 22,
@@ -92634,6 +93312,7 @@
  },
  "1474": {
   "name": "SPEWPA",
+  "form": "Fancy",
   "stats": {
    "hp": 45,
    "attack": 22,
@@ -92654,6 +93333,7 @@
  },
  "1475": {
   "name": "SPEWPA",
+  "form": "Poké Ball",
   "stats": {
    "hp": 45,
    "attack": 22,
@@ -92674,6 +93354,8 @@
  },
  "1476": {
   "name": "RATICATE-A",
+  "form": "Totem",
+  "art": "10093",
   "stats": {
    "hp": 75,
    "attack": 71,
@@ -92694,6 +93376,8 @@
  },
  "1477": {
   "name": "GUMSHOOS",
+  "form": "Totem",
+  "art": "10121",
   "stats": {
    "hp": 88,
    "attack": 110,
@@ -92714,6 +93398,8 @@
  },
  "1478": {
   "name": "VIKAVOLT",
+  "form": "Totem",
+  "art": "10122",
   "stats": {
    "hp": 77,
    "attack": 70,
@@ -92734,6 +93420,8 @@
  },
  "1479": {
   "name": "LURANTIS",
+  "form": "Totem",
+  "art": "10128",
   "stats": {
    "hp": 70,
    "attack": 105,
@@ -92754,6 +93442,8 @@
  },
  "1480": {
   "name": "SALAZZLE",
+  "form": "Totem",
+  "art": "10129",
   "stats": {
    "hp": 68,
    "attack": 64,
@@ -92774,6 +93464,8 @@
  },
  "1481": {
   "name": "MIMIKYU",
+  "form": "Totem Disguised",
+  "art": "10144",
   "stats": {
    "hp": 55,
    "attack": 90,
@@ -92794,6 +93486,8 @@
  },
  "1482": {
   "name": "KOMMO-O",
+  "form": "Totem",
+  "art": "10146",
   "stats": {
    "hp": 75,
    "attack": 110,
@@ -92814,6 +93508,8 @@
  },
  "1483": {
   "name": "MAROWAK-A",
+  "form": "Totem",
+  "art": "10149",
   "stats": {
    "hp": 60,
    "attack": 80,
@@ -92834,6 +93530,8 @@
  },
  "1484": {
   "name": "RIBOMBEE",
+  "form": "Totem",
+  "art": "10150",
   "stats": {
    "hp": 60,
    "attack": 55,
@@ -92854,6 +93552,8 @@
  },
  "1485": {
   "name": "ARAQUANID",
+  "form": "Totem",
+  "art": "10153",
   "stats": {
    "hp": 68,
    "attack": 70,
@@ -92874,6 +93574,8 @@
  },
  "1486": {
   "name": "TOGEDEMARU",
+  "form": "Totem",
+  "art": "10154",
   "stats": {
    "hp": 65,
    "attack": 98,
@@ -92894,6 +93596,8 @@
  },
  "1487": {
   "name": "PIKACHU",
+  "form": "Starter",
+  "art": "10158",
   "stats": {
    "hp": 45,
    "attack": 80,
@@ -92914,6 +93618,8 @@
  },
  "1488": {
   "name": "EEVEE",
+  "form": "Starter",
+  "art": "10159",
   "stats": {
    "hp": 65,
    "attack": 75,
@@ -92934,6 +93640,8 @@
  },
  "1523": {
   "name": "MIMIKYU",
+  "form": "Busted Totem",
+  "art": "10145",
   "stats": {
    "hp": 55,
    "attack": 90,

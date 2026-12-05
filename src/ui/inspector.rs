@@ -8,7 +8,7 @@ use eframe::egui::{self, RichText, Ui};
 use crate::engine::experience::experience_for_level;
 use crate::engine::lookup::{
     NATURES_LIST, all_moves_list, all_species_list, alphabetical_item_list, get_item_name,
-    get_move_name, get_species_abilities, get_species_name, learnset_move_ids, max_pp, pokeballs,
+    get_move_name, get_species_abilities, get_species_label, learnset_move_ids, max_pp, pokeballs,
     storable_ability_slots, tera_types,
 };
 use crate::engine::personality::{
@@ -50,7 +50,7 @@ pub fn inspector_panel(app: &mut EditorApp, ui: &mut Ui) {
                 });
 
             ui.vertical(|ui| {
-                let species_name = get_species_name(insp.mon.species);
+                let species_name = get_species_label(insp.mon.species);
                 ui.label(
                     RichText::new(insp.mon.display_name())
                         .size(22.0)
@@ -162,7 +162,7 @@ pub fn inspector_panel(app: &mut EditorApp, ui: &mut Ui) {
 fn core_details(ui: &mut Ui, insp: &mut super::app::Inspector) {
     ui.vertical(|ui| {
         field_label(ui, "Species");
-        let current_species = get_species_name(insp.mon.species);
+        let current_species = get_species_label(insp.mon.species);
         if ui
             .button(RichText::new(&current_species).size(12.0))
             .clicked()

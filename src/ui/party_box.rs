@@ -3,7 +3,7 @@
 use eframe::egui::{self, RichText, Sense, Ui};
 
 use crate::engine::layout::{box_capacity, party_size};
-use crate::engine::lookup::get_species_name;
+use crate::engine::lookup::get_species_label;
 use crate::engine::save_parser::Pokemon;
 
 use super::app::{Action, EditorApp, SlotRef};
@@ -249,7 +249,7 @@ fn slot_card(
 }
 
 fn draw_mon(ui: &mut Ui, mon: &Pokemon, load_sprites: bool, style: CardStyle) {
-    let species_name = get_species_name(mon.species);
+    let species_name = get_species_label(mon.species);
     let display_name = mon.display_name();
     let shiny = mon.is_shiny();
 

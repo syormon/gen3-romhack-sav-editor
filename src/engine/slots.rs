@@ -246,7 +246,8 @@ impl GameSave {
         // compacts its boxes into a layout of their own.
         if boxes_are_cfru_compact() {
             let dst = &mut self.buffer_for_mut(slot)[at..at + size];
-            super::cfru::carry_over(raw, from.is_party(), dst);
+            let obeys = crate::game::current().behavior().unboxing_sets_obedience;
+            super::cfru::carry_over(raw, from.is_party(), obeys, dst);
         } else {
             let shared = box_mon_size().min(raw.len()).min(size);
             self.buffer_for_mut(slot)[at..at + shared].copy_from_slice(&raw[..shared]);

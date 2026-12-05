@@ -59199,6 +59199,8 @@
  },
  "703": {
   "name": "Unfezant",
+  "form": "Female",
+  "art": "female/521",
   "type": "Normal",
   "growth": "medium-slow",
   "abilities": [
@@ -59271,6 +59273,8 @@
  },
  "704": {
   "name": "Frillish",
+  "form": "Female",
+  "art": "female/592",
   "type": "Water",
   "growth": "medium",
   "abilities": [
@@ -59356,6 +59360,8 @@
  },
  "705": {
   "name": "Jellicent",
+  "form": "Female",
+  "art": "female/593",
   "type": "Water",
   "growth": "medium",
   "abilities": [
@@ -59473,6 +59479,8 @@
  },
  "707": {
   "name": "Burmy",
+  "form": "Sandy",
+  "art": "412-sandy",
   "type": "Bug",
   "growth": "medium",
   "abilities": [
@@ -59501,6 +59509,8 @@
  },
  "708": {
   "name": "Burmy",
+  "form": "Trash",
+  "art": "412-trash",
   "type": "Bug",
   "growth": "medium",
   "abilities": [
@@ -59529,6 +59539,8 @@
  },
  "709": {
   "name": "Wormadam",
+  "form": "Sandy",
+  "art": "10004",
   "type": "Bug",
   "growth": "medium",
   "abilities": [
@@ -59610,6 +59622,8 @@
  },
  "710": {
   "name": "Wormadam",
+  "form": "Trash",
+  "art": "10005",
   "type": "Bug",
   "growth": "medium",
   "abilities": [
@@ -59692,6 +59706,8 @@
  },
  "711": {
   "name": "Shellos",
+  "form": "East",
+  "art": "422-east",
   "type": "Water",
   "growth": "medium",
   "abilities": [
@@ -59770,6 +59786,8 @@
  },
  "712": {
   "name": "Gastrodon",
+  "form": "East",
+  "art": "423-east",
   "type": "Water",
   "growth": "medium",
   "abilities": [
@@ -59852,6 +59870,8 @@
  },
  "713": {
   "name": "Rotom",
+  "form": "Heat",
+  "art": "10008",
   "type": "Electric",
   "growth": "medium",
   "abilities": [
@@ -59930,6 +59950,8 @@
  },
  "714": {
   "name": "Rotom",
+  "form": "Wash",
+  "art": "10009",
   "type": "Electric",
   "growth": "medium",
   "abilities": [
@@ -60008,6 +60030,8 @@
  },
  "715": {
   "name": "Rotom",
+  "form": "Frost",
+  "art": "10010",
   "type": "Electric",
   "growth": "medium",
   "abilities": [
@@ -60086,6 +60110,8 @@
  },
  "716": {
   "name": "Rotom",
+  "form": "Fan",
+  "art": "10011",
   "type": "Electric",
   "growth": "medium",
   "abilities": [
@@ -60164,6 +60190,8 @@
  },
  "717": {
   "name": "Rotom",
+  "form": "Mow",
+  "art": "10012",
   "type": "Electric",
   "growth": "medium",
   "abilities": [
@@ -60242,6 +60270,8 @@
  },
  "718": {
   "name": "Giratina",
+  "form": "Origin",
+  "art": "10007",
   "type": "Ghost",
   "growth": "slow",
   "abilities": [
@@ -60344,6 +60374,8 @@
  },
  "719": {
   "name": "Shaymin",
+  "form": "Sky",
+  "art": "10006",
   "type": "Grass",
   "growth": "medium-slow",
   "abilities": [
@@ -60419,6 +60451,8 @@
  },
  "720": {
   "name": "Arceus",
+  "form": "Fighting",
+  "art": "493-fighting",
   "type": "Fighting",
   "growth": "slow",
   "abilities": [
@@ -60563,6 +60597,8 @@
  },
  "721": {
   "name": "Arceus",
+  "form": "Flying",
+  "art": "493-flying",
   "type": "Flying",
   "growth": "slow",
   "abilities": [
@@ -60707,6 +60743,8 @@
  },
  "722": {
   "name": "Arceus",
+  "form": "Poison",
+  "art": "493-poison",
   "type": "Poison",
   "growth": "slow",
   "abilities": [
@@ -60851,6 +60889,8 @@
  },
  "723": {
   "name": "Arceus",
+  "form": "Ground",
+  "art": "493-ground",
   "type": "Ground",
   "growth": "slow",
   "abilities": [
@@ -60995,6 +61035,8 @@
  },
  "724": {
   "name": "Arceus",
+  "form": "Rock",
+  "art": "493-rock",
   "type": "Rock",
   "growth": "slow",
   "abilities": [
@@ -61139,6 +61181,8 @@
  },
  "725": {
   "name": "Arceus",
+  "form": "Bug",
+  "art": "493-bug",
   "type": "Bug",
   "growth": "slow",
   "abilities": [
@@ -61283,6 +61327,8 @@
  },
  "726": {
   "name": "Arceus",
+  "form": "Ghost",
+  "art": "493-ghost",
   "type": "Ghost",
   "growth": "slow",
   "abilities": [
@@ -61427,6 +61473,8 @@
  },
  "727": {
   "name": "Arceus",
+  "form": "Steel",
+  "art": "493-steel",
   "type": "Steel",
   "growth": "slow",
   "abilities": [
@@ -61571,6 +61619,8 @@
  },
  "728": {
   "name": "Arceus",
+  "form": "Fire",
+  "art": "493-fire",
   "type": "Fire",
   "growth": "slow",
   "abilities": [
@@ -61715,6 +61765,8 @@
  },
  "729": {
   "name": "Arceus",
+  "form": "Water",
+  "art": "493-water",
   "type": "Water",
   "growth": "slow",
   "abilities": [
@@ -61859,6 +61911,8 @@
  },
  "730": {
   "name": "Arceus",
+  "form": "Grass",
+  "art": "493-grass",
   "type": "Grass",
   "growth": "slow",
   "abilities": [
@@ -62003,6 +62057,8 @@
  },
  "731": {
   "name": "Arceus",
+  "form": "Electric",
+  "art": "493-electric",
   "type": "Electric",
   "growth": "slow",
   "abilities": [
@@ -62147,6 +62203,8 @@
  },
  "732": {
   "name": "Arceus",
+  "form": "Psychic",
+  "art": "493-psychic",
   "type": "Psychic",
   "growth": "slow",
   "abilities": [
@@ -62291,6 +62349,8 @@
  },
  "733": {
   "name": "Arceus",
+  "form": "Ice",
+  "art": "493-ice",
   "type": "Ice",
   "growth": "slow",
   "abilities": [
@@ -62435,6 +62495,8 @@
  },
  "734": {
   "name": "Arceus",
+  "form": "Dragon",
+  "art": "493-dragon",
   "type": "Dragon",
   "growth": "slow",
   "abilities": [
@@ -62579,6 +62641,8 @@
  },
  "735": {
   "name": "Arceus",
+  "form": "Dark",
+  "art": "493-dark",
   "type": "Dark",
   "growth": "slow",
   "abilities": [
@@ -62723,6 +62787,8 @@
  },
  "736": {
   "name": "Basculin",
+  "form": "Blue-Striped",
+  "art": "10016",
   "type": "Water",
   "growth": "medium",
   "abilities": [
@@ -62810,6 +62876,8 @@
  },
  "737": {
   "name": "Darmanitan",
+  "form": "Zen",
+  "art": "10017",
   "type": "Fire",
   "growth": "medium-slow",
   "abilities": [
@@ -62863,6 +62931,8 @@
  },
  "738": {
   "name": "Deerling",
+  "form": "Summer",
+  "art": "585-summer",
   "type": "Normal",
   "growth": "medium",
   "abilities": [
@@ -62942,6 +63012,8 @@
  },
  "739": {
   "name": "Deerling",
+  "form": "Autumn",
+  "art": "585-autumn",
   "type": "Normal",
   "growth": "medium",
   "abilities": [
@@ -63021,6 +63093,8 @@
  },
  "740": {
   "name": "Deerling",
+  "form": "Winter",
+  "art": "585-winter",
   "type": "Normal",
   "growth": "medium",
   "abilities": [
@@ -63100,6 +63174,8 @@
  },
  "741": {
   "name": "Sawsbuck",
+  "form": "Summer",
+  "art": "586-summer",
   "type": "Normal",
   "growth": "medium",
   "abilities": [
@@ -63181,6 +63257,8 @@
  },
  "742": {
   "name": "Sawsbuck",
+  "form": "Autumn",
+  "art": "586-autumn",
   "type": "Normal",
   "growth": "medium",
   "abilities": [
@@ -63262,6 +63340,8 @@
  },
  "743": {
   "name": "Sawsbuck",
+  "form": "Winter",
+  "art": "586-winter",
   "type": "Normal",
   "growth": "medium",
   "abilities": [
@@ -63344,6 +63424,8 @@
  },
  "744": {
   "name": "Hippopotas",
+  "form": "Female",
+  "art": "female/449",
   "type": "Ground",
   "growth": "slow",
   "abilities": [
@@ -63411,6 +63493,8 @@
  },
  "745": {
   "name": "Hippowdon",
+  "form": "Female",
+  "art": "female/450",
   "type": "Ground",
   "growth": "slow",
   "abilities": [
@@ -63487,6 +63571,8 @@
  },
  "746": {
   "name": "Meloetta",
+  "form": "Pirouette",
+  "art": "10018",
   "type": "Normal",
   "growth": "slow",
   "abilities": [
@@ -63597,6 +63683,8 @@
  },
  "747": {
   "name": "Genesect",
+  "form": "Shock",
+  "art": "649-shock",
   "type": "Bug",
   "growth": "slow",
   "abilities": [
@@ -63695,6 +63783,8 @@
  },
  "748": {
   "name": "Genesect",
+  "form": "Burn",
+  "art": "649-burn",
   "type": "Bug",
   "growth": "slow",
   "abilities": [
@@ -63793,6 +63883,8 @@
  },
  "749": {
   "name": "Genesect",
+  "form": "Chill",
+  "art": "649-chill",
   "type": "Bug",
   "growth": "slow",
   "abilities": [
@@ -63891,6 +63983,8 @@
  },
  "750": {
   "name": "Genesect",
+  "form": "Douse",
+  "art": "649-douse",
   "type": "Bug",
   "growth": "slow",
   "abilities": [
@@ -63989,6 +64083,8 @@
  },
  "751": {
   "name": "Cherrim",
+  "form": "Sunshine",
+  "art": "421-sunshine",
   "type": "Grass",
   "growth": "medium",
   "abilities": [
@@ -64044,6 +64140,8 @@
  },
  "752": {
   "name": "Kyurem",
+  "form": "Black",
+  "art": "10022",
   "type": "Dragon",
   "growth": "slow",
   "abilities": [
@@ -64140,6 +64238,8 @@
  },
  "753": {
   "name": "Kyurem",
+  "form": "White",
+  "art": "10023",
   "type": "Dragon",
   "growth": "slow",
   "abilities": [
@@ -64236,6 +64336,8 @@
  },
  "754": {
   "name": "Tornadus",
+  "form": "Therian",
+  "art": "10019",
   "type": "Flying",
   "growth": "slow",
   "abilities": [
@@ -64331,6 +64433,8 @@
  },
  "755": {
   "name": "Thundurus",
+  "form": "Therian",
+  "art": "10020",
   "type": "Electric",
   "growth": "slow",
   "abilities": [
@@ -64431,6 +64535,8 @@
  },
  "756": {
   "name": "Landorus",
+  "form": "Therian",
+  "art": "10021",
   "type": "Ground",
   "growth": "slow",
   "abilities": [
@@ -64523,6 +64629,8 @@
  },
  "757": {
   "name": "Keldeo",
+  "form": "Resolute",
+  "art": "10024",
   "type": "Water",
   "growth": "slow",
   "abilities": [
@@ -70730,6 +70838,8 @@
  },
  "829": {
   "name": "Hoopa",
+  "form": "Unbound",
+  "art": "10086",
   "type": "Psychic",
   "growth": "slow",
   "abilities": [
@@ -70925,6 +71035,8 @@
  },
  "831": {
   "name": "Pyroar",
+  "form": "Female",
+  "art": "female/668",
   "type": "Fire",
   "growth": "medium-slow",
   "abilities": [
@@ -71004,6 +71116,8 @@
  },
  "832": {
   "name": "Meowstic",
+  "form": "Female",
+  "art": "10025",
   "type": "Psychic",
   "growth": "medium",
   "abilities": [
@@ -71102,6 +71216,8 @@
  },
  "833": {
   "name": "Aegislash",
+  "form": "Blade",
+  "art": "10026",
   "type": "Steel",
   "growth": "medium",
   "abilities": [
@@ -71158,6 +71274,8 @@
  },
  "834": {
   "name": "Arceus",
+  "form": "Fairy",
+  "art": "493-fairy",
   "type": "Fairy",
   "growth": "slow",
   "abilities": [
@@ -71302,6 +71420,7 @@
  },
  "835": {
   "name": "Zygarde",
+  "form": "Cell",
   "type": "Dragon",
   "growth": "slow",
   "abilities": [
@@ -71361,6 +71480,7 @@
  },
  "836": {
   "name": "Zygarde",
+  "form": "Core",
   "type": "Dragon",
   "growth": "slow",
   "abilities": [
@@ -71420,6 +71540,8 @@
  },
  "837": {
   "name": "Zygarde",
+  "form": "10%",
+  "art": "10181",
   "type": "Dragon",
   "growth": "slow",
   "abilities": [
@@ -71504,6 +71626,8 @@
  },
  "838": {
   "name": "Zygarde",
+  "form": "Complete",
+  "art": "10120",
   "type": "Dragon",
   "growth": "slow",
   "abilities": [
@@ -71563,6 +71687,8 @@
  },
  "839": {
   "name": "Greninja",
+  "form": "Ash",
+  "art": "10117",
   "type": "Water",
   "growth": "medium-slow",
   "abilities": [
@@ -71627,6 +71753,8 @@
  },
  "840": {
   "name": "Flabébé",
+  "form": "Blue",
+  "art": "669-blue",
   "type": "Fairy",
   "growth": "medium",
   "abilities": [
@@ -71707,6 +71835,8 @@
  },
  "841": {
   "name": "Flabébé",
+  "form": "Orange",
+  "art": "669-orange",
   "type": "Fairy",
   "growth": "medium",
   "abilities": [
@@ -71787,6 +71917,8 @@
  },
  "842": {
   "name": "Flabébé",
+  "form": "Yellow",
+  "art": "669-yellow",
   "type": "Fairy",
   "growth": "medium",
   "abilities": [
@@ -71867,6 +71999,8 @@
  },
  "843": {
   "name": "Flabébé",
+  "form": "White",
+  "art": "669-white",
   "type": "Fairy",
   "growth": "medium",
   "abilities": [
@@ -71947,6 +72081,8 @@
  },
  "844": {
   "name": "Floette",
+  "form": "Blue",
+  "art": "670-blue",
   "type": "Fairy",
   "growth": "medium",
   "abilities": [
@@ -72022,6 +72158,8 @@
  },
  "845": {
   "name": "Floette",
+  "form": "Orange",
+  "art": "670-orange",
   "type": "Fairy",
   "growth": "medium",
   "abilities": [
@@ -72097,6 +72235,8 @@
  },
  "846": {
   "name": "Floette",
+  "form": "Yellow",
+  "art": "670-yellow",
   "type": "Fairy",
   "growth": "medium",
   "abilities": [
@@ -72172,6 +72312,8 @@
  },
  "847": {
   "name": "Floette",
+  "form": "White",
+  "art": "670-white",
   "type": "Fairy",
   "growth": "medium",
   "abilities": [
@@ -72247,6 +72389,8 @@
  },
  "848": {
   "name": "Floette",
+  "form": "Eternal",
+  "art": "10061",
   "type": "Fairy",
   "growth": "medium",
   "abilities": [
@@ -72323,6 +72467,8 @@
  },
  "849": {
   "name": "Florges",
+  "form": "Blue",
+  "art": "671-blue",
   "type": "Fairy",
   "growth": "medium",
   "abilities": [
@@ -72404,6 +72550,8 @@
  },
  "850": {
   "name": "Florges",
+  "form": "Orange",
+  "art": "671-orange",
   "type": "Fairy",
   "growth": "medium",
   "abilities": [
@@ -72485,6 +72633,8 @@
  },
  "851": {
   "name": "Florges",
+  "form": "Yellow",
+  "art": "671-yellow",
   "type": "Fairy",
   "growth": "medium",
   "abilities": [
@@ -72566,6 +72716,8 @@
  },
  "852": {
   "name": "Florges",
+  "form": "White",
+  "art": "671-white",
   "type": "Fairy",
   "growth": "medium",
   "abilities": [
@@ -72647,6 +72799,8 @@
  },
  "853": {
   "name": "Pumpkaboo",
+  "form": "Super",
+  "art": "10029",
   "type": "Ghost",
   "growth": "medium",
   "abilities": [
@@ -72737,6 +72891,8 @@
  },
  "854": {
   "name": "Pumpkaboo",
+  "form": "Large",
+  "art": "10028",
   "type": "Ghost",
   "growth": "medium",
   "abilities": [
@@ -72827,6 +72983,8 @@
  },
  "855": {
   "name": "Pumpkaboo",
+  "form": "Average",
+  "art": "710",
   "type": "Ghost",
   "growth": "medium",
   "abilities": [
@@ -72917,6 +73075,8 @@
  },
  "856": {
   "name": "Gourgeist",
+  "form": "Super",
+  "art": "10032",
   "type": "Ghost",
   "growth": "medium",
   "abilities": [
@@ -73012,6 +73172,8 @@
  },
  "857": {
   "name": "Gourgeist",
+  "form": "Large",
+  "art": "10031",
   "type": "Ghost",
   "growth": "medium",
   "abilities": [
@@ -73107,6 +73269,8 @@
  },
  "858": {
   "name": "Gourgeist",
+  "form": "Average",
+  "art": "711",
   "type": "Ghost",
   "growth": "medium",
   "abilities": [
@@ -73202,6 +73366,8 @@
  },
  "859": {
   "name": "Furfrou",
+  "form": "Heart",
+  "art": "676-heart",
   "type": "Normal",
   "growth": "medium",
   "abilities": [
@@ -73278,6 +73444,8 @@
  },
  "860": {
   "name": "Furfrou",
+  "form": "Diamond",
+  "art": "676-diamond",
   "type": "Normal",
   "growth": "medium",
   "abilities": [
@@ -73354,6 +73522,8 @@
  },
  "861": {
   "name": "Furfrou",
+  "form": "Star",
+  "art": "676-star",
   "type": "Normal",
   "growth": "medium",
   "abilities": [
@@ -73430,6 +73600,8 @@
  },
  "862": {
   "name": "Furfrou",
+  "form": "Pharaoh",
+  "art": "676-pharaoh",
   "type": "Normal",
   "growth": "medium",
   "abilities": [
@@ -73506,6 +73678,8 @@
  },
  "863": {
   "name": "Furfrou",
+  "form": "Kabuki",
+  "art": "676-kabuki",
   "type": "Normal",
   "growth": "medium",
   "abilities": [
@@ -73582,6 +73756,8 @@
  },
  "864": {
   "name": "Furfrou",
+  "form": "La Reine",
+  "art": "676-la-reine",
   "type": "Normal",
   "growth": "medium",
   "abilities": [
@@ -73658,6 +73834,8 @@
  },
  "865": {
   "name": "Furfrou",
+  "form": "Matron",
+  "art": "676-matron",
   "type": "Normal",
   "growth": "medium",
   "abilities": [
@@ -73734,6 +73912,8 @@
  },
  "866": {
   "name": "Furfrou",
+  "form": "Dandy",
+  "art": "676-dandy",
   "type": "Normal",
   "growth": "medium",
   "abilities": [
@@ -73810,6 +73990,8 @@
  },
  "867": {
   "name": "Furfrou",
+  "form": "Debutante",
+  "art": "676-debutante",
   "type": "Normal",
   "growth": "medium",
   "abilities": [
@@ -73886,6 +74068,8 @@
  },
  "868": {
   "name": "Vivillon",
+  "form": "Fancy",
+  "art": "666-fancy",
   "type": "Bug",
   "growth": "medium",
   "abilities": [
@@ -73963,6 +74147,8 @@
  },
  "869": {
   "name": "Venusaur",
+  "form": "Mega",
+  "art": "10033",
   "type": "Grass",
   "growth": "medium-slow",
   "abilities": [
@@ -74002,6 +74188,8 @@
  },
  "870": {
   "name": "Charizard",
+  "form": "Mega X",
+  "art": "10034",
   "type": "Fire",
   "growth": "medium-slow",
   "abilities": [
@@ -74041,6 +74229,8 @@
  },
  "871": {
   "name": "Charizard",
+  "form": "Mega Y",
+  "art": "10035",
   "type": "Fire",
   "growth": "medium-slow",
   "abilities": [
@@ -74080,6 +74270,8 @@
  },
  "872": {
   "name": "Blastoise",
+  "form": "Mega",
+  "art": "10036",
   "type": "Water",
   "growth": "medium-slow",
   "abilities": [
@@ -74117,6 +74309,8 @@
  },
  "873": {
   "name": "Beedrill",
+  "form": "Mega",
+  "art": "10090",
   "type": "Bug",
   "growth": "medium",
   "abilities": [
@@ -74157,6 +74351,8 @@
  },
  "874": {
   "name": "Pidgeot",
+  "form": "Mega",
+  "art": "10073",
   "type": "Normal",
   "growth": "medium-slow",
   "abilities": [
@@ -74195,6 +74391,8 @@
  },
  "875": {
   "name": "Alakazam",
+  "form": "Mega",
+  "art": "10037",
   "type": "Psychic",
   "growth": "medium-slow",
   "abilities": [
@@ -74234,6 +74432,8 @@
  },
  "876": {
   "name": "Slowbro",
+  "form": "Mega",
+  "art": "10071",
   "type": "Water",
   "growth": "medium",
   "abilities": [
@@ -74273,6 +74473,8 @@
  },
  "877": {
   "name": "Gengar",
+  "form": "Mega",
+  "art": "10038",
   "type": "Ghost",
   "growth": "medium-slow",
   "abilities": [
@@ -74314,6 +74516,8 @@
  },
  "878": {
   "name": "Kangaskhan",
+  "form": "Mega",
+  "art": "10039",
   "type": "Normal",
   "growth": "medium",
   "abilities": [
@@ -74354,6 +74558,8 @@
  },
  "879": {
   "name": "Pinsir",
+  "form": "Mega",
+  "art": "10040",
   "type": "Bug",
   "growth": "slow",
   "abilities": [
@@ -74392,6 +74598,8 @@
  },
  "880": {
   "name": "Gyarados",
+  "form": "Mega",
+  "art": "10041",
   "type": "Water",
   "growth": "slow",
   "abilities": [
@@ -74433,6 +74641,8 @@
  },
  "881": {
   "name": "Aerodactyl",
+  "form": "Mega",
+  "art": "10042",
   "type": "Rock",
   "growth": "slow",
   "abilities": [
@@ -74471,6 +74681,8 @@
  },
  "882": {
   "name": "Mewtwo",
+  "form": "Mega X",
+  "art": "10043",
   "type": "Psychic",
   "growth": "slow",
   "abilities": [
@@ -74517,6 +74729,8 @@
  },
  "883": {
   "name": "Mewtwo",
+  "form": "Mega Y",
+  "art": "10044",
   "type": "Psychic",
   "growth": "slow",
   "abilities": [
@@ -74563,6 +74777,8 @@
  },
  "884": {
   "name": "Ampharos",
+  "form": "Mega",
+  "art": "10045",
   "type": "Electric",
   "growth": "medium-slow",
   "abilities": [
@@ -74606,6 +74822,8 @@
  },
  "885": {
   "name": "Steelix",
+  "form": "Mega",
+  "art": "10072",
   "type": "Steel",
   "growth": "medium",
   "abilities": [
@@ -74653,6 +74871,8 @@
  },
  "886": {
   "name": "Scizor",
+  "form": "Mega",
+  "art": "10046",
   "type": "Bug",
   "growth": "medium",
   "abilities": [
@@ -74693,6 +74913,8 @@
  },
  "887": {
   "name": "Heracross",
+  "form": "Mega",
+  "art": "10047",
   "type": "Bug",
   "growth": "slow",
   "abilities": [
@@ -74734,6 +74956,8 @@
  },
  "888": {
   "name": "Houndoom",
+  "form": "Mega",
+  "art": "10048",
   "type": "Dark",
   "growth": "slow",
   "abilities": [
@@ -74774,6 +74998,8 @@
  },
  "889": {
   "name": "Tyranitar",
+  "form": "Mega",
+  "art": "10049",
   "type": "Rock",
   "growth": "medium-slow",
   "abilities": [
@@ -74819,6 +75045,8 @@
  },
  "890": {
   "name": "Sceptile",
+  "form": "Mega",
+  "art": "10065",
   "type": "Grass",
   "growth": "medium-slow",
   "abilities": [
@@ -74861,6 +75089,8 @@
  },
  "891": {
   "name": "Blaziken",
+  "form": "Mega",
+  "art": "10050",
   "type": "Fire",
   "growth": "medium-slow",
   "abilities": [
@@ -74905,6 +75135,8 @@
  },
  "892": {
   "name": "Swampert",
+  "form": "Mega",
+  "art": "10064",
   "type": "Water",
   "growth": "medium-slow",
   "abilities": [
@@ -74946,6 +75178,8 @@
  },
  "893": {
   "name": "Gardevoir",
+  "form": "Mega",
+  "art": "10051",
   "type": "Psychic",
   "growth": "slow",
   "abilities": [
@@ -74991,6 +75225,8 @@
  },
  "894": {
   "name": "Sableye",
+  "form": "Mega",
+  "art": "10066",
   "type": "Dark",
   "growth": "medium-slow",
   "abilities": [
@@ -75033,6 +75269,8 @@
  },
  "895": {
   "name": "Mawile",
+  "form": "Mega",
+  "art": "10052",
   "type": "Steel",
   "growth": "fast",
   "abilities": [
@@ -75071,6 +75309,8 @@
  },
  "896": {
   "name": "Aggron",
+  "form": "Mega",
+  "art": "10053",
   "type": "Steel",
   "growth": "slow",
   "abilities": [
@@ -75110,6 +75350,8 @@
  },
  "897": {
   "name": "Medicham",
+  "form": "Mega",
+  "art": "10054",
   "type": "Fighting",
   "growth": "medium",
   "abilities": [
@@ -75153,6 +75395,8 @@
  },
  "898": {
   "name": "Manectric",
+  "form": "Mega",
+  "art": "10055",
   "type": "Electric",
   "growth": "slow",
   "abilities": [
@@ -75191,6 +75435,8 @@
  },
  "899": {
   "name": "Sharpedo",
+  "form": "Mega",
+  "art": "10070",
   "type": "Water",
   "growth": "slow",
   "abilities": [
@@ -75233,6 +75479,8 @@
  },
  "900": {
   "name": "Camerupt",
+  "form": "Mega",
+  "art": "10087",
   "type": "Fire",
   "growth": "medium",
   "abilities": [
@@ -75273,6 +75521,8 @@
  },
  "901": {
   "name": "Altaria",
+  "form": "Mega",
+  "art": "10067",
   "type": "Dragon",
   "growth": "slow-then-very-fast",
   "abilities": [
@@ -75317,6 +75567,8 @@
  },
  "902": {
   "name": "Banette",
+  "form": "Mega",
+  "art": "10056",
   "type": "Ghost",
   "growth": "fast",
   "abilities": [
@@ -75356,6 +75608,8 @@
  },
  "903": {
   "name": "Absol",
+  "form": "Mega",
+  "art": "10057",
   "type": "Dark",
   "growth": "medium-slow",
   "abilities": [
@@ -75396,6 +75650,8 @@
  },
  "904": {
   "name": "Glalie",
+  "form": "Mega",
+  "art": "10074",
   "type": "Ice",
   "growth": "medium",
   "abilities": [
@@ -75435,6 +75691,8 @@
  },
  "905": {
   "name": "Salamence",
+  "form": "Mega",
+  "art": "10089",
   "type": "Dragon",
   "growth": "slow",
   "abilities": [
@@ -75475,6 +75733,8 @@
  },
  "906": {
   "name": "Metagross",
+  "form": "Mega",
+  "art": "10076",
   "type": "Steel",
   "growth": "medium-slow",
   "abilities": [
@@ -75515,6 +75775,8 @@
  },
  "907": {
   "name": "Latias",
+  "form": "Mega",
+  "art": "10062",
   "type": "Dragon",
   "growth": "slow",
   "abilities": [
@@ -75556,6 +75818,8 @@
  },
  "908": {
   "name": "Latios",
+  "form": "Mega",
+  "art": "10063",
   "type": "Dragon",
   "growth": "slow",
   "abilities": [
@@ -75598,6 +75862,8 @@
  },
  "909": {
   "name": "Groudon",
+  "form": "Primal",
+  "art": "10078",
   "type": "Ground",
   "growth": "slow",
   "abilities": [
@@ -75633,6 +75899,8 @@
  },
  "910": {
   "name": "Kyogre",
+  "form": "Primal",
+  "art": "10077",
   "type": "Water",
   "growth": "slow",
   "abilities": [
@@ -75668,6 +75936,8 @@
  },
  "911": {
   "name": "Rayquaza",
+  "form": "Mega",
+  "art": "10079",
   "type": "Dragon",
   "growth": "slow",
   "abilities": [
@@ -75705,6 +75975,8 @@
  },
  "912": {
   "name": "Lopunny",
+  "form": "Mega",
+  "art": "10088",
   "type": "Normal",
   "growth": "medium",
   "abilities": [
@@ -75752,6 +76024,8 @@
  },
  "913": {
   "name": "Garchomp",
+  "form": "Mega",
+  "art": "10058",
   "type": "Dragon",
   "growth": "medium-slow",
   "abilities": [
@@ -75792,6 +76066,8 @@
  },
  "914": {
   "name": "Lucario",
+  "form": "Mega",
+  "art": "10059",
   "type": "Fighting",
   "growth": "medium-slow",
   "abilities": [
@@ -75843,6 +76119,8 @@
  },
  "915": {
   "name": "Abomasnow",
+  "form": "Mega",
+  "art": "10060",
   "type": "Grass",
   "growth": "slow",
   "abilities": [
@@ -75880,6 +76158,8 @@
  },
  "916": {
   "name": "Gallade",
+  "form": "Mega",
+  "art": "10068",
   "type": "Psychic",
   "growth": "slow",
   "abilities": [
@@ -75934,6 +76214,8 @@
  },
  "917": {
   "name": "Audino",
+  "form": "Mega",
+  "art": "10069",
   "type": "Normal",
   "growth": "fast",
   "abilities": [
@@ -75975,6 +76257,8 @@
  },
  "918": {
   "name": "Diancie",
+  "form": "Mega",
+  "art": "10075",
   "type": "Rock",
   "growth": "slow",
   "abilities": [
@@ -76015,6 +76299,7 @@
  },
  "919": {
   "name": "Dialga",
+  "form": "Primal",
   "type": "Steel",
   "growth": "slow",
   "abilities": [
@@ -76115,6 +76400,7 @@
  },
  "920": {
   "name": "Palkia",
+  "form": "Primal",
   "type": "Water",
   "growth": "slow",
   "abilities": [
@@ -76219,6 +76505,8 @@
  },
  "921": {
   "name": "Vivillon",
+  "form": "Archipelago",
+  "art": "666-archipelago",
   "type": "Bug",
   "growth": "medium",
   "abilities": [
@@ -76302,6 +76590,8 @@
  },
  "922": {
   "name": "Vivillon",
+  "form": "Continental",
+  "art": "666-continental",
   "type": "Bug",
   "growth": "medium",
   "abilities": [
@@ -76385,6 +76675,8 @@
  },
  "923": {
   "name": "Vivillon",
+  "form": "Elegant",
+  "art": "666-elegant",
   "type": "Bug",
   "growth": "medium",
   "abilities": [
@@ -76468,6 +76760,8 @@
  },
  "924": {
   "name": "Vivillon",
+  "form": "Garden",
+  "art": "666-garden",
   "type": "Bug",
   "growth": "medium",
   "abilities": [
@@ -76551,6 +76845,8 @@
  },
  "925": {
   "name": "Vivillon",
+  "form": "High Plains",
+  "art": "666-high-plains",
   "type": "Bug",
   "growth": "medium",
   "abilities": [
@@ -76634,6 +76930,8 @@
  },
  "926": {
   "name": "Vivillon",
+  "form": "Icy Snow",
+  "art": "666-icy-snow",
   "type": "Bug",
   "growth": "medium",
   "abilities": [
@@ -76717,6 +77015,8 @@
  },
  "927": {
   "name": "Vivillon",
+  "form": "Jungle",
+  "art": "666-jungle",
   "type": "Bug",
   "growth": "medium",
   "abilities": [
@@ -76800,6 +77100,8 @@
  },
  "928": {
   "name": "Vivillon",
+  "form": "Marine",
+  "art": "666-marine",
   "type": "Bug",
   "growth": "medium",
   "abilities": [
@@ -76883,6 +77185,8 @@
  },
  "929": {
   "name": "Vivillon",
+  "form": "Modern",
+  "art": "666-modern",
   "type": "Bug",
   "growth": "medium",
   "abilities": [
@@ -76966,6 +77270,8 @@
  },
  "930": {
   "name": "Vivillon",
+  "form": "Monsoon",
+  "art": "666-monsoon",
   "type": "Bug",
   "growth": "medium",
   "abilities": [
@@ -77049,6 +77355,8 @@
  },
  "931": {
   "name": "Vivillon",
+  "form": "Ocean",
+  "art": "666-ocean",
   "type": "Bug",
   "growth": "medium",
   "abilities": [
@@ -77132,6 +77440,8 @@
  },
  "932": {
   "name": "Vivillon",
+  "form": "Poké Ball",
+  "art": "666-poke-ball",
   "type": "Bug",
   "growth": "medium",
   "abilities": [
@@ -77215,6 +77525,8 @@
  },
  "933": {
   "name": "Vivillon",
+  "form": "Polar",
+  "art": "666-polar",
   "type": "Bug",
   "growth": "medium",
   "abilities": [
@@ -77298,6 +77610,8 @@
  },
  "934": {
   "name": "Vivillon",
+  "form": "River",
+  "art": "666-river",
   "type": "Bug",
   "growth": "medium",
   "abilities": [
@@ -77381,6 +77695,8 @@
  },
  "935": {
   "name": "Vivillon",
+  "form": "Sandstorm",
+  "art": "666-sandstorm",
   "type": "Bug",
   "growth": "medium",
   "abilities": [
@@ -77464,6 +77780,8 @@
  },
  "936": {
   "name": "Vivillon",
+  "form": "Savanna",
+  "art": "666-savanna",
   "type": "Bug",
   "growth": "medium",
   "abilities": [
@@ -77547,6 +77865,8 @@
  },
  "937": {
   "name": "Vivillon",
+  "form": "Sun",
+  "art": "666-sun",
   "type": "Bug",
   "growth": "medium",
   "abilities": [
@@ -77630,6 +77950,8 @@
  },
  "938": {
   "name": "Vivillon",
+  "form": "Tundra",
+  "art": "666-tundra",
   "type": "Bug",
   "growth": "medium",
   "abilities": [
@@ -84569,6 +84891,8 @@
  },
  "1020": {
   "name": "Rattata",
+  "form": "Alolan",
+  "art": "10091",
   "type": "Dark",
   "growth": "medium",
   "abilities": [
@@ -84662,6 +84986,8 @@
  },
  "1021": {
   "name": "Raticate",
+  "form": "Alolan",
+  "art": "10092",
   "type": "Dark",
   "growth": "medium",
   "abilities": [
@@ -84759,6 +85085,8 @@
  },
  "1022": {
   "name": "Raichu",
+  "form": "Alolan",
+  "art": "10100",
   "type": "Electric",
   "growth": "medium",
   "abilities": [
@@ -84860,6 +85188,8 @@
  },
  "1023": {
   "name": "Sandshrew",
+  "form": "Alolan",
+  "art": "10101",
   "type": "Ice",
   "growth": "medium",
   "abilities": [
@@ -84962,6 +85292,8 @@
  },
  "1024": {
   "name": "Sandslash",
+  "form": "Alolan",
+  "art": "10102",
   "type": "Ice",
   "growth": "medium",
   "abilities": [
@@ -85065,6 +85397,8 @@
  },
  "1025": {
   "name": "Vulpix",
+  "form": "Alolan",
+  "art": "10103",
   "type": "Ice",
   "growth": "medium",
   "abilities": [
@@ -85156,6 +85490,8 @@
  },
  "1026": {
   "name": "Ninetales",
+  "form": "Alolan",
+  "art": "10104",
   "type": "Ice",
   "growth": "medium",
   "abilities": [
@@ -85249,6 +85585,8 @@
  },
  "1027": {
   "name": "Diglett",
+  "form": "Alolan",
+  "art": "10105",
   "type": "Ground",
   "growth": "medium",
   "abilities": [
@@ -85331,6 +85669,8 @@
  },
  "1028": {
   "name": "Dugtrio",
+  "form": "Alolan",
+  "art": "10106",
   "type": "Ground",
   "growth": "medium",
   "abilities": [
@@ -85411,6 +85751,8 @@
  },
  "1029": {
   "name": "Meowth",
+  "form": "Alolan",
+  "art": "10107",
   "type": "Dark",
   "growth": "medium",
   "abilities": [
@@ -85513,6 +85855,8 @@
  },
  "1030": {
   "name": "Persian",
+  "form": "Alolan",
+  "art": "10108",
   "type": "Dark",
   "growth": "medium",
   "abilities": [
@@ -85612,6 +85956,8 @@
  },
  "1031": {
   "name": "Geodude",
+  "form": "Alolan",
+  "art": "10109",
   "type": "Rock",
   "growth": "medium-slow",
   "abilities": [
@@ -85706,6 +86052,8 @@
  },
  "1032": {
   "name": "Graveler",
+  "form": "Alolan",
+  "art": "10110",
   "type": "Rock",
   "growth": "medium-slow",
   "abilities": [
@@ -85795,6 +86143,8 @@
  },
  "1033": {
   "name": "Golem",
+  "form": "Alolan",
+  "art": "10111",
   "type": "Rock",
   "growth": "medium-slow",
   "abilities": [
@@ -85894,6 +86244,8 @@
  },
  "1034": {
   "name": "Grimer",
+  "form": "Alolan",
+  "art": "10112",
   "type": "Poison",
   "growth": "medium",
   "abilities": [
@@ -85997,6 +86349,8 @@
  },
  "1035": {
   "name": "Muk",
+  "form": "Alolan",
+  "art": "10113",
   "type": "Poison",
   "growth": "medium",
   "abilities": [
@@ -86099,6 +86453,7 @@
  },
  "1036": {
   "name": "Exeggcute",
+  "form": "Alolan",
   "type": "Grass",
   "growth": "slow",
   "abilities": [
@@ -86189,6 +86544,8 @@
  },
  "1037": {
   "name": "Exeggutor",
+  "form": "Alolan",
+  "art": "10114",
   "type": "Grass",
   "growth": "slow",
   "abilities": [
@@ -86287,6 +86644,7 @@
  },
  "1038": {
   "name": "Cubone",
+  "form": "Alolan",
   "type": "Ground",
   "growth": "medium",
   "abilities": [
@@ -86369,6 +86727,8 @@
  },
  "1039": {
   "name": "Marowak",
+  "form": "Alolan",
+  "art": "10115",
   "type": "Fire",
   "growth": "medium",
   "abilities": [
@@ -86484,6 +86844,8 @@
  },
  "1040": {
   "name": "Deoxys",
+  "form": "Attack",
+  "art": "10001",
   "type": "Psychic",
   "growth": "slow",
   "abilities": [
@@ -86602,6 +86964,8 @@
  },
  "1041": {
   "name": "Deoxys",
+  "form": "Defense",
+  "art": "10002",
   "type": "Psychic",
   "growth": "slow",
   "abilities": [
@@ -86722,6 +87086,8 @@
  },
  "1042": {
   "name": "Deoxys",
+  "form": "Speed",
+  "art": "10003",
   "type": "Psychic",
   "growth": "slow",
   "abilities": [
@@ -86841,6 +87207,8 @@
  },
  "1043": {
   "name": "Oricorio",
+  "form": "Pom-Pom",
+  "art": "10123",
   "type": "Electric",
   "growth": "medium",
   "abilities": [
@@ -86915,6 +87283,8 @@
  },
  "1044": {
   "name": "Oricorio",
+  "form": "Pa'u",
+  "art": "10124",
   "type": "Psychic",
   "growth": "medium",
   "abilities": [
@@ -86989,6 +87359,8 @@
  },
  "1045": {
   "name": "Oricorio",
+  "form": "Sensu",
+  "art": "10125",
   "type": "Ghost",
   "growth": "medium",
   "abilities": [
@@ -87063,6 +87435,8 @@
  },
  "1046": {
   "name": "Lycanroc",
+  "form": "Midnight",
+  "art": "10126",
   "type": "Rock",
   "growth": "medium",
   "abilities": [
@@ -87156,6 +87530,8 @@
  },
  "1047": {
   "name": "Wishiwashi",
+  "form": "School",
+  "art": "10127",
   "type": "Water",
   "growth": "fast",
   "abilities": [
@@ -87205,6 +87581,8 @@
  },
  "1048": {
   "name": "Silvally",
+  "form": "Fighting",
+  "art": "773-fighting",
   "type": "Fighting",
   "growth": "slow",
   "abilities": [
@@ -87314,6 +87692,8 @@
  },
  "1049": {
   "name": "Silvally",
+  "form": "Flying",
+  "art": "773-flying",
   "type": "Flying",
   "growth": "slow",
   "abilities": [
@@ -87423,6 +87803,8 @@
  },
  "1050": {
   "name": "Silvally",
+  "form": "Poison",
+  "art": "773-poison",
   "type": "Poison",
   "growth": "slow",
   "abilities": [
@@ -87532,6 +87914,8 @@
  },
  "1051": {
   "name": "Silvally",
+  "form": "Ground",
+  "art": "773-ground",
   "type": "Ground",
   "growth": "slow",
   "abilities": [
@@ -87641,6 +88025,8 @@
  },
  "1052": {
   "name": "Silvally",
+  "form": "Rock",
+  "art": "773-rock",
   "type": "Rock",
   "growth": "slow",
   "abilities": [
@@ -87750,6 +88136,8 @@
  },
  "1053": {
   "name": "Silvally",
+  "form": "Bug",
+  "art": "773-bug",
   "type": "Bug",
   "growth": "slow",
   "abilities": [
@@ -87859,6 +88247,8 @@
  },
  "1054": {
   "name": "Silvally",
+  "form": "Ghost",
+  "art": "773-ghost",
   "type": "Ghost",
   "growth": "slow",
   "abilities": [
@@ -87968,6 +88358,8 @@
  },
  "1055": {
   "name": "Silvally",
+  "form": "Steel",
+  "art": "773-steel",
   "type": "Steel",
   "growth": "slow",
   "abilities": [
@@ -88077,6 +88469,8 @@
  },
  "1056": {
   "name": "Silvally",
+  "form": "Fire",
+  "art": "773-fire",
   "type": "Fire",
   "growth": "slow",
   "abilities": [
@@ -88186,6 +88580,8 @@
  },
  "1057": {
   "name": "Silvally",
+  "form": "Water",
+  "art": "773-water",
   "type": "Water",
   "growth": "slow",
   "abilities": [
@@ -88295,6 +88691,8 @@
  },
  "1058": {
   "name": "Silvally",
+  "form": "Grass",
+  "art": "773-grass",
   "type": "Grass",
   "growth": "slow",
   "abilities": [
@@ -88404,6 +88802,8 @@
  },
  "1059": {
   "name": "Silvally",
+  "form": "Electric",
+  "art": "773-electric",
   "type": "Electric",
   "growth": "slow",
   "abilities": [
@@ -88513,6 +88913,8 @@
  },
  "1060": {
   "name": "Silvally",
+  "form": "Psychic",
+  "art": "773-psychic",
   "type": "Psychic",
   "growth": "slow",
   "abilities": [
@@ -88622,6 +89024,8 @@
  },
  "1061": {
   "name": "Silvally",
+  "form": "Ice",
+  "art": "773-ice",
   "type": "Ice",
   "growth": "slow",
   "abilities": [
@@ -88731,6 +89135,8 @@
  },
  "1062": {
   "name": "Silvally",
+  "form": "Dragon",
+  "art": "773-dragon",
   "type": "Dragon",
   "growth": "slow",
   "abilities": [
@@ -88840,6 +89246,8 @@
  },
  "1063": {
   "name": "Silvally",
+  "form": "Dark",
+  "art": "773-dark",
   "type": "Dark",
   "growth": "slow",
   "abilities": [
@@ -88949,6 +89357,8 @@
  },
  "1064": {
   "name": "Silvally",
+  "form": "Fairy",
+  "art": "773-fairy",
   "type": "Fairy",
   "growth": "slow",
   "abilities": [
@@ -89058,6 +89468,8 @@
  },
  "1065": {
   "name": "Minior",
+  "form": "Red Core",
+  "art": "10136",
   "type": "Rock",
   "growth": "medium-slow",
   "abilities": [
@@ -89140,6 +89552,8 @@
  },
  "1066": {
   "name": "Minior",
+  "form": "Blue Core",
+  "art": "10140",
   "type": "Rock",
   "growth": "medium-slow",
   "abilities": [
@@ -89222,6 +89636,8 @@
  },
  "1067": {
   "name": "Minior",
+  "form": "Orange Core",
+  "art": "10137",
   "type": "Rock",
   "growth": "medium-slow",
   "abilities": [
@@ -89304,6 +89720,8 @@
  },
  "1068": {
   "name": "Minior",
+  "form": "Yellow Core",
+  "art": "10138",
   "type": "Rock",
   "growth": "medium-slow",
   "abilities": [
@@ -89386,6 +89804,8 @@
  },
  "1069": {
   "name": "Minior",
+  "form": "Indigo Core",
+  "art": "10141",
   "type": "Rock",
   "growth": "medium-slow",
   "abilities": [
@@ -89468,6 +89888,8 @@
  },
  "1070": {
   "name": "Minior",
+  "form": "Green Core",
+  "art": "10139",
   "type": "Rock",
   "growth": "medium-slow",
   "abilities": [
@@ -89550,6 +89972,8 @@
  },
  "1071": {
   "name": "Minior",
+  "form": "Violet Core",
+  "art": "10142",
   "type": "Rock",
   "growth": "medium-slow",
   "abilities": [
@@ -89632,6 +90056,8 @@
  },
  "1072": {
   "name": "Mimikyu",
+  "form": "Busted",
+  "art": "10143",
   "type": "Ghost",
   "growth": "medium",
   "abilities": [
@@ -89689,6 +90115,8 @@
  },
  "1073": {
   "name": "Magearna",
+  "form": "Original",
+  "art": "10147",
   "type": "Steel",
   "growth": "slow",
   "abilities": [
@@ -90212,6 +90640,8 @@
  },
  "1079": {
   "name": "Necrozma",
+  "form": "Dusk Mane",
+  "art": "10155",
   "type": "Psychic",
   "growth": "slow",
   "abilities": [
@@ -90316,6 +90746,8 @@
  },
  "1080": {
   "name": "Necrozma",
+  "form": "Dawn Wings",
+  "art": "10156",
   "type": "Psychic",
   "growth": "slow",
   "abilities": [
@@ -90420,6 +90852,8 @@
  },
  "1081": {
   "name": "Necrozma",
+  "form": "Ultra",
+  "art": "10157",
   "type": "Psychic",
   "growth": "slow",
   "abilities": [
@@ -90481,6 +90915,8 @@
  },
  "1082": {
   "name": "Lycanroc",
+  "form": "Dusk",
+  "art": "10152",
   "type": "Rock",
   "growth": "medium",
   "abilities": [
@@ -90690,6 +91126,7 @@
  },
  "1085": {
   "name": "Pikachu",
+  "form": "Surfing",
   "type": "Electric",
   "growth": "medium",
   "abilities": [
@@ -90780,6 +91217,7 @@
  },
  "1086": {
   "name": "Pikachu",
+  "form": "Flying",
   "type": "Electric",
   "growth": "medium",
   "abilities": [
@@ -90871,6 +91309,8 @@
  },
  "1087": {
   "name": "Pikachu",
+  "form": "Cosplay",
+  "art": "10085",
   "type": "Electric",
   "growth": "medium",
   "abilities": [
@@ -90961,6 +91401,8 @@
  },
  "1088": {
   "name": "Pikachu",
+  "form": "Libre",
+  "art": "10084",
   "type": "Electric",
   "growth": "medium",
   "abilities": [
@@ -91051,6 +91493,8 @@
  },
  "1089": {
   "name": "Pikachu",
+  "form": "Pop Star",
+  "art": "10082",
   "type": "Electric",
   "growth": "medium",
   "abilities": [
@@ -91141,6 +91585,8 @@
  },
  "1090": {
   "name": "Pikachu",
+  "form": "Rock Star",
+  "art": "10080",
   "type": "Electric",
   "growth": "medium",
   "abilities": [
@@ -91231,6 +91677,8 @@
  },
  "1091": {
   "name": "Pikachu",
+  "form": "Belle",
+  "art": "10081",
   "type": "Electric",
   "growth": "medium",
   "abilities": [
@@ -91321,6 +91769,8 @@
  },
  "1092": {
   "name": "Pikachu",
+  "form": "PhD",
+  "art": "10083",
   "type": "Electric",
   "growth": "medium",
   "abilities": [
@@ -91411,6 +91861,8 @@
  },
  "1093": {
   "name": "Pikachu",
+  "form": "Original Cap",
+  "art": "10094",
   "type": "Electric",
   "growth": "medium",
   "abilities": [
@@ -91501,6 +91953,8 @@
  },
  "1094": {
   "name": "Pikachu",
+  "form": "Hoenn Cap",
+  "art": "10095",
   "type": "Electric",
   "growth": "medium",
   "abilities": [
@@ -91591,6 +92045,8 @@
  },
  "1095": {
   "name": "Pikachu",
+  "form": "Sinnoh Cap",
+  "art": "10096",
   "type": "Electric",
   "growth": "medium",
   "abilities": [
@@ -91681,6 +92137,8 @@
  },
  "1096": {
   "name": "Pikachu",
+  "form": "Unova Cap",
+  "art": "10097",
   "type": "Electric",
   "growth": "medium",
   "abilities": [
@@ -91771,6 +92229,8 @@
  },
  "1097": {
   "name": "Pikachu",
+  "form": "Kalos Cap",
+  "art": "10098",
   "type": "Electric",
   "growth": "medium",
   "abilities": [
@@ -91861,6 +92321,8 @@
  },
  "1098": {
   "name": "Pikachu",
+  "form": "Alola Cap",
+  "art": "10099",
   "type": "Electric",
   "growth": "medium",
   "abilities": [
@@ -91951,6 +92413,8 @@
  },
  "1099": {
   "name": "Pikachu",
+  "form": "Partner Cap",
+  "art": "10148",
   "type": "Electric",
   "growth": "medium",
   "abilities": [
@@ -92041,6 +92505,8 @@
  },
  "1100": {
   "name": "Pichu",
+  "form": "Spiky-eared",
+  "art": "172-spiky-eared",
   "type": "Electric",
   "growth": "medium",
   "abilities": [
@@ -92116,6 +92582,8 @@
  },
  "1101": {
   "name": "Xerneas",
+  "form": "Neutral",
+  "art": "716-neutral",
   "type": "Fairy",
   "growth": "slow",
   "abilities": [
@@ -99123,6 +99591,8 @@
  },
  "1191": {
   "name": "Cramorant",
+  "form": "Gulping",
+  "art": "10182",
   "type": "Flying",
   "growth": "medium",
   "abilities": [
@@ -99156,6 +99626,8 @@
  },
  "1192": {
   "name": "Cramorant",
+  "form": "Gorging",
+  "art": "10183",
   "type": "Flying",
   "growth": "medium",
   "abilities": [
@@ -99189,6 +99661,8 @@
  },
  "1193": {
   "name": "Toxtricity",
+  "form": "Low Key",
+  "art": "10184",
   "type": "Electric",
   "growth": "medium-slow",
   "abilities": [
@@ -99287,6 +99761,8 @@
  },
  "1194": {
   "name": "Sinistea",
+  "form": "Antique",
+  "art": "854-antique",
   "type": "Ghost",
   "growth": "medium",
   "abilities": [
@@ -99352,6 +99828,8 @@
  },
  "1195": {
   "name": "Poltegeist",
+  "form": "Antique",
+  "art": "855-antique",
   "type": "Ghost",
   "growth": "medium",
   "abilities": [
@@ -99425,6 +99903,8 @@
  },
  "1196": {
   "name": "Alcremie",
+  "form": "Berry Sweet",
+  "art": "869-vanilla-cream-berry-sweet",
   "type": "Fairy",
   "growth": "medium",
   "abilities": [
@@ -99497,6 +99977,8 @@
  },
  "1197": {
   "name": "Alcremie",
+  "form": "Clover Sweet",
+  "art": "869-vanilla-cream-clover-sweet",
   "type": "Fairy",
   "growth": "medium",
   "abilities": [
@@ -99569,6 +100051,8 @@
  },
  "1198": {
   "name": "Alcremie",
+  "form": "Flower Sweet",
+  "art": "869-vanilla-cream-flower-sweet",
   "type": "Fairy",
   "growth": "medium",
   "abilities": [
@@ -99641,6 +100125,8 @@
  },
  "1199": {
   "name": "Alcremie",
+  "form": "Love Sweet",
+  "art": "869-vanilla-cream-love-sweet",
   "type": "Fairy",
   "growth": "medium",
   "abilities": [
@@ -99713,6 +100199,8 @@
  },
  "1200": {
   "name": "Alcremie",
+  "form": "Ribbon Sweet",
+  "art": "869-vanilla-cream-ribbon-sweet",
   "type": "Fairy",
   "growth": "medium",
   "abilities": [
@@ -99785,6 +100273,8 @@
  },
  "1201": {
   "name": "Alcremie",
+  "form": "Star Sweet",
+  "art": "869-vanilla-cream-star-sweet",
   "type": "Fairy",
   "growth": "medium",
   "abilities": [
@@ -99857,6 +100347,8 @@
  },
  "1202": {
   "name": "Eiscue",
+  "form": "Noice",
+  "art": "10185",
   "type": "Ice",
   "growth": "slow",
   "abilities": [
@@ -99889,6 +100381,8 @@
  },
  "1203": {
   "name": "Indeedee",
+  "form": "Female",
+  "art": "10186",
   "type": "Psychic",
   "growth": "fast",
   "abilities": [
@@ -99972,6 +100466,8 @@
  },
  "1204": {
   "name": "Morpeko",
+  "form": "Hangry",
+  "art": "10187",
   "type": "Electric",
   "growth": "medium",
   "abilities": [
@@ -100006,6 +100502,8 @@
  },
  "1205": {
   "name": "Zacian",
+  "form": "Crowned",
+  "art": "10188",
   "type": "Fairy",
   "growth": "slow",
   "abilities": [
@@ -100072,6 +100570,8 @@
  },
  "1206": {
   "name": "Zamazenta",
+  "form": "Crowned",
+  "art": "10189",
   "type": "Fighting",
   "growth": "slow",
   "abilities": [
@@ -100138,6 +100638,8 @@
  },
  "1207": {
   "name": "Eternatus",
+  "form": "Eternamax",
+  "art": "10190",
   "type": "Poison",
   "growth": "slow",
   "abilities": [
@@ -100173,6 +100675,8 @@
  },
  "1208": {
   "name": "Urshifu",
+  "form": "Rapid Strike",
+  "art": "10191",
   "type": "Fighting",
   "growth": "slow",
   "abilities": [
@@ -100270,6 +100774,8 @@
  },
  "1209": {
   "name": "Zarude",
+  "form": "Dada",
+  "art": "10192",
   "type": "Dark",
   "growth": "slow",
   "abilities": [
@@ -100372,6 +100878,8 @@
  },
  "1210": {
   "name": "Calyrex",
+  "form": "Ice Rider",
+  "art": "10193",
   "type": "Psychic",
   "growth": "slow",
   "abilities": [
@@ -100502,6 +101010,8 @@
  },
  "1211": {
   "name": "Calyrex",
+  "form": "Shadow Rider",
+  "art": "10194",
   "type": "Psychic",
   "growth": "slow",
   "abilities": [
@@ -100621,6 +101131,8 @@
  },
  "1212": {
   "name": "Meowth",
+  "form": "Galarian",
+  "art": "10161",
   "type": "Steel",
   "growth": "medium",
   "abilities": [
@@ -100718,6 +101230,8 @@
  },
  "1213": {
   "name": "Ponyta",
+  "form": "Galarian",
+  "art": "10162",
   "type": "Psychic",
   "growth": "medium",
   "abilities": [
@@ -100791,6 +101305,8 @@
  },
  "1214": {
   "name": "Rapidash",
+  "form": "Galarian",
+  "art": "10163",
   "type": "Psychic",
   "growth": "medium",
   "abilities": [
@@ -100871,6 +101387,8 @@
  },
  "1215": {
   "name": "Slowpoke",
+  "form": "Galarian",
+  "art": "10164",
   "type": "Psychic",
   "growth": "medium",
   "abilities": [
@@ -100976,6 +101494,8 @@
  },
  "1216": {
   "name": "Slowbro",
+  "form": "Galarian",
+  "art": "10165",
   "type": "Poison",
   "growth": "medium",
   "abilities": [
@@ -101096,6 +101616,8 @@
  },
  "1217": {
   "name": "Farfetch'd",
+  "form": "Galarian",
+  "art": "10166",
   "type": "Fighting",
   "growth": "medium",
   "abilities": [
@@ -101180,6 +101702,7 @@
  },
  "1218": {
   "name": "Koffing",
+  "form": "Galarian",
   "type": "Poison",
   "growth": "medium",
   "abilities": [
@@ -101265,6 +101788,8 @@
  },
  "1219": {
   "name": "Weezing",
+  "form": "Galarian",
+  "art": "10167",
   "type": "Poison",
   "growth": "medium",
   "abilities": [
@@ -101358,6 +101883,8 @@
  },
  "1220": {
   "name": "Mr. Mime",
+  "form": "Galarian",
+  "art": "10168",
   "type": "Ice",
   "growth": "medium",
   "abilities": [
@@ -101486,6 +102013,8 @@
  },
  "1221": {
   "name": "Articuno",
+  "form": "Galarian",
+  "art": "10169",
   "type": "Psychic",
   "growth": "slow",
   "abilities": [
@@ -101568,6 +102097,8 @@
  },
  "1222": {
   "name": "Zapdos",
+  "form": "Galarian",
+  "art": "10170",
   "type": "Fighting",
   "growth": "slow",
   "abilities": [
@@ -101654,6 +102185,8 @@
  },
  "1223": {
   "name": "Moltres",
+  "form": "Galarian",
+  "art": "10171",
   "type": "Dark",
   "growth": "slow",
   "abilities": [
@@ -101734,6 +102267,8 @@
  },
  "1224": {
   "name": "Slowking",
+  "form": "Galarian",
+  "art": "10172",
   "type": "Poison",
   "growth": "medium",
   "abilities": [
@@ -101857,6 +102392,8 @@
  },
  "1225": {
   "name": "Corsola",
+  "form": "Galarian",
+  "art": "10173",
   "type": "Ghost",
   "growth": "fast",
   "abilities": [
@@ -101957,6 +102494,8 @@
  },
  "1226": {
   "name": "Zigzagoon",
+  "form": "Galarian",
+  "art": "10174",
   "type": "Dark",
   "growth": "medium",
   "abilities": [
@@ -102056,6 +102595,8 @@
  },
  "1227": {
   "name": "Linoone",
+  "form": "Galarian",
+  "art": "10175",
   "type": "Dark",
   "growth": "medium",
   "abilities": [
@@ -102160,6 +102701,7 @@
  },
  "1228": {
   "name": "Mime Jr.",
+  "form": "Galarian",
   "type": "Psychic",
   "growth": "medium",
   "abilities": [
@@ -102242,6 +102784,8 @@
  },
  "1229": {
   "name": "Darumaka",
+  "form": "Galarian",
+  "art": "10176",
   "type": "Ice",
   "growth": "medium-slow",
   "abilities": [
@@ -102334,6 +102878,8 @@
  },
  "1230": {
   "name": "Darmanitan",
+  "form": "Galarian",
+  "art": "10177",
   "type": "Ice",
   "growth": "medium-slow",
   "abilities": [
@@ -102440,6 +102986,8 @@
  },
  "1231": {
   "name": "Darmanitan",
+  "form": "Galarian Zen",
+  "art": "10178",
   "type": "Ice",
   "growth": "medium-slow",
   "abilities": [
@@ -102476,6 +103024,8 @@
  },
  "1232": {
   "name": "Yamask",
+  "form": "Galarian",
+  "art": "10179",
   "type": "Ground",
   "growth": "medium",
   "abilities": [
@@ -102570,6 +103120,8 @@
  },
  "1233": {
   "name": "Stunfisk",
+  "form": "Galarian",
+  "art": "10180",
   "type": "Ground",
   "growth": "medium",
   "abilities": [
@@ -102662,6 +103214,8 @@
  },
  "1234": {
   "name": "Growlithe",
+  "form": "Hisuian",
+  "art": "10229",
   "type": "Fire",
   "growth": "slow",
   "abilities": [
@@ -102752,6 +103306,8 @@
  },
  "1235": {
   "name": "Arcanine",
+  "form": "Hisuian",
+  "art": "10230",
   "type": "Fire",
   "growth": "slow",
   "abilities": [
@@ -102848,6 +103404,8 @@
  },
  "1236": {
   "name": "Voltorb",
+  "form": "Hisuian",
+  "art": "10231",
   "type": "Electric",
   "growth": "medium",
   "abilities": [
@@ -102929,6 +103487,8 @@
  },
  "1237": {
   "name": "Electrode",
+  "form": "Hisuian",
+  "art": "10232",
   "type": "Electric",
   "growth": "medium",
   "abilities": [
@@ -103015,6 +103575,8 @@
  },
  "1238": {
   "name": "Typhlosion",
+  "form": "Hisuian",
+  "art": "10233",
   "type": "Fire",
   "growth": "medium-slow",
   "abilities": [
@@ -103112,6 +103674,8 @@
  },
  "1239": {
   "name": "Qwilfish",
+  "form": "Hisuian",
+  "art": "10234",
   "type": "Dark",
   "growth": "medium",
   "abilities": [
@@ -103216,6 +103780,8 @@
  },
  "1240": {
   "name": "Sneasel",
+  "form": "Hisuian",
+  "art": "10235",
   "type": "Poison",
   "growth": "medium-slow",
   "abilities": [
@@ -103320,6 +103886,8 @@
  },
  "1241": {
   "name": "Samurott",
+  "form": "Hisuian",
+  "art": "10236",
   "type": "Water",
   "growth": "medium-slow",
   "abilities": [
@@ -103420,6 +103988,8 @@
  },
  "1242": {
   "name": "Lilligant",
+  "form": "Hisuian",
+  "art": "10237",
   "type": "Grass",
   "growth": "medium",
   "abilities": [
@@ -103515,6 +104085,8 @@
  },
  "1243": {
   "name": "Basculin",
+  "form": "White-Striped",
+  "art": "10247",
   "type": "Water",
   "growth": "medium",
   "abilities": [
@@ -103602,6 +104174,8 @@
  },
  "1244": {
   "name": "Zorua",
+  "form": "Hisuian",
+  "art": "10238",
   "type": "Normal",
   "growth": "medium-slow",
   "abilities": [
@@ -103691,6 +104265,8 @@
  },
  "1245": {
   "name": "Zoroark",
+  "form": "Hisuian",
+  "art": "10239",
   "type": "Normal",
   "growth": "medium-slow",
   "abilities": [
@@ -103788,6 +104364,8 @@
  },
  "1246": {
   "name": "Braviary",
+  "form": "Hisuian",
+  "art": "10240",
   "type": "Psychic",
   "growth": "slow",
   "abilities": [
@@ -103884,6 +104462,8 @@
  },
  "1247": {
   "name": "Sliggoo",
+  "form": "Hisuian",
+  "art": "10241",
   "type": "Dragon",
   "growth": "slow",
   "abilities": [
@@ -103952,6 +104532,8 @@
  },
  "1248": {
   "name": "Goodra",
+  "form": "Hisuian",
+  "art": "10242",
   "type": "Dragon",
   "growth": "slow",
   "abilities": [
@@ -104047,6 +104629,8 @@
  },
  "1249": {
   "name": "Avalugg",
+  "form": "Hisuian",
+  "art": "10243",
   "type": "Ice",
   "growth": "medium",
   "abilities": [
@@ -104142,6 +104726,8 @@
  },
  "1250": {
   "name": "Decidueye",
+  "form": "Hisuian",
+  "art": "10244",
   "type": "Grass",
   "growth": "medium-slow",
   "abilities": [
@@ -104626,6 +105212,8 @@
  },
  "1255": {
   "name": "Basculegon",
+  "form": "Female",
+  "art": "10248",
   "type": "Water",
   "growth": "medium",
   "abilities": [
@@ -104989,6 +105577,8 @@
  },
  "1259": {
   "name": "Enamorus",
+  "form": "Therian",
+  "art": "10249",
   "type": "Fairy",
   "growth": "slow",
   "abilities": [
@@ -105073,6 +105663,8 @@
  },
  "1260": {
   "name": "Venusaur",
+  "form": "Gigantamax",
+  "art": "10195",
   "type": "Grass",
   "growth": "medium-slow",
   "abilities": [
@@ -105112,6 +105704,8 @@
  },
  "1261": {
   "name": "Charizard",
+  "form": "Gigantamax",
+  "art": "10196",
   "type": "Fire",
   "growth": "medium-slow",
   "abilities": [
@@ -105151,6 +105745,8 @@
  },
  "1262": {
   "name": "Blastoise",
+  "form": "Gigantamax",
+  "art": "10197",
   "type": "Water",
   "growth": "medium-slow",
   "abilities": [
@@ -105188,6 +105784,8 @@
  },
  "1263": {
   "name": "Butterfree",
+  "form": "Gigantamax",
+  "art": "10198",
   "type": "Bug",
   "growth": "medium",
   "abilities": [
@@ -105232,6 +105830,8 @@
  },
  "1264": {
   "name": "Pikachu",
+  "form": "Gigantamax",
+  "art": "10199",
   "type": "Electric",
   "growth": "medium",
   "abilities": [
@@ -105274,6 +105874,8 @@
  },
  "1265": {
   "name": "Meowth",
+  "form": "Gigantamax",
+  "art": "10200",
   "type": "Normal",
   "growth": "medium",
   "abilities": [
@@ -105309,6 +105911,8 @@
  },
  "1266": {
   "name": "Machamp",
+  "form": "Gigantamax",
+  "art": "10201",
   "type": "Fighting",
   "growth": "medium-slow",
   "abilities": [
@@ -105350,6 +105954,8 @@
  },
  "1267": {
   "name": "Gengar",
+  "form": "Gigantamax",
+  "art": "10202",
   "type": "Ghost",
   "growth": "medium-slow",
   "abilities": [

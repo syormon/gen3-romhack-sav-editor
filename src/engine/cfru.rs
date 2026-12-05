@@ -62,6 +62,8 @@ const HEADER: usize = 0x1C;
 const MISC: usize = 8;
 /// Where those bytes are in a party record.
 const PARTY_MISC: usize = 0x44;
+/// The top byte of a party record's ribbons, whose high bit is obedience.
+const PARTY_OBEDIENCE: usize = 0x4F;
 
 /// Four 10-bit move ids, little-endian, low field first.
 fn read_moves(record: &[u8]) -> [u32; 4] {
@@ -89,7 +91,9 @@ fn write_moves(record: &mut [u8], moves: &[u32; 4]) {
 /// Copies what a boxed record and a party record hold in the same form, for a
 /// move between the two. `pack` then fills in the rest, but these bytes also
 /// carry what it does not model: markings, the origin game and the OT's gender.
-pub fn carry_over(src: &[u8], src_is_party: bool, dst: &mut [u8]) {
+///
+/// `obeys` sets the obedience bit of a Pokémon leaving its box, as some games do.
+pub fn carry_over(src: &[u8], src_is_party: bool, obeys: bool, dst: &mut [u8]) {
     dst[..HEADER].copy_from_slice(&src[..HEADER]);
     let (from, to) = if src_is_party {
         (PARTY_MISC, POKERUS)
@@ -97,6 +101,9 @@ pub fn carry_over(src: &[u8], src_is_party: bool, dst: &mut [u8]) {
         (POKERUS, PARTY_MISC)
     };
     dst[to..to + MISC].copy_from_slice(&src[from..from + MISC]);
+    if obeys && !src_is_party {
+        dst[PARTY_OBEDIENCE] |= 0x80;
+    }
 }
 
 pub fn unpack(record: &[u8]) -> Option<Pokemon> {
@@ -283,7 +290,7 @@ mod tests {
     fn a_move_between_shapes_carries_the_shared_bytes() {
         let party: Vec<u8> = (0..100u8).collect();
         let mut boxed = vec![0u8; BOX_SIZE];
-        carry_over(&party, true, &mut boxed);
+        carry_over(&party, true, true, &mut boxed);
         assert_eq!(boxed[..HEADER], party[..HEADER]);
         assert_eq!(
             boxed[POKERUS..POKERUS + MISC],
@@ -291,12 +298,19 @@ mod tests {
         );
 
         let mut back = vec![0u8; 100];
-        carry_over(&boxed, false, &mut back);
+        carry_over(&boxed, false, false, &mut back);
         assert_eq!(back[..HEADER], party[..HEADER]);
         assert_eq!(
             back[PARTY_MISC..PARTY_MISC + MISC],
             party[PARTY_MISC..PARTY_MISC + MISC]
         );
+        assert_eq!(
+            back[PARTY_OBEDIENCE], 0,
+            "left alone unless the game sets it"
+        );
+
+        carry_over(&boxed, false, true, &mut back);
+        assert_eq!(back[PARTY_OBEDIENCE], 0x80);
     }
 
     #[test]
